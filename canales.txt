@@ -229,6 +229,7 @@ Eurosport 2,Eurosport 2
 EWTN,EWTN
 Factoría de Ficción,Factoría de Ficción
 Global.Tendencias.TV.es,Global.Tendencias.TV.es
+Global Tendencias,Global Tendencias
 HBO Max Avances,HBO Max Avances
 Historia y Vida,Historia y Vida
 Historia y Vida.es,Historia y Vida (Tivify)
