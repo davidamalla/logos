@@ -307,6 +307,7 @@ RunTime Familia,RunTime Familia
 Runtime Familia.es,Runtime Familia (Tivify)
 Runtime Romance,Runtime Romance
 Runtime Series,Runtime Series
+Runtime Thriller-Terror,Runtime Thriller-Terror
 SciFi HD,SciFi HD
 SELEKT,SELEKT
 Sin Filtros.es,Sin Filtros (Tivify)
