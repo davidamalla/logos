@@ -211,6 +211,7 @@ IN800001OD,Thats 70 (sg)
 IN8000027E,Thats 80 (sg)
 IN800004YV,Thats 90 (sg)
 iConcerts.es,iConcerts.es
+99992224,buen viaje lg
 lgelc6000004404_ES,Lg 1
 lgelc6000004406_ES,Lg 1+
 lgelc6000011371_ES,Lg film
