@@ -1,6 +1,5 @@
 100% Navidad (Rakuten TV),Rakuten Familia
-24 Horas,TVE 24h
-33.es,Canal 33(Tivify)
+24 Horas,TVE 24
 3CatInfo,3CatInfo
 5f1ac1f1b66c76000790ef27,Pluto Cine Estelar
 5f1ac2591dd8880007bb7d6d,Pluto Cine Acción
@@ -20,13 +19,11 @@
 643054b1fc3be59477853717-5f170d61b898490041b49369,pet collective (plex)
 643054b1fc3be59477853717-62d7f68fb19cbf65dc7bef7c,Qello Concerts (Plex)
 643054b1fc3be59477853717-62d7f68fb19cbf65dc7bef7d,Stingray Classica Stream (Plex)
-643054b1fc3be59477853717-62ee76b5271f393d2d9f709a,EXTREMA TV (plex)
 643054b1fc3be59477853717-62fbf197c67d52bddf74cc87,Movie Music By Stingray (Plex)
 643054b1fc3be59477853717-640205c68ecb41f2d89d5814,The Ed Sullivan Show (Plex)
 643054b1fc3be59477853717-64487696af92c31f4a190bc4,My Time Network (Plex)
 643054b1fc3be59477853717-6490e17c18a55242eea95991,Cine Friki (Plex)
 643054b1fc3be59477853717-64a355697d24564fba37bab8,Ideas En 5 Minutos (Plex)
-643054b1fc3be59477853717-656fb124cb7e8e6a9bc3f36a,Kidz Bop TV (Plex)
 643054b1fc3be59477853717-656fbd05cb7e8e6a9bc3f372,Archivos Forenses (Plex)
 643054b1fc3be59477853717-666e1d14d91d13cb4c8cbb73,mi casa (plex)
 643054b1fc3be59477853717-666e2178d91d13cb4c8cbb75,buen viaje (plex)
@@ -43,7 +40,6 @@
 643054b1fc3be59477853717-692235eb50fe592fd6d5b7ea,The Blacklist (Plex)
 643054b1fc3be59477853717-693cb1af58076a970420f591,el mueble (plex)
 643054b1fc3be59477853717-695d5d279caacd2e64b7a00c,Movie esphere (plex)
-643054b1fc3be59477853717-695d5d279caacd2e64b7a00c,moviesphere (plex)
 643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0,crimenes reales (plex)
 643054b1fc3be59477853717-666e2178d91d13cb4c8cbb75,naturaleza (plex)
 645a309c5a0cd5000873f609,Pluto Catástrofes
@@ -58,8 +54,6 @@
 6578808014fbe400086e21bc,medium
 7teleValencia,Canal 7 Televalencia
 À Punt,À Punt
-A3 Cine HD.uy,A3cine (tivify)
-A3CINE.es,A3CINE.es
 Acción (Rakuten TV),Acción (Rakuten TV)
 acontra+,acontra+
 Actualidad 360.es,Actualidad 360 (Tivify)
@@ -72,7 +66,6 @@ Andalucía TV,Andalucía TV
 Antena 3 HD,Antena 3 HD
 Aragón TV,Aragón TV
 Atrescine,Atrescine
-Atrescine.ar,A3 Cine (Tivify)
 Atreseries,Atreseries
 AXN HD,AXN HD
 AXN Movies HD,AXN Movies HD
@@ -90,29 +83,22 @@ Betevé,Betevé
 Boing,Boing
 BOM Cine,BOM Cine
 Bon Dia TV,Bon Dia TV
-Bon Dia TV.es,Bon Dia(Tivify)
-Bon.Dia.TV.es,Bon.Dia.TV.es
 Calle 13 HD,Calle 13 HD
 Canal 33.es,CANAL 33 (tivify)
 Canal Cocina,Canal Cocina
 Canal Extremadura,Canal Extremadura
-Canal FlixOlé 1,Canal FlixOlé 1
-Canal FlixOle 1.es,Canal FlixOle 1.es
+Canal FlixOlé 1,Canal FlixOlé 
 Canal FlixOlé 2,Canal FlixOlé 2
-Canal FlixOle 2.es,Canal FlixOle 2.es
 Canal Hollywood HD,Canal Hollywood HD
 Canal Parlamento.es,Canal Parlamento (Tivify)
 Canal Sur Andalucía,Canal Sur Andalucía
 Canal Sur HD,Canal Sur HD
 Canal Terres de l'Ebre,Canal Terres Ebre
-Canal.33.es,CANAL33 (EPG)
-Canal.Parlamento.es,Canal Parlamento (EPG)
 Canal21 Ebre,Canal21 Ebre
 Cine Español (Rakuten TV),Cine Español (Rakuten TV)
 Cine Feel Good,Cine Feel Good
 Cine Friki (Rakuten TV),Cine friki tv
 Cine Friki,Cine Friki
-Cine Friki.es,Cine Friki (Tivify)
 Cines Verdi TV,Cines Verdi TV
 Clan,Clan
 Classica HD,Classica HD
@@ -122,14 +108,12 @@ Comedia (Rakuten TV),Comedia (Rakuten TV)
 Comedy Central HD,Comedy Central HD
 Cosmo HD,Cosmo HD
 Crimen (Rakuten TV),Crimen (Rakuten TV)
-Crimen and Historia.es,Crimen and Historia (Tivify)
 Crimen&amp;Historia,Crimen&amp;Historia
 Concert Channel,Concert Channel
 Cuatro HD,Cuatro HD
 DARK,DARK
 dark-matter-es-new,dark matter
 Daystar.ar,DAYSTAR ESPAÑOL
-Daystar.pe,DAYSTARESPAÑOL
 DAZN 1 HD,DAZN 1 HD
 DAZN 2 HD,DAZN 2 HD
 DAZN F1 HD,DAZN F1 HD
@@ -139,7 +123,6 @@ Discovery,Discovery
 Disney Channel,Disney Channel
 Disney Junior,Disney Junior
 Distrito TV,Distrito TV
-Distrito TV.es,Distrito TV (Tivify)
 Divinity,Divinity
 Djazz.es,Djazz (Tivify)
 DKISS,DKISS
@@ -153,10 +136,9 @@ El Toro TV,El Toro TV
 En Familia (Rakuten TV),En Familia (Rakuten TV)
 Energy,Energy
 Enfamilia,Enfamilia
-Enlace.ar,Enlace.ar
-Enlace.pe,Enlace.pe
+Enlace.ar,Enlace.a
 ES1800003JN,Bbc Food (Samsungtv)
-ES1800005H2,Bbc hostoria (Samsungtv)
+ES1800005H2,Bbc historia (Samsungtv)
 ES2900001DQ,Bbc Series (Samsungtv)
 ES1300002TA,Accion + (Samsungtv)
 ES13000040O,Books (Samsungtv)
@@ -207,9 +189,6 @@ ESBD2300004Y7,Sol Musica (Samsungtv)
 ESBD3400001AA,Negocios TV (Samsungtv)
 ESBD800001RJ,Friki (Samsungtv)
 ES260001081,Rakuten Navidad (Samsungtv)
-IN800001OD,Thats 70 (sg)
-IN8000027E,Thats 80 (sg)
-IN800004YV,Thats 90 (sg)
 iConcerts.es,iConcerts.es
 99992224,buen viaje lg
 lgelc6000004404_ES,Lg 1
@@ -217,25 +196,20 @@ lgelc6000004406_ES,Lg 1+
 lgelc6000011371_ES,Lg film
 lgelc6000011361_ES,Lg spotlight
 Escapa TV,Escapa TV
-EscapaTV.es,Escapa TV (Tivify)
 Esport 3,Esport 3
 Esport3 Catalunya,Esport3 Catalunya
 Estilo y Vida (Rakuten TV),Estilo y vida tv
 etb1,etb1
-etb1.es,etb1.es
 etb2,etb2
-etb2.es,etb2.es
 EuroNews,EuroNews
 Eurosport 1 HD,Eurosport 1 HD
 Eurosport 2,Eurosport 2
 EWTN,EWTN
 Factoría de Ficción,Factoría de Ficción
-Global.Tendencias.TV.es,Global.Tendencias.TV.es
 Global Tendencias,Global Tendencias
 gipsy-kings-rakuten-tv,gipsy kings
 HBO Max Avances,HBO Max Avances
 Historia y Vida,Historia y Vida
-Historia y Vida.es,Historia y Vida (Tivify)
 Historia,Historia
 IB3 TV Illes Balears,IB3 TV Illes Balears
 iConcerts,iConcerts
@@ -248,7 +222,6 @@ La Otra,La Otra
 La Sexta HD,La Sexta HD
 LaLiga TV Hypermotion HD,LaLiga TV Hypermotion HD
 Levante TV,Levante TV
-Levante TV.es,Levante TV(Tivify)
 Lleida TV,Lleida TV
 M+ Acción HD,M+ Acción HD
 M+ Cero,M+ Cero
@@ -277,7 +250,6 @@ Movistar Plus HD,Movistar Plus HD
 Movistar Plus+ HD,Movistar Plus+ HD
 MTV España,MTV España
 Multicine atresplayer,Multicine atresplayer
-Multicine.es,Multicine.es
 MyTime Movie Network (Rakuten TV),MyTime Movie Network (Rakuten TV)
 Nat Geo Wild HD,Nat Geo Wild HD
 National Geographic HD,National Geographic HD
@@ -295,13 +267,9 @@ Pelis Top (Rakuten TV),Pelis top tv
 Películas Románticas (Rakuten TV),Peliculas romanticas tv
 Películas de Acción (Rakuten TV),Peliculas accion tv
 Películas de Drama (Rakuten TV),Peliculas drama tv
-Planeta de Cine.es,Planeta de Cine (Tivify)
 Pocoyó,Pocoyó
 Punt 3,Punt 3
-Punt.3.es,punt3
 Qello concerts,Qello concerts
-Qello Concerts.es,Qello Concerts (Tivify)
-Qello.distro,Qello.distro
 QWest Mix,QWest Mix
 Qwest TV,Qwest TV
 Real Madrid TV,Real Madrid TV
@@ -311,7 +279,6 @@ RunTime Clásicos,RunTime Clásicos
 Runtime Comedia,Runtime Comedia
 Runtime Crimen,Runtime Crimen
 RunTime Familia,RunTime Familia
-Runtime Familia.es,Runtime Familia (Tivify)
 Runtime Romance,Runtime Romance
 Runtime Series,Runtime Series
 Runtime Thriller-Terror,Runtime Thriller-Terror
@@ -320,8 +287,6 @@ SELEKT,SELEKT
 Sin Filtros.es,Sin Filtros (Tivify)
 SkyShowtime,SkyShowtime
 Sol Música,Sol Música
-Solidaria.TV.Argentina.es,Solidaria.TV.Argentina.es
-Solidaria.TV.España.es,Solidaria.TV.España.es
 Solidaria TV España,Solidaria tv
 Somos,Somos
 Sony One Éxitos,Sony One Éxitos
@@ -333,10 +298,9 @@ Sony One Shark Tank,Sony One Shark Tank
 Sony One The Blacklist,Sony One The Blacklist
 Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
-Squirrel.2.es,Squirrel.2.es
 STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
-StingrayiConcerts.at,StingrayiConcerts.at
+StingrayiConcerts.at,iconcerts
 Sundance TV,Sundance Tv
 SX3 Catalunya,SX3 Catalunya
 SX3,SX3
@@ -369,7 +333,6 @@ TVG,TVG
 TVG2,TVG2
 Veo7,Veo7
 Viajes y Sabores,Viajes y Sabores
-Viajes y Sabores.es,Viajes y Sabores (Tivify)
 VinTV,VinTV
 Vivir con gatos,Vivir con gatos
 Vivir con perros,Vivir con perros
