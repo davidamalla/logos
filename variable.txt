@@ -1,2 +1,0 @@
-dias-pasados=3
-dias-futuros=5
