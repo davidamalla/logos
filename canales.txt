@@ -127,6 +127,7 @@ Crimen&amp;Historia,Crimen&amp;Historia
 Concert Channel,Concert Channel
 Cuatro HD,Cuatro HD
 DARK,DARK
+dark-matter-es-new,dark matter
 Daystar.ar,DAYSTAR ESPAÑOL
 Daystar.pe,DAYSTARESPAÑOL
 DAZN 1 HD,DAZN 1 HD
