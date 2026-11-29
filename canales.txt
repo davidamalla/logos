@@ -354,6 +354,7 @@ TRACE Latina,TRACE Latina
 TRACE Urban,TRACE Urban
 Trailers.es,Trailers (Tivify)
 travelxp_travelxp_5,travel xp
+travelxp-es, Travelxp (rakuten)
 TRECE,TRECE
 TV Canaria,TV Canaria
 TV Girona,TV Girona
