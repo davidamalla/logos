@@ -341,6 +341,9 @@ SX3 Catalunya,SX3 Catalunya
 SX3,SX3
 TAC12,TAC12
 TCM HD,TCM HD
+that-s-90s00s,thats 90 (rakuten)
+that-s-70s,thats 70 (rakuten)
+that-s-80s,thats 80 (rakuten)
 Telecinco HD,Telecinco HD
 Teledeporte,Teledeporte
 Telemadrid,Telemadrid
