@@ -245,7 +245,7 @@ M+ Vamos HD,M+ Vamos
 Mega,Mega
 Mezzo Live HD,Mezzo Live HD
 Mezzo,Mezzo
-Movie Music.es,Movie Music (Tivify)
+MovieMusic.es,Movie Music (Tivify)
 Movistar Plus HD,Movistar Plus HD
 Movistar Plus+ HD,Movistar Plus+ HD
 MTV España,MTV España
@@ -284,7 +284,7 @@ Runtime Series,Runtime Series
 Runtime Thriller-Terror,Runtime Thriller-Terror
 SciFi HD,SciFi HD
 SELEKT,SELEKT
-Sin Filtros.es,Sin Filtros (Tivify)
+SinFiltros.e,Sin Filtros (Tivify)
 SkyShowtime,SkyShowtime
 Sol Música,Sol Música
 Solidaria TV España,Solidaria tv
