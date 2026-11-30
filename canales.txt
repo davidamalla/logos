@@ -107,7 +107,6 @@ Comedy Central HD,Comedy Central HD
 Cosmo HD,Cosmo HD
 Crimen (Rakuten TV),Crimen (Rakuten TV)
 Crimen&amp;Historia,Crimen&amp;Historia
-Concert Channel,Concert Channel
 Cuatro HD,Cuatro HD
 DARK,DARK
 dark-matter-es-new,dark matter
@@ -132,7 +131,6 @@ El 9 TV,El 9 TV
 El Toro TV,El Toro TV
 En Familia (Rakuten TV),En Familia (Rakuten TV)
 Energy,Energy
-Enfamilia,Enfamilia
 Enlace.ar,Enlace
 ES1800003JN,Bbc Food (Samsungtv)
 ES1800005H2,Bbc historia (Samsungtv)
@@ -281,7 +279,7 @@ Runtime Series,Runtime Series
 Runtime Thriller-Terror,Runtime Thriller-Terror
 SciFi HD,SciFi HD
 SELEKT,SELEKT
-SinFiltros.e,Sin Filtros (Tivify)
+SinFiltros.es,Sin Filtros (Tivify)
 SkyShowtime,SkyShowtime
 Sol Música,Sol Música
 Solidaria TV España,Solidaria tv
@@ -318,7 +316,7 @@ TPA Asturias,TPA Asturias
 TRACE Latina,TRACE Latina
 TRACE Urban,TRACE Urban
 travelxp_travelxp_5,travel xp
-travelxp-es, Travelxp (rakuten)
+travelxp-es,Travelxp (rakuten)
 TRECE,TRECE
 TV Canaria,TV Canaria
 TV Girona,TV Girona
