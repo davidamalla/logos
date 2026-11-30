@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 30/11/2026 14:39" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 30/11/2026 15:02" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="TVE 24">
     <display-name>TVE 24</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/24%20Horas.png" />
@@ -146691,355 +146691,6 @@ sobrevivir a las duras condiciones.</desc>
       <value>12</value>
     </rating>
   </programme>
-<programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Impactando Las Naciones</title>
-<sub-title>
-</sub-title>
-<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129103000 +0000" stop="20261129110000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129110000 +0000" stop="20261129113000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Adoración en casa</title>
-<sub-title>
-</sub-title>
-<desc>Videos de alabanza y adoración.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129113000 +0000" stop="20261129120000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Camino a la victoria</title>
-<sub-title>
-</sub-title>
-<desc>Análisis, expectativas y entrevistas sobre el partido decisivo entre los Eagles y los Chiefs.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Samuel Rodriguez</title>
-<sub-title>
-</sub-title>
-<desc>Un programa religioso encabezado por el reverendo Samuel Rodríguez.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>The Supernatural Now</title>
-<sub-title>
-</sub-title>
-<desc>Con Guillermo Maldonado, líder apostólico del Ministerio del Rey Jesús en Miami, parte de una red de iglesias en los EE.UU. y América Latina.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jentezen Franklin</title>
-<sub-title>
-</sub-title>
-<desc>La realidad de las relaciones con Dios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Impactando Las Naciones</title>
-<sub-title>
-</sub-title>
-<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>El programa de John Ankerberg</title>
-<sub-title>
-</sub-title>
-<desc>John Ankerberg, experto en apologética cristiana, presenta toda clase de dudas espirituales contemporáneas y defiende la validez de la Biblia para lograr responderlas.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>En familia con Luis y Kristen</title>
-<sub-title>
-</sub-title>
-<desc>Enseñanzas dinámicas de Luis y Kristen Román, quienes responden las preguntas más relevantes sobre matrimonio, hijos, hogar, salud familiar y Dios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Andrés Spyker de Más vida</title>
-<sub-title>
-</sub-title>
-<desc>Un mensaje fresco de la palabra de Dios con una aplicación práctica para la vida.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129160000 +0000" stop="20261129170000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>El cielo en la Tierra</title>
-<sub-title>
-</sub-title>
-<desc>Predicación de la Iglesia Cristiana &quot;El lugar de su presencia&quot; en Bogotá, Colombia. Con temas relevantes y prácticos, aplicables a la vida diaria y consejos bíblicos para alentar, animar y reflexionar en toda situación.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129170000 +0000" stop="20261129173000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>The Supernatural Now</title>
-<sub-title>
-</sub-title>
-<desc>Con Guillermo Maldonado, líder apostólico del Ministerio del Rey Jesús en Miami, parte de una red de iglesias en los EE.UU. y América Latina.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Fe y fuego : Cantando</title>
-<sub-title>Cantando</sub-title>
-<desc>Samuel Rodríguez presenta las mejores conferencias de Latinoamérica. Los predicadores que están cambiando el mundo para Cristo.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Escrito está</title>
-<sub-title>
-</sub-title>
-<desc>Un programa cristiano internacional de televisión que se dedica a compartir el entendimiento de la palabra de Dios con las personas de todo el mundo.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Andrew Wommack: La verdad del evangelio</title>
-<sub-title>
-</sub-title>
-<desc>Un programa que enseña el amor incondicional, la gracia de Dios y los principios bíblicos.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Aqua viva</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio de corte cultural y educativo que se centra en el agua como elemento vital, explorando su importancia en la salud, la naturaleza y la vida cotidiana.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Adoración en casa</title>
-<sub-title>
-</sub-title>
-<desc>Videos de alabanza y adoración.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129210000 +0000" stop="20261129213000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Fe y fuego : Una piedra es suficiente</title>
-<sub-title>Una piedra es suficiente</sub-title>
-<desc>David no era el rey de Israel, pero se enfrentó a Goliat. Tomó cinco piedras, aunque una fue suficiente para vencer al gigante.</desc>
-<episode-num system="xmltv_ns">.7.</episode-num>
-</programme>
-<programme start="20261129213000 +0000" stop="20261129220000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Andrés Spyker de Más vida</title>
-<sub-title>
-</sub-title>
-<desc>Un mensaje fresco de la palabra de Dios con una aplicación práctica para la vida.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>En familia con Luis y Kristen</title>
-<sub-title>
-</sub-title>
-<desc>Enseñanzas dinámicas de Luis y Kristen Román, quienes responden las preguntas más relevantes sobre matrimonio, hijos, hogar, salud familiar y Dios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Dios de milagros</title>
-<sub-title>
-</sub-title>
-<desc>Experimenta el poder sanador de Dios, con las palabras ungidas del pastor Hernán Castaño en Dios de Milagros. ¡Desata el mover de Dios en tu familia!</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129233000 +0000" stop="20261130000000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Descubriendo al Jesús judío</title>
-<sub-title>
-</sub-title>
-<desc>El rabino mesiánico K.A. Schneider, un judío que cree en Jesús y en los mensajeros apocalípticos del Señor, comparte la palabra de Dios con claridad y la verdadera pasión del Espíritu Santo.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>The Potter&apos;s Touch</title>
-<sub-title>
-</sub-title>
-<desc>El obispo T.D. Jakes ofrece soluciones prácticas y espirituales a las preguntas más difíciles de la vida, incluidos los tabúes y los problemas ocultos.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130003000 +0000" stop="20261130013000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>El cielo en la Tierra</title>
-<sub-title>
-</sub-title>
-<desc>Predicación de la Iglesia Cristiana &quot;El lugar de su presencia&quot; en Bogotá, Colombia. Con temas relevantes y prácticos, aplicables a la vida diaria y consejos bíblicos para alentar, animar y reflexionar en toda situación.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Aqua viva</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio de corte cultural y educativo que se centra en el agua como elemento vital, explorando su importancia en la salud, la naturaleza y la vida cotidiana.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130020000 +0000" stop="20261130023000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>El programa de John Ankerberg</title>
-<sub-title>
-</sub-title>
-<desc>John Ankerberg, experto en apologética cristiana, presenta toda clase de dudas espirituales contemporáneas y defiende la validez de la Biblia para lograr responderlas.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Michael A. Youssef</title>
-<sub-title>
-</sub-title>
-<desc>El Dr. Michael Youssef se encarga de proclamar apasionadamente la verdad a través de sus ministerios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Descubriendo al Jesús judío</title>
-<sub-title>
-</sub-title>
-<desc>El rabino mesiánico K.A. Schneider, un judío que cree en Jesús y en los mensajeros apocalípticos del Señor, comparte la palabra de Dios con claridad y la verdadera pasión del Espíritu Santo.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130033000 +0000" stop="20261130040000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Dr. David Jeremiah</title>
-<sub-title>
-</sub-title>
-<desc>Enseñanza práctica de la Biblia.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Aqua viva</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio de corte cultural y educativo que se centra en el agua como elemento vital, explorando su importancia en la salud, la naturaleza y la vida cotidiana.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>A toda luz</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio lleno de vida, con conversaciones y risas que inspiran. Voces dinámicas y temas relevantes para acercarse más a Dios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130053000 +0000" stop="20261130060000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Impactando Las Naciones</title>
-<sub-title>
-</sub-title>
-<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130060000 +0000" stop="20261130063000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jentezen Franklin</title>
-<sub-title>
-</sub-title>
-<desc>La realidad de las relaciones con Dios.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130063000 +0000" stop="20261130070000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Samuel Rodriguez</title>
-<sub-title>
-</sub-title>
-<desc>Un programa religioso encabezado por el reverendo Samuel Rodríguez.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130070000 +0000" stop="20261130073000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Joni Table Talk</title>
-<sub-title>
-</sub-title>
-<desc>Joni y sus invitados conversan con franqueza e ingenio sobre una amplia variedad de cuestiones relevantes, temas controvertidos y noticias de gran repercusión.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Jason Lozano</title>
-<sub-title>
-</sub-title>
-<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130080000 +0000" stop="20261130083000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Reflections</title>
-<sub-title>
-</sub-title>
-<desc>Himnos familiares y música original acompañan las Escrituras en un tiempo diario de oración y meditación.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130083000 +0000" stop="20261130093000 +0000" channel="DAYSTAR ESPAÑOL">
-<title>Reflections</title>
-<sub-title>
-</sub-title>
-<desc>Himnos familiares y música original acompañan las Escrituras en un tiempo diario de oración y meditación.</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
 <programme start="20261130093000 +0000" stop="20261130103000 +0000" channel="DAYSTAR ESPAÑOL">
 <title>El cielo en la Tierra</title>
 <sub-title>
@@ -148783,6 +148434,356 @@ sobrevivir a las duras condiciones.</desc>
 <sub-title>
 </sub-title>
 <desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Sin miedo a nada</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio que te enseña a romper los temores de tu vida y desarrollar una mentalidad ganadora.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>En contacto con el Dr. Charles Stanley</title>
+<sub-title>
+</sub-title>
+<desc>El Dr. Stanley usa la historia de la obediencia de Noé con Dios como ejemplos de su propia vida para discutir cómo escuchar, confiar y obedecer al Señor.</desc>
+<episode-num system="xmltv_ns">.54.</episode-num>
+</programme>
+<programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Michael A. Youssef</title>
+<sub-title>
+</sub-title>
+<desc>El Dr. Michael Youssef se encarga de proclamar apasionadamente la verdad a través de sus ministerios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206020000 +0000" stop="20261206030000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>El lugar de su presencia</title>
+<sub-title>
+</sub-title>
+<desc>Se presentan prédicas relevantes, prácticas y claras.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>En contacto con el Dr. Charles Stanley</title>
+<sub-title>
+</sub-title>
+<desc>El Dr. Stanley usa la historia de la obediencia de Noé con Dios como ejemplos de su propia vida para discutir cómo escuchar, confiar y obedecer al Señor.</desc>
+<episode-num system="xmltv_ns">.54.</episode-num>
+</programme>
+<programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Samuel Rodriguez</title>
+<sub-title>
+</sub-title>
+<desc>Un programa religioso encabezado por el reverendo Samuel Rodríguez.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206040000 +0000" stop="20261206043000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Impactando Las Naciones</title>
+<sub-title>
+</sub-title>
+<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206043000 +0000" stop="20261206050000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Michael A. Youssef</title>
+<sub-title>
+</sub-title>
+<desc>El Dr. Michael Youssef se encarga de proclamar apasionadamente la verdad a través de sus ministerios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jason Lozano</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Dr. David Jeremiah</title>
+<sub-title>
+</sub-title>
+<desc>Enseñanza práctica de la Biblia.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>En familia con Luis y Kristen</title>
+<sub-title>
+</sub-title>
+<desc>Enseñanzas dinámicas de Luis y Kristen Román, quienes responden las preguntas más relevantes sobre matrimonio, hijos, hogar, salud familiar y Dios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206063000 +0000" stop="20261206070000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Samuel Rodriguez</title>
+<sub-title>
+</sub-title>
+<desc>Un programa religioso encabezado por el reverendo Samuel Rodríguez.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Michael A. Youssef</title>
+<sub-title>
+</sub-title>
+<desc>El Dr. Michael Youssef se encarga de proclamar apasionadamente la verdad a través de sus ministerios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206073000 +0000" stop="20261206080000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Descubriendo al Jesús judío</title>
+<sub-title>
+</sub-title>
+<desc>El rabino mesiánico K.A. Schneider, un judío que cree en Jesús y en los mensajeros apocalípticos del Señor, comparte la palabra de Dios con claridad y la verdadera pasión del Espíritu Santo.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206080000 +0000" stop="20261206083000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jentezen Franklin</title>
+<sub-title>
+</sub-title>
+<desc>La realidad de las relaciones con Dios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Fe y fuego</title>
+<sub-title>
+</sub-title>
+<desc>Samuel Rodríguez presenta las mejores conferencias de Latinoamérica. Los predicadores que están cambiando el mundo para Cristo.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Reflections</title>
+<sub-title>
+</sub-title>
+<desc>Himnos familiares y música original acompañan las Escrituras en un tiempo diario de oración y meditación.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206100000 +0000" stop="20261206103000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Impactando Las Naciones</title>
+<sub-title>
+</sub-title>
+<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206103000 +0000" stop="20261206110000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jason Lozano</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206110000 +0000" stop="20261206113000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Adoración en casa</title>
+<sub-title>
+</sub-title>
+<desc>Videos de alabanza y adoración.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206113000 +0000" stop="20261206120000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Camino a la victoria</title>
+<sub-title>
+</sub-title>
+<desc>Análisis, expectativas y entrevistas sobre el partido decisivo entre los Eagles y los Chiefs.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206120000 +0000" stop="20261206123000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Samuel Rodriguez</title>
+<sub-title>
+</sub-title>
+<desc>Un programa religioso encabezado por el reverendo Samuel Rodríguez.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206123000 +0000" stop="20261206130000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>The Supernatural Now</title>
+<sub-title>
+</sub-title>
+<desc>Con Guillermo Maldonado, líder apostólico del Ministerio del Rey Jesús en Miami, parte de una red de iglesias en los EE.UU. y América Latina.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206130000 +0000" stop="20261206133000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jason Lozano</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206133000 +0000" stop="20261206140000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jentezen Franklin</title>
+<sub-title>
+</sub-title>
+<desc>La realidad de las relaciones con Dios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Impactando Las Naciones</title>
+<sub-title>
+</sub-title>
+<desc>Un programa que trata sobre los problemas de la comunidad, en lo cultural, en la integración e intervención en el ámbito religioso.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>El programa de John Ankerberg</title>
+<sub-title>
+</sub-title>
+<desc>John Ankerberg, experto en apologética cristiana, presenta toda clase de dudas espirituales contemporáneas y defiende la validez de la Biblia para lograr responderlas.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206150000 +0000" stop="20261206153000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>En familia con Luis y Kristen</title>
+<sub-title>
+</sub-title>
+<desc>Enseñanzas dinámicas de Luis y Kristen Román, quienes responden las preguntas más relevantes sobre matrimonio, hijos, hogar, salud familiar y Dios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206153000 +0000" stop="20261206160000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Andrés Spyker de Más vida</title>
+<sub-title>
+</sub-title>
+<desc>Un mensaje fresco de la palabra de Dios con una aplicación práctica para la vida.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>El cielo en la Tierra</title>
+<sub-title>
+</sub-title>
+<desc>Predicación de la Iglesia Cristiana &quot;El lugar de su presencia&quot; en Bogotá, Colombia. Con temas relevantes y prácticos, aplicables a la vida diaria y consejos bíblicos para alentar, animar y reflexionar en toda situación.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>The Supernatural Now</title>
+<sub-title>
+</sub-title>
+<desc>Con Guillermo Maldonado, líder apostólico del Ministerio del Rey Jesús en Miami, parte de una red de iglesias en los EE.UU. y América Latina.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Fe y fuego</title>
+<sub-title>
+</sub-title>
+<desc>Samuel Rodríguez presenta las mejores conferencias de Latinoamérica. Los predicadores que están cambiando el mundo para Cristo.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206180000 +0000" stop="20261206183000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Escrito está</title>
+<sub-title>
+</sub-title>
+<desc>Un programa cristiano internacional de televisión que se dedica a compartir el entendimiento de la palabra de Dios con las personas de todo el mundo.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206183000 +0000" stop="20261206190000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jason Lozano</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206190000 +0000" stop="20261206193000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Andrew Wommack: La verdad del evangelio</title>
+<sub-title>
+</sub-title>
+<desc>Un programa que enseña el amor incondicional, la gracia de Dios y los principios bíblicos.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Jason Lozano</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio religioso de la mano del pastor Jason Lozano.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206200000 +0000" stop="20261206203000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Aqua viva</title>
+<sub-title>
+</sub-title>
+<desc>Un espacio de corte cultural y educativo que se centra en el agua como elemento vital, explorando su importancia en la salud, la naturaleza y la vida cotidiana.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206203000 +0000" stop="20261206210000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Adoración en casa</title>
+<sub-title>
+</sub-title>
+<desc>Videos de alabanza y adoración.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Fe y fuego</title>
+<sub-title>
+</sub-title>
+<desc>Samuel Rodríguez presenta las mejores conferencias de Latinoamérica. Los predicadores que están cambiando el mundo para Cristo.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206213000 +0000" stop="20261206220000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Andrés Spyker de Más vida</title>
+<sub-title>
+</sub-title>
+<desc>Un mensaje fresco de la palabra de Dios con una aplicación práctica para la vida.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206220000 +0000" stop="20261206223000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>En familia con Luis y Kristen</title>
+<sub-title>
+</sub-title>
+<desc>Enseñanzas dinámicas de Luis y Kristen Román, quienes responden las preguntas más relevantes sobre matrimonio, hijos, hogar, salud familiar y Dios.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206223000 +0000" stop="20261206230000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>Dios de milagros</title>
+<sub-title>
+</sub-title>
+<desc>Experimenta el poder sanador de Dios, con las palabras ungidas del pastor Hernán Castaño en Dios de Milagros. ¡Desata el mover de Dios en tu familia!</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>El lugar de su presencia</title>
+<sub-title>
+</sub-title>
+<desc>Se presentan prédicas relevantes, prácticas y claras.</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="DAYSTAR ESPAÑOL">
+<title>The Potter&apos;s Touch</title>
+<sub-title>
+</sub-title>
+<desc>El obispo T.D. Jakes ofrece soluciones prácticas y espirituales a las preguntas más difíciles de la vida, incluidos los tabúes y los problemas ocultos.</desc>
 <episode-num system="xmltv_ns">
 </episode-num>
 </programme>
@@ -194304,366 +194305,6 @@ sobrevivir a las duras condiciones.</desc>
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-<programme start="20261129030000 +0000" stop="20261129040000 +0000" channel="Enlace">
-<title>Aquí entre nos</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129040000 +0000" stop="20261129053000 +0000" channel="Enlace">
-<title>Especial - Acción de Gracias</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129053000 +0000" stop="20261129060000 +0000" channel="Enlace">
-<title>Compañía de mujeres</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129060000 +0000" stop="20261129063000 +0000" channel="Enlace">
-<title>Misterios de Israel</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129063000 +0000" stop="20261129070000 +0000" channel="Enlace">
-<title>Mundo cristiano</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129070000 +0000" stop="20261129073000 +0000" channel="Enlace">
-<title>Superlibro</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129073000 +0000" stop="20261129080000 +0000" channel="Enlace">
-<title>Cánticos de amor</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129080000 +0000" stop="20261129083000 +0000" channel="Enlace">
-<title>Sueños sin límites</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129083000 +0000" stop="20261129100000 +0000" channel="Enlace">
-<title>Especial - Acción de Gracias</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129100000 +0000" stop="20261129103000 +0000" channel="Enlace">
-<title>Cartas abiertas</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129103000 +0000" stop="20261129110000 +0000" channel="Enlace">
-<title>El estudio de San Mateo</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129110000 +0000" stop="20261129113000 +0000" channel="Enlace">
-<title>Toda la Biblia juntos</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129113000 +0000" stop="20261129120000 +0000" channel="Enlace">
-<title>Especial</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="Enlace">
-<title>Escrito está</title>
-<sub-title>Episodio: Entre dos caminos</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="Enlace">
-<title>Mensajes de vida</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129130000 +0000" stop="20261129133000 +0000" channel="Enlace">
-<title>Sueños sin límites</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129133000 +0000" stop="20261129140000 +0000" channel="Enlace">
-<title>Camino de fe del creyente</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="Enlace">
-<title>Es sobrenatural</title>
-<sub-title>Episodio: Nevo</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="Enlace">
-<title>Joel</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129150000 +0000" stop="20261129153000 +0000" channel="Enlace">
-<title>Camino a la victoria</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129153000 +0000" stop="20261129160000 +0000" channel="Enlace">
-<title>Arraigadas en Jesús</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129160000 +0000" stop="20261129163000 +0000" channel="Enlace">
-<title>Más vida</title>
-<sub-title>Episodio: Fe para lo imposible</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="Enlace">
-<title>En contacto Charles Stanley</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129170000 +0000" stop="20261129173000 +0000" channel="Enlace">
-<title>Guía para padres</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="Enlace">
-<title>The Mercy Ships</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129180000 +0000" stop="20261129183000 +0000" channel="Enlace">
-<title>Disruptivas</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129183000 +0000" stop="20261129190000 +0000" channel="Enlace">
-<title>Dios de Milagros</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129190000 +0000" stop="20261129193000 +0000" channel="Enlace">
-<title>Reflexión espiritual</title>
-<sub-title>Episodio: Necio</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129193000 +0000" stop="20261129200000 +0000" channel="Enlace">
-<title>Disfrutando la vida diaria</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129200000 +0000" stop="20261129203000 +0000" channel="Enlace">
-<title>Para que el mundo sepa</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129203000 +0000" stop="20261129210000 +0000" channel="Enlace">
-<title>Vida real</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129210000 +0000" stop="20261129213000 +0000" channel="Enlace">
-<title>Una palabra del corazón de Dios</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129213000 +0000" stop="20261129220000 +0000" channel="Enlace">
-<title>El centro en casa</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="Enlace">
-<title>Iglesia Lakewood</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="Enlace">
-<title>En casa con...</title>
-<sub-title>Episodio: Podridos</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Enlace">
-<title>Vida nueva para el mundo</title>
-<sub-title>Episodio: El reloj profético de la ultima generación - Parte 1</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="Enlace">
-<title>Camino a la victoria</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Enlace">
-<title>El lugar de su presencia</title>
-<sub-title>Episodio: Â¿Por qué Dios se tarda en cumplir sus promesas?</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="Enlace">
-<title>Respuestas con Bayless Conley</title>
-<sub-title>Episodio: Â¿El enojo es bueno para ti?</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="Enlace">
-<title>Prestonwood con Gilberto Corredera</title>
-<sub-title>Episodio: En misión</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
-<programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="Enlace">
-<title>Experiencia más vida</title>
-<sub-title>
-</sub-title>
-<desc>
-</desc>
-<episode-num system="xmltv_ns">
-</episode-num>
-</programme>
 <programme start="20261130030000 +0000" stop="20261130033000 +0000" channel="Enlace">
 <title>Camino de fe del creyente</title>
 <sub-title>
@@ -195002,6 +194643,377 @@ sobrevivir a las duras condiciones.</desc>
 <programme start="20261201020000 +0000" stop="20261201023000 +0000" channel="Enlace">
 <title>Show de la fe</title>
 <sub-title>Episodio: Sin condenación</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201023000 +0000" stop="20261201030000 +0000" channel="Enlace">
+<title>Casa de Dios</title>
+<sub-title>Episodio: Enigma de la fe</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201030000 +0000" stop="20261201033000 +0000" channel="Enlace">
+<title>Todo es posible - Episodio: Llenando el ...</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="Enlace">
+<title>Especial</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201040000 +0000" stop="20261201043000 +0000" channel="Enlace">
+<title>La voz de victoria del creyente</title>
+<sub-title>Episodio: El estilo de vida del reino de Dios</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201043000 +0000" stop="20261201050000 +0000" channel="Enlace">
+<title>Sexo divino</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201050000 +0000" stop="20261201060000 +0000" channel="Enlace">
+<title>Vida nueva para el mundo</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201060000 +0000" stop="20261201063000 +0000" channel="Enlace">
+<title>Respuestas con Bayless Conley</title>
+<sub-title>Episodio: Jonás: Â¿El enojo es bueno para ti?</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201063000 +0000" stop="20261201070000 +0000" channel="Enlace">
+<title>Proclamación</title>
+<sub-title>Episodio: La fe que vence la opresión mental - Parte 2</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="Enlace">
+<title>Cánticos de amor</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201073000 +0000" stop="20261201083000 +0000" channel="Enlace">
+<title>Especial - Infantil</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="Enlace">
+<title>Tesoros</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="Enlace">
+<title>Vida nueva para el mundo</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201100000 +0000" stop="20261201103000 +0000" channel="Enlace">
+<title>Disfrutando la vida diaria</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201103000 +0000" stop="20261201110000 +0000" channel="Enlace">
+<title>Vida real</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="Enlace">
+<title>Toda la Biblia juntos</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="Enlace">
+<title>En buena ora</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201120000 +0000" stop="20261201123000 +0000" channel="Enlace">
+<title>Casa de Dios</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201123000 +0000" stop="20261201130000 +0000" channel="Enlace">
+<title>Joel</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="Enlace">
+<title>Enlace Ora</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="Enlace">
+<title>Camino a la victoria</title>
+<sub-title>Episodio: El reino venidero</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="Enlace">
+<title>Otoniel Font</title>
+<sub-title>Episodio: Primero conexión, fe, luego milagros</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="Enlace">
+<title>Especial</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="Enlace">
+<title>Aquí entre nos</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201160000 +0000" stop="20261201163000 +0000" channel="Enlace">
+<title>Esperanza hoy</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201163000 +0000" stop="20261201170000 +0000" channel="Enlace">
+<title>Reporte vida</title>
+<sub-title>Episodio: Sorprendido por su amor</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201170000 +0000" stop="20261201173000 +0000" channel="Enlace">
+<title>Disruptivas</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201173000 +0000" stop="20261201180000 +0000" channel="Enlace">
+<title>Íl puede hacerlo de nuevo</title>
+<sub-title>Episodio: Sed llenos del espíritu</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201180000 +0000" stop="20261201183000 +0000" channel="Enlace">
+<title>En casa con...</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201183000 +0000" stop="20261201190000 +0000" channel="Enlace">
+<title>El lugar de su presencia</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="Enlace">
+<title>The Mercy Ships</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="Enlace">
+<title>En contacto</title>
+<sub-title>Episodio: Jesús el príncipe de paz</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201200000 +0000" stop="20261201203000 +0000" channel="Enlace">
+<title>Más que vencedores</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201203000 +0000" stop="20261201210000 +0000" channel="Enlace">
+<title>Guardianes del muro</title>
+<sub-title>Episodio: Lo que vienen - Parte 2</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201210000 +0000" stop="20261201213000 +0000" channel="Enlace">
+<title>Ministración con Joe Ferreyra</title>
+<sub-title>Episodio: Liberación en la mente</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201213000 +0000" stop="20261201220000 +0000" channel="Enlace">
+<title>Dios de Milagros</title>
+<sub-title>Episodio: Apagando dardos de fuego</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201220000 +0000" stop="20261201223000 +0000" channel="Enlace">
+<title>La voz de victoria del creyente</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201223000 +0000" stop="20261201230000 +0000" channel="Enlace">
+<title>En Dios confiamos</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201230000 +0000" stop="20261201233000 +0000" channel="Enlace">
+<title>Otoniel Font</title>
+<sub-title>Episodio: Primero conexión, fe, luego milagros</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261201233000 +0000" stop="20261202000000 +0000" channel="Enlace">
+<title>Esperanza hoy</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261202000000 +0000" stop="20261202010000 +0000" channel="Enlace">
+<title>Aquí entre nos</title>
+<sub-title>
+</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261202010000 +0000" stop="20261202013000 +0000" channel="Enlace">
+<title>Íl puede hacerlo de nuevo</title>
+<sub-title>Episodio: Sed llenos del espíritu</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261202013000 +0000" stop="20261202020000 +0000" channel="Enlace">
+<title>Palabra Pura</title>
+<sub-title>Episodio: Advertencia Zona de corrientes - Parte 2</sub-title>
+<desc>
+</desc>
+<episode-num system="xmltv_ns">
+</episode-num>
+</programme>
+<programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="Enlace">
+<title>Show de la fe</title>
+<sub-title>Episodio: La palabra de Dios produce Buenos frutos</sub-title>
 <desc>
 </desc>
 <episode-num system="xmltv_ns">
