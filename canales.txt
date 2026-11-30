@@ -83,7 +83,6 @@ Boing,Boing
 BOM Cine,BOM Cine
 Bon Dia TV,Bon Dia TV
 Calle 13 HD,Calle 13 HD
-Canal 33.es,CANAL 33 (tivify)
 Canal Cocina,Canal Cocina
 Canal Extremadura,Canal Extremadura
 Canal FlixOlé 1,Canal FlixOlé 
