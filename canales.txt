@@ -71,6 +71,10 @@ AXN HD,AXN HD
 AXN Movies HD,AXN Movies HD
 Baby TV,Baby TV
 Barcelona TV,Barcelona TV
+BBCEarth.es,bbc earth (tivify)
+BBCFood.es,bbc food (tivify)
+BBCHistory.es,bbc history (tivify)
+BBCLifestyle.es,bbc lifestyle (tivify)
 BBC Drama,BBC Drama
 BBC Earth,BBC Earth
 BBC Food,BBC Food
