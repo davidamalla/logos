@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 03/12/2026 03:02" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 03/12/2026 03:15" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="TVE 24">
     <display-name>TVE 24</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/24%20Horas.png" />
@@ -6067,24 +6067,6 @@
     <category>Movie</category>
     <category>Science fiction</category>
   </programme>
-<programme start="20261202215332 +0000" stop="20261202234932 +0000" channel="Pluto Cine Estelar">
-<title lang="es">Réquiem Por Un Sueño</title>
-<desc lang="es">Cuatro personas luchan contra drogadicciones cada vez más insaciables, y a pesar de sus buenas intenciones, las drogas ganan y sus vidas entran en una espiral sin control.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 18</value>
-</rating>
-</programme>
-<programme start="20261202234932 +0000" stop="20261203022032 +0000" channel="Pluto Cine Estelar">
-<title lang="es">Un asunto real</title>
-<desc lang="es">Osamu y su hijo encuentran a una niña en la calle, aterida de frío. A pesar de sobrevivir con dificultades gracias a pequeños robos, la familia es feliz, hasta que un incidente imprevisto revela un secreto que pone a prueba los lazos que les unen.</desc>
-<category lang="es">Películas</category>
-<icon src="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
 <programme start="20261203022032 +0000" stop="20261203041632 +0000" channel="Pluto Cine Estelar">
 <title lang="es">Réquiem Por Un Sueño</title>
 <desc lang="es">Cuatro personas luchan contra drogadicciones cada vez más insaciables, y a pesar de sus buenas intenciones, las drogas ganan y sus vidas entran en una espiral sin control.</desc>
@@ -6102,6 +6084,21 @@
 <rating>
 <value>Age 12</value>
 </rating>
+</programme>
+<programme start="20261203055530 +0000" stop="20261203075437 +0000" channel="Pluto Cine Estelar">
+<title lang="es">Escándalo</title>
+<desc lang="es">Basado en el escándalo Profumo de 1963, un romance entre una bailarina exótica y el ministro de guerra sacude al gobierno británico.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203075437 +0000" stop="20261203093250 +0000" channel="Pluto Cine Estelar">
+<title lang="es">Un mes en el campo</title>
+<desc lang="es">Cinco siglos atrás, un mural fue creado en una iglesia rural al norte de Inglaterra, para ser luego cubierto bajo capas de pintura blanca. Tom Birkin, veterano de la Primera Guerra Mundial, llega al pequeño pueblo para restaurar el mural, en contra de los deseos del Reverendo y gran parte del pueblo, quienes lo ven como un intruso que llega para alterar el orden establecido.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/5f1ac1f1b66c76000790ef27/featuredImage.jpg?w=768&amp;h=432" />
 </programme>
   <programme start="20261202223155 +0000" stop="20261203000111 +0000" channel="Pluto Cine Acción">
     <title>Justicia americana</title>
@@ -6210,24 +6207,6 @@
     <category>Comedy</category>
     <category>Movie</category>
   </programme>
-<programme start="20261202223155 +0000" stop="20261203000111 +0000" channel="Pluto Cine Acción">
-<title lang="es">Justicia americana</title>
-<desc lang="es">El imprudente oficial de policía de Los Ángeles Jack Justice llega a un pequeño pueblo de Texas donde policías corruptos abusan de su poder y decide tomar la justicia por su mano.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
-<programme start="20261203000111 +0000" stop="20261203014150 +0000" channel="Pluto Cine Acción">
-<title lang="es">El amor mata</title>
-<desc lang="es">Un asesino a sueldo enviado para eliminar a un objetivo termina protegiéndola tras descubrir la verdadera conspiración detrás del encargo.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
 <programme start="20261203014150 +0000" stop="20261203032110 +0000" channel="Pluto Cine Acción">
 <title lang="es">El Gran Dolor</title>
 <desc lang="es">En este nuevo caso, Nick Tschiller y Yalcin Guemer continúan librando la amarga batalla con el clan Astan, pero cuando Nick descubre que los políticos alemanes son los grandes beneficiarios de los crímenes de los Astans, su exmujer y su hija son secuestradas para presionar al detective.</desc>
@@ -6242,6 +6221,24 @@
 <desc lang="es">Un ferroviario en la China de 1941 lucha contra los japoneses para lograr comida para los pobres. Pronto se embarcarán en una misión suicida para volar un puente.</desc>
 <category lang="es">Drama</category>
 <icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203053810 +0000" stop="20261203074110 +0000" channel="Pluto Cine Acción">
+<title lang="es">Junglee: Alma Salvaje</title>
+<desc lang="es">Un veterano de guerra vuelve a casa, a la reserva de elefantes de su padre, donde tendrá que luchar contra unos cazadores furtivos.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203074110 +0000" stop="20261203092027 +0000" channel="Pluto Cine Acción">
+<title lang="es">Bienvenido A Hamburgo</title>
+<desc lang="es">En su primera misión en el Departamento Estatal de Investigación Criminal) Nick Tschiller es requerido para investigar el interior de un apartamento. Al hacerlo, se desata una tormenta: el apartamento resulta ser un escondite para prostitutas menores de edad. Se produce un brutal tiroteo que resulta en la muerte de tres  miembris del Clan Astan, que controla el barrio rojo de Hamburgo.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/featuredImage.jpg?w=768&amp;h=432" />
 <rating>
 <value>Age 12</value>
 </rating>
@@ -6353,24 +6350,6 @@
     <category>Comedy</category>
     <category>Movie</category>
   </programme>
-<programme start="20261202215045 +0000" stop="20261202233545 +0000" channel="Pluto Cine Comedia">
-<title lang="es">Mi Amigo Raffi</title>
-<desc lang="es">Sammy, de ocho años, tiene pequeño roedor que no es un hamster cualquiera: no sólo puede jugar al fútbol sino que también puede detectar materiales de contrabando. Un día Raffi desaparece pero nadie tiempo para ayudarle a buscarlo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 7</value>
-</rating>
-</programme>
-<programme start="20261202233545 +0000" stop="20261203013045 +0000" channel="Pluto Cine Comedia">
-<title lang="es">Storm y la carta prohibida de Lutero</title>
-<desc lang="es">Storm Voeten, hijo del copista Klaas Voeten, se convierte en la diana de una cacería de la Inquisición. Ayudado por Marieke, una misteriosa chica que vive en las cloacas de Antwerp, Storm es capturado en una carrera contrarreloj para salvar a su padre.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 7</value>
-</rating>
-</programme>
 <programme start="20261203013045 +0000" stop="20261203030445 +0000" channel="Pluto Cine Comedia">
 <title lang="es">Dinosaurios</title>
 <desc lang="es">Tres niños que viajan en el tiempo 65 millones de años atrás, donde son recogidos por una mamá dinosaurio.</desc>
@@ -6393,6 +6372,24 @@
 <title lang="es">Una momia divertida: La esfinge de Shákaba</title>
 <desc lang="es">En un aburrido pueblo en el que nunca pasa nada, un chico encuentra una momia viva en su habitación. Este es el comienzo de una increíble amistad que le llevará a aprender sobre la vida.</desc>
 <category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 7</value>
+</rating>
+</programme>
+<programme start="20261203060045 +0000" stop="20261203073945 +0000" channel="Pluto Cine Comedia">
+<title lang="es">La historia de Wim de la A a la Z</title>
+<desc lang="es">Wim, de nueve años, vive en un orfanato y sueña con ir a la escuela. En lugar de eso es obligado a trabajar en el sótano del orfanato fabricando escobas ilegales.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 7</value>
+</rating>
+</programme>
+<programme start="20261203073945 +0000" stop="20261203090806 +0000" channel="Pluto Cine Comedia">
+<title lang="es">V.O.S.: Versión original subtitulada</title>
+<desc lang="es">Un juego entre dos parejas, entre cuatro personajes. Cuatro visiones de una misma historia. Cuatro maneras de vivirla. Una comedia centrada en las relaciones personales, el amor y la amistad.</desc>
+<category lang="es">Películas</category>
 <icon src="https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/featuredImage_1769092378954.jpg?w=768&amp;h=432" />
 <rating>
 <value>Age 7</value>
@@ -7097,54 +7094,6 @@
     <category>Series</category>
     <category>Children</category>
   </programme>
-<programme start="20261202223701 +0000" stop="20261202230701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261202230701 +0000" stop="20261202233701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261202233701 +0000" stop="20261203000701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203000701 +0000" stop="20261203003701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203003701 +0000" stop="20261203010701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203010701 +0000" stop="20261203013701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203013701 +0000" stop="20261203020701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203020701 +0000" stop="20261203023701 +0000" channel="bob esponja">
-<title lang="es">Bob Esponja</title>
-<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
 <programme start="20261203023701 +0000" stop="20261203030701 +0000" channel="bob esponja">
 <title lang="es">Bob Esponja</title>
 <desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
@@ -7170,6 +7119,54 @@
 <icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
 </programme>
 <programme start="20261203043701 +0000" stop="20261203050701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203050701 +0000" stop="20261203053701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203053701 +0000" stop="20261203060701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203060701 +0000" stop="20261203063701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203063701 +0000" stop="20261203070701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203070701 +0000" stop="20261203073701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203073701 +0000" stop="20261203080701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203080701 +0000" stop="20261203083701 +0000" channel="bob esponja">
+<title lang="es">Bob Esponja</title>
+<desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203083701 +0000" stop="20261203090701 +0000" channel="bob esponja">
 <title lang="es">Bob Esponja</title>
 <desc lang="es">¿Quién vive en la piña debajo del mar? ¡Bob Esponja! Sumérgete en Fondo de Bikini para vivir las aventuras más desternillantes con Bob Esponja, Patricio y Calamardo.</desc>
 <category lang="es">Niños y familia</category>
@@ -8112,24 +8109,6 @@
     <category>Horror</category>
     <category>Movie</category>
   </programme>
-<programme start="20261202214408 +0000" stop="20261202233008 +0000" channel="Pluto Horror">
-<title lang="es">Exorcismus</title>
-<desc lang="es">Harta de un ambiente familiar que considera excesivamente asfixiante y autoritario, Emma Evans, una adolescente problemática e insatisfecha, decide liberarse de esa atmófera opresiva.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6267d4d1fb694f0007a6af0e/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
-<programme start="20261202233008 +0000" stop="20261203011353 +0000" channel="Pluto Horror">
-<title lang="es">Buenos Vecinos</title>
-<desc lang="es">Victor es nuevo en Montreal e intenta hacerse amigo de Spencer, que está en silla de ruedas, y de Louise, amante de los gatos, pero todo el mundo está nervioso porque un asesino en serie está aterrorizando el barrio.</desc>
-<category lang="es">Películas</category>
-<icon src="https://images.pluto.tv/channels/6267d4d1fb694f0007a6af0e/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
 <programme start="20261203011353 +0000" stop="20261203030153 +0000" channel="Pluto Horror">
 <title lang="es">Dagon, La Secta Del Mar</title>
 <desc lang="es">Basada en la historia de H.P. Lovecraft. Unos náufragos llegan a un pueblo, donde los residentes se convierten en peces.</desc>
@@ -8151,6 +8130,24 @@
 <programme start="20261203044753 +0000" stop="20261203063253 +0000" channel="Pluto Horror">
 <title lang="es">C.H.U.D. - Caníbales Humanoides Ululantes Demoníacos</title>
 <desc lang="es">Una extraña serie de desapariciones repentinas en las calles de la ciudad de Nueva York parece apuntar hacia algo desagradable que vive en las alcantarillas.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6267d4d1fb694f0007a6af0e/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203063253 +0000" stop="20261203081153 +0000" channel="Pluto Horror">
+<title lang="es">El señor de las moscas</title>
+<desc lang="es">La película está ambientada en un futuro 1984, durante el cual está en marcha una guerra nuclear. Durante una tormenta, un avión que transportaba a unos niños ingleses, rescatados de la ciudad en guerra, se estrella cerca de una isla desierta.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6267d4d1fb694f0007a6af0e/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203081153 +0000" stop="20261203094753 +0000" channel="Pluto Horror">
+<title lang="es">The dead girl</title>
+<desc lang="es">El asesinato de una joven reúne las historias de cinco mujeres: Lonely Arden descubre el cuerpo, Leah cree que la víctima puede ser su hermana desaparecida. Melora cree que es su hija, mientras que Ruth hace un descubrimiento aterrador.</desc>
 <category lang="es">Drama</category>
 <icon src="https://images.pluto.tv/channels/6267d4d1fb694f0007a6af0e/featuredImage.jpg?w=768&amp;h=432" />
 <rating>
@@ -8633,54 +8630,6 @@
     <category>Series</category>
     <category>Children</category>
   </programme>
-<programme start="20261202223900 +0000" stop="20261202230900 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez... El hombre: La belle-epoque</title>
-<desc lang="es">Freud estudia los sueños, Rutherford las estructuras del átomo, Einstein la relatividad. En París, se prepara la exposición universal y construyen el metropolitano, el metro… Pero, ¿cómo se podrá respirar bajo tierra?</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261202230900 +0000" stop="20261202234000 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez... El hombre: Los años de la locura</title>
-<desc lang="es">Desde la época de Leonardo da Vinci, la aviación ha progresado mucho. Hasta tal punto que jugará un gran rol en la primera guerra mundial.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261202234000 +0000" stop="20261203000900 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez... El hombre: Érase una vez... la Tierra</title>
-<desc lang="es">1969. Los primeros pasos de Neil Armstrong sobre la luna son retransmitidos por televisión. ¡Qué tiempos! Se habla de energía nuclear, energía solar, y ya se empieza a hablar de contaminación…</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203000900 +0000" stop="20261203003700 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez… Los exploradores: Los primeros navegantes</title>
-<desc lang="es">Todos los descubrimientos de tiempos pasados se realizaron en emarcaciones. Esto comenzó con los medios más simples: botes de troncos, balsas y cualquier cosa que pudiera flotar.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203003700 +0000" stop="20261203010600 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez… Los exploradores: Alejandro Magno</title>
-<desc lang="es">En el año 400 AC… Mientras Grecia vive a las sombras del imperio Persa., Alejandro crece en el pequeño reino de Macedonia. Desde muy joven es entrenado para la guerra y  aprende de la mano de Aristóteles los preceptos de la sabiduría.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203010600 +0000" stop="20261203013500 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez… Los exploradores: Erik el Rojo</title>
-<desc lang="es">500 años antes de Cristóbal Colón los vikingos fueron los primeros en descubrir América. Entre ellos estaba Erik el Rojo, así lo llamaban porque su cabello rojo era reconocible incluso desde la distancia.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203013500 +0000" stop="20261203020400 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez… Los exploradores: Gengis Kan</title>
-<desc lang="es">Su nombre es Temudjin, es un niño nómada y algún día se convertirá en uno de los más grandes conquistadores de todos los tiempos: Gengis Khan. Su padre muere cuando aún es un niño.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
-<programme start="20261203020400 +0000" stop="20261203023300 +0000" channel="Canal Érase una vez">
-<title lang="es">Érase una vez… Los exploradores: Ibn Battuta</title>
-<desc lang="es">1325. Un joven bereber llamado Ibn Battuta sale de Marruecos en peregrinación a La Meca, como debe hacer todo buen musulmán. Poco sabe él, ni sus padres, sobre el viaje que está a punto de emprender.</desc>
-<category lang="es">Niños y familia</category>
-<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
-</programme>
 <programme start="20261203023300 +0000" stop="20261203030100 +0000" channel="Canal Érase una vez">
 <title lang="es">Érase una vez… Los exploradores: Los grandes juncos</title>
 <desc lang="es">Cuando Marco Polo llegó a China a finales del siglo XIII quedó especialmente impresionado por cinco barcos gigantes.</desc>
@@ -8714,6 +8663,54 @@
 <programme start="20261203045600 +0000" stop="20261203052500 +0000" channel="Canal Érase una vez">
 <title lang="es">Érase una vez… Los exploradores: Magallanes y El Cano</title>
 <desc lang="es">En 1518, El joven Fernando Magallanes y su amigo el  astrónomo Rui Faliero visitan  la corte  del rey de España Carlos V para presentarle un asombroso proyecto; querían encontrar el camino occidental hacia India.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203052500 +0000" stop="20261203055400 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Cabeza de Vaca</title>
+<desc lang="es">En el año 1528 América es aún un continente inexplorado…Cinco carabelas llegan a la costa de Florida  y 600 hombres desembarcan, bajo las órdenes del conquistador Pánfilo de Navaez.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203055400 +0000" stop="20261203062300 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Bering</title>
+<desc lang="es">En 1689 Pedro el Grande es coronado Zar del imperio Ruso. Quiere abrir su país tanto hacia el este como hacia el oeste.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203062300 +0000" stop="20261203065200 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Bougainville</title>
+<desc lang="es">La exploración de Océano Pacífico fue  una de los intentos  más repetidos en la historia de humanidad.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203065200 +0000" stop="20261203072100 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Bruce y las fuentes del Nilo</title>
+<desc lang="es">James Bruce fue un descendiente de la Antigua casa real Escocesa que  al conseguir prosperidad pudo realizar su sueño de encontrar el naciente del Nilo. Bruce supuso que el naciente  estaría en el lago Tana en Abisina, que hoy pertenece a Etiopia.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203072100 +0000" stop="20261203075000 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: La Condamine</title>
+<desc lang="es">En 1735, los científicos franceses estaban  discutiendo si la tierra tenía forma de patata, o más bien  de manzana o pera.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203075000 +0000" stop="20261203081900 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: James Cook</title>
+<desc lang="es">En 1764, el Almirantazgo británico aumenta la presión para seguir adelante con la carrera para dominar uno de los últimos lugares desconocidos sobre la tierra.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203081900 +0000" stop="20261203084800 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Humboldt</title>
+<desc lang="es">Alexander von Humboldt nació  en 1769. Sus padres fueron  grandes terratenientes  de  Prusia, y entre sus amigos estaban Goethe, Schiller, Fichte y Schelling.</desc>
+<category lang="es">Niños y familia</category>
+<icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
+</programme>
+<programme start="20261203084800 +0000" stop="20261203091700 +0000" channel="Canal Érase una vez">
+<title lang="es">Érase una vez… Los exploradores: Lewis y Clark</title>
+<desc lang="es">Meriwether Lewis nació  en 1774 en Estados Unidos,  en el condado de Albermarle. Y William Clark n en 1770 en Carolina. Ellos representan la inmensa  expedición del lejano  oeste.</desc>
 <category lang="es">Niños y familia</category>
 <icon src="https://images.pluto.tv/channels/63c69c87808b740007599fe1/featuredImage.jpg?w=768&amp;h=432" />
 </programme>
@@ -12297,42 +12294,6 @@
     <category>Series</category>
     <category>Drama</category>
   </programme>
-<programme start="20261202223900 +0000" stop="20261202234328 +0000" channel="cherif">
-<title lang="es">Cherif</title>
-<desc lang="es">En la víspera de una operación a corazón abierto, ¡comienza una carrera contrarreloj para nuestros dos héroes!</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261202234328 +0000" stop="20261203004331 +0000" channel="cherif">
-<title lang="es">Cherif</title>
-<desc lang="es">Cherif y Briard investigan el asesinato de un teniente antes de su partida a Mali, descubriendo los códigos de honor de una familia militar.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261203004331 +0000" stop="20261203014540 +0000" channel="cherif">
-<title lang="es">Cherif</title>
-<desc lang="es">Un joven prodigio es asesinado tras la desaparición de un famoso violín rojo. Cherif y Briard se adentran en las rivalidades familiares.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261203014540 +0000" stop="20261203024608 +0000" channel="cherif">
-<title lang="es">Cherif</title>
-<desc lang="es">Cherif y Briard investigan el asesinato de una joven polaca.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
 <programme start="20261203024608 +0000" stop="20261203035106 +0000" channel="cherif">
 <title lang="es">Cherif</title>
 <desc lang="es">Un presentador de radio cruel con sus oyentes lo paga con su vida. Cherif y Briard se sumergen en la locura de los fans y los desafíos de las redes sociales.</desc>
@@ -12354,6 +12315,42 @@
 <programme start="20261203045631 +0000" stop="20261203055828 +0000" channel="cherif">
 <title lang="es">Cherif</title>
 <desc lang="es">Un bombero es encontrado envenenado en su camión. Cherif y Briard deben revelar lo inconfesable, más allá del prestigio del uniforme.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203055828 +0000" stop="20261203065849 +0000" channel="cherif">
+<title lang="es">Cherif</title>
+<desc lang="es">Cherif y Briard buscan a un asesino que solo ataca a abogados, mientras intentan mantener separadas sus vidas profesionales y personales.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203065849 +0000" stop="20261203075711 +0000" channel="cherif">
+<title lang="es">Cherif</title>
+<desc lang="es">Cherif y Briard investigan el asesinato de un psiquiatra con la ayuda de un actor, Tom Duval. ¿Cayó la víctima en su propia trampa de auto-sugestión?</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203075711 +0000" stop="20261203085722 +0000" channel="cherif">
+<title lang="es">Cherif</title>
+<desc lang="es">Cherif y Briard investigan un asesinato en un centro para sordos. Deberán aprender a leer entre líneas en un mundo de silencio.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203085722 +0000" stop="20261203095850 +0000" channel="cherif">
+<title lang="es">Cherif</title>
+<desc lang="es">Cherif, testigo de un asesinato, sufre amnesia tras un accidente. ¿Podrá resolver el caso sin recordar los últimos cinco años de su vida?</desc>
 <category lang="es">Drama</category>
 <icon src="https://images.pluto.tv/channels/66d71c656b63480008cf0427/featuredImage_1730321215739.jpg?w=768&amp;h=432" />
 <rating>
@@ -12654,51 +12651,6 @@
     <category>Crime</category>
     <category>Drama</category>
   </programme>
-<programme start="20261202224755 +0000" stop="20261202233532 +0000" channel="medium">
-<title lang="es">Medium</title>
-<desc lang="es">El fantasma del agente Cooper regresa para ayudar, pero Allison sospecha de sus intenciones. Mientras, Joe evalúa a un aspirante con ayuda de las visiones de Ariel, quien revela un inquietante secreto.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
-<programme start="20261202233532 +0000" stop="20261203002305 +0000" channel="medium">
-<title lang="es">Medium</title>
-<desc lang="es">Allison sueña con ataques a parejas que ven un concurso con máquina de la verdad. Al despertar, empieza a oír un sonido similar cada vez que alguien miente.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261203002305 +0000" stop="20261203011019 +0000" channel="medium">
-<title lang="es">Medium</title>
-<desc lang="es">Devalos pide ayuda para encontrar a una mujer desaparecida. Aunque sus hijos denuncian su ausencia, Allison sospecha que uno de ellos podría estar implicado, por su pasado complicado.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261203011019 +0000" stop="20261203015716 +0000" channel="medium">
-<title lang="es">Medium</title>
-<desc lang="es">Allison sueña que un desconocido le dispara a ella y Devalos. Al despertar, está cinco años en el pasado, embarazada de Marie y aún sin conocer a Devalos ni a Scanlon.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
-<programme start="20261203015716 +0000" stop="20261203024237 +0000" channel="medium">
-<title lang="es">Medium: Sospechas y certezas</title>
-<desc lang="es">Allison se cuestiona sus poderes cuando su antiguo jefe le pide ayuda para seleccionar al jurado del caso de un presunto asesino que puede ser condenado a pena de muerte. La mujer duda si el hombre que es juzgado es realmente culpable o no.</desc>
-<category lang="es">Drama</category>
-<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
-<rating>
-<value>Age 12</value>
-</rating>
-</programme>
 <programme start="20261203024237 +0000" stop="20261203033023 +0000" channel="medium">
 <title lang="es">Medium: Un par de elecciones</title>
 <desc lang="es">Allison sueña que un hombre y una mujer cometen un supuesto asesinato y después se suicidan. Posteriormente, Devalos le presenta a un amigo, el detective Lee Scanlon, cuya hermana y cuñado murieron en circunstancias similares.</desc>
@@ -12720,6 +12672,60 @@
 <programme start="20261203041600 +0000" stop="20261203050338 +0000" channel="medium">
 <title lang="es">Medium: Salto al vacío</title>
 <desc lang="es">Allison investiga un supuesto caso de suicidio de una chica que tenía una cita con el hijo de un cargo importante. Cuando el cuerpo es encontrado en un barranco, las nuevas evidencias implican al defensor del distrito.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203050338 +0000" stop="20261203055107 +0000" channel="medium">
+<title lang="es">Medium: Afortunado</title>
+<desc lang="es">Después de que Alison tiene un sueño terrible en el que su hermano soldado muere, recibe una sorpresa en la puerta de su casa.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203055107 +0000" stop="20261203063709 +0000" channel="medium">
+<title lang="es">Medium: Codificado</title>
+<desc lang="es">Ariel, la hija de Allison, sueña que es una joven llamada Sarah cautiva de un ogro en un castillo.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203063709 +0000" stop="20261203072407 +0000" channel="medium">
+<title lang="es">Medium: Al otro lado de las vías</title>
+<desc lang="es">Allison lleva varias noches sin poder dormir. Un extraño sueño se lo impide todas las noches. En una fiesta, Allison conoce a un médico dedicado a investigar casos como el suyo.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203072407 +0000" stop="20261203081017 +0000" channel="medium">
+<title lang="es">Medium: Me casé con una adivina</title>
+<desc lang="es">Allison tiene la gripe. En su convalecencia, disfruta de una antigua serie de los 60, una de sus favoritas cuando era pequeña. La serie fue suspendida tras un escabroso suceso: el actor protagonista, Henry Stoller.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203081017 +0000" stop="20261203085803 +0000" channel="medium">
+<title lang="es">Medium: La vaca de la señora O'Leary</title>
+<desc lang="es">La evidencia muestra que un piloto es efectivamente culpable del asesinato de su esposa. Sin embargo, en el sueño de Allison, cuando el piloto es encarcelado, se produce un accidente aéreo donde mueren cientos de personas.</desc>
+<category lang="es">Drama</category>
+<icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
+<rating>
+<value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203085803 +0000" stop="20261203094535 +0000" channel="medium">
+<title lang="es">Medium: El fantasma de Phoenix (parte 1)</title>
+<desc lang="es">Después de ver al capitán Kenneth Push en una visión en la escena de un crimen, Allison pide su ayuda para encontrar a un asesino en serie. Sin embargo, la única forma en que el Capitán Push puede ayudar es, literalmente, arriesgando su vida.</desc>
 <category lang="es">Drama</category>
 <icon src="https://images.pluto.tv/channels/6578808014fbe400086e21bc/featuredImage.jpg?w=768&amp;h=432" />
 <rating>
@@ -155966,46 +155972,6 @@
 			<value>16</value>
 		</rating>
 	</programme>
-  <programme start="20261202192420 +0100" stop="20261202210829 +0100" channel="dark matter">
-    <title lang="es">Acusado de Asesinato</title>
-    <desc lang="es">Shannon Hughes y Mark Sullivan investigan la misteriosa muerte de un hombre muy querido en la ciudad al que le gustaba contar historias y buscar tesoros.</desc>
-    <category lang="es">Películas</category>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261202210829 +0100" stop="20261202224748 +0100" channel="dark matter">
-    <title lang="es">Tombstone Rashomon</title>
-    <desc lang="es">The Tombstone story told in the style of the Japanese classic "Rashomon", where we see history from several perspectives including that of Wyatt Earp, Doc Holliday, Kate, Ike Clanton, Colonel Hafford and Johnny Behan.</desc>
-    <category lang="es">Películas</category>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261202224748 +0100" stop="20261203002117 +0100" channel="dark matter">
-    <title lang="es">El ataúd de cristal (TV Cut)</title>
-    <desc lang="es">Un maníaco atrapa a una actriz en una limusina y le da órdenes a través de un altavoz distorsionado. Ella debe cumplir con sus demandas trastornadas si alguna vez quiere volver a salir de la limusina.</desc>
-    <category lang="es">Películas</category>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261203002117 +0100" stop="20261203022025 +0100" channel="dark matter">
-    <title lang="es">Dead Awake</title>
-    <desc lang="es">Dylan, a young man working at a funeral parlor, is trying to unravel a mystery that shattered his life ten years earlier. After faking his own funeral to see who will show up, he befriends a mysterious street junkie and is reunited with an old love from his past. The lives of these three characters are transformed by supernatural forces as Dylan discovers that no one is who they seem to be.</desc>
-    <category lang="es">Películas</category>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261203022025 +0100" stop="20261203034509 +0100" channel="dark matter">
-    <title lang="es">Blood Feast</title>
-    <desc lang="es">A serial killer is on the loose and he's gathering body parts to perform rituals to bring an Egyptian goddess back to life.</desc>
-    <category lang="es">Películas</category>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261203034509 +0100" stop="20261203051506 +0100" channel="dark matter">
     <title lang="es">Creeps</title>
     <desc lang="es">Two friends Johnny and Jack go out in the woods looking for a body of a missing person who is thought to have been murdered by a serial killer in a small town.</desc>
@@ -156214,9 +156180,57 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261204182726 +0100" stop="20261204202229 +0100" channel="dark matter">
+  <programme start="20261204182726 +0100" stop="20261204202230 +0100" channel="dark matter">
     <title lang="es">El Tiempo de Los Monstruos</title>
     <desc lang="es">Víctor, que dice haber rodado algunas películas que no ha conseguido estrenar, reúne alrededor de su lecho de muerte a sus más fieles colaboradores, con el fin de representar su obra póstuma.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261204202230 +0100" stop="20261204220717 +0100" channel="dark matter">
+    <title lang="es">Amelia 2.0</title>
+    <desc lang="es">Cuando el marido de una mujer moribunda es abordado por una corporación pionera en un nuevo programa para extender la vida a través de la robótica, quedan atrapados en un debate público sobre la relación del ser humano con la tecnología.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261204220717 +0100" stop="20261204232103 +0100" channel="dark matter">
+    <title lang="es">La Rusa</title>
+    <desc lang="es">Tito es un hombre de 50 anos que atraviesa una crisis personal y decide regresar a su ciudad. Cuando llega, se encuentra con un pueblo mucho mas tranquilo y deprimido, dominado por la familia Crespo.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261204232103 +0100" stop="20261205010546 +0100" channel="dark matter">
+    <title lang="es">Un misterio para Aurora Teagarden: Ultima escena en vida</title>
+    <desc lang="es">Robin es acusado de asesinar a una actriz de Hollywood mientras trabajaba en un rodaje. Aurora Teagarden ayudara al escritor a demostrar su inocencia.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205010546 +0100" stop="20261205021931 +0100" channel="dark matter">
+    <title lang="es">La Rusa</title>
+    <desc lang="es">Tito es un hombre de 50 años que atraviesa una crisis personal y decide regresar a su ciudad. Cuando llega, se encuentra con un pueblo mucho más tranquilo y deprimido, dominado por la familia Crespo.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205021931 +0100" stop="20261205032305 +0100" channel="dark matter">
+    <title lang="es">Lake Nowhere</title>
+    <desc lang="es">From the vaults of the golden age of slasher films comes LAKE NOWHERE, a raucous, bloody romp which resurrects the thrill of gory midnight movies for an hour-long plunge into the depths of horror. Inspired by the dusty days of VHS, LAKE NOWHERE is preceded by original trailers &amp; commercials, replicating the experience of watching a long lost bootleg tape.</desc>
+    <category lang="es">Películas</category>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205032305 +0100" stop="20261205043455 +0100" channel="dark matter">
+    <title lang="es">Family Covenant</title>
+    <desc lang="es">A band goes into the woods looking for inspiration and get picked off one by one.</desc>
     <category lang="es">Películas</category>
     <rating system="ES">
       <value>12</value>
@@ -207565,30 +207579,6 @@
       <value>12</value>
     </rating>
   </programme>
-<programme start="20261202222542 +0000" stop="20261202233438 +0000" channel="buen viaje lg">
-<title lang="es">Vascos por el Mundo</title>
-<desc lang="es">En el episodio de hoy viajamos a Edimburgo, una ciudad escocesa de castillos, callejones medievales y ambiente literario.</desc>
-<category lang="es">Estilo de vida y cultura</category>
-<icon src="https://image.xumo.com/v1/assets/asset/XM0T9DKFX8JP8D/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
-</programme>
-<programme start="20261202233438 +0000" stop="20261203003642 +0000" channel="buen viaje lg">
-<title lang="es">Latinos por el Mundo</title>
-<desc lang="es">Latinos por el mundo llega a Hawái, un archipiélago formado por siete islas que forman el estado numero cincuenta de los EEUU, aterrizamos en Honolulu, en busca de latinos que nos enseñen sus paradisiacas playas, su cultura polinesia, lugares históricos como la base de Pearl Harbor y su sello mas inconfundible el surf.</desc>
-<category lang="es">Estilo de vida y cultura</category>
-<icon src="https://image.xumo.com/v1/assets/asset/XM0I8N0AZRYYAV/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
-</programme>
-<programme start="20261203003642 +0000" stop="20261203014544 +0000" channel="buen viaje lg">
-<title lang="es">Chiloé, Una Aventura Ultratrail</title>
-<desc lang="es">Zigor Iturrieta visita Portugal, Estrela Orion Belt.</desc>
-<category lang="es">Estilo de vida y cultura</category>
-<icon src="https://image.xumo.com/v1/assets/asset/XM01OIR1BHFJVK/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
-</programme>
-<programme start="20261203014544 +0000" stop="20261203024510 +0000" channel="buen viaje lg">
-<title lang="es">Historias a Bocados</title>
-<desc lang="es">Kinkin bañales, explica a ander en que consiste la carrera de layas el dia de san saturnino.</desc>
-<category lang="es">Estilo de vida y cultura</category>
-<icon src="https://image.xumo.com/v1/assets/asset/XM07BRJUQ4VCSD/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
-</programme>
 <programme start="20261203024510 +0000" stop="20261203031419 +0000" channel="buen viaje lg">
 <title lang="es">Trip Ecuador</title>
 <desc lang="es">Visitaremos varios lugares del Ecuador para conocer su gente, sus raíces, sus costumbres y toda la belleza de cada lugar de este maravilloso país latinoamericano.</desc>
@@ -207619,44 +207609,29 @@
 <category lang="es">Estilo de vida y cultura</category>
 <icon src="https://image.xumo.com/v1/assets/asset/XM0DHHIK9E27ZI/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
 </programme>
-<programme start="20261202220000 +0000" stop="20261202234000 +0000" channel="Lg 1">
-<title lang="es">Rancho Esperanza</title>
-<desc lang="es">Una chica y su madre corren el peligro de perder su rancho tras la muerte de su padre militar. Con un poco de ayuda de su majestuoso caballo blanco, idean un plan para salvar el rancho y aprenden a nunca perder la esperanza.</desc>
-<category lang="es">Drama</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/hoperanch_las_1920x1080.jpg" />
-<rating>
-<value>Age 13</value>
-</rating>
+<programme start="20261203060529 +0000" stop="20261203070733 +0000" channel="buen viaje lg">
+<title lang="es">Latinos por el Mundo</title>
+<desc lang="es">Latinos por el mundo llega a Hawái, un archipiélago formado por siete islas que forman el estado numero cincuenta de los EEUU, aterrizamos en Honolulu, en busca de latinos que nos enseñen sus paradisiacas playas, su cultura polinesia, lugares históricos como la base de Pearl Harbor y su sello mas inconfundible el surf.</desc>
+<category lang="es">Estilo de vida y cultura</category>
+<icon src="https://image.xumo.com/v1/assets/asset/XM0I8N0AZRYYAV/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
 </programme>
-<programme start="20261202234000 +0000" stop="20261203002000 +0000" channel="Lg 1">
-<title lang="es">The Outpost, Season: 4, Episode: 9</title>
-<desc lang="es">Talon and Zed see ominous visions beneath the Outpost. Garret tests his relationship with Talon.</desc>
-<category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/the_outpost_series_widescreen.jpg" />
+<programme start="20261203070733 +0000" stop="20261203074019 +0000" channel="buen viaje lg">
+<title lang="es">Descubrir</title>
+<desc lang="es">Descubrimos Ceilán: Aukana, Anuradhapura, Dambulla, Sigiriya. Aprendemos a cocinar cingales y hacemos un safari en Minneriya. Seguimos hacia Polonnaruwa, Gal Vihara, Nalanda Gedige y Kandy. Visitamos las tierras del té: Nuwara Eliya, Ella y Tissamaharana, cerca del Parque de Yala. Y ya en la costa: Mirissa, Galle, Welligama y Negombo para acabar en Colombo.</desc>
+<category lang="es">Estilo de vida y cultura</category>
+<icon src="https://image.xumo.com/v1/assets/asset/XM0F70DCD97D5S/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
 </programme>
-<programme start="20261203002000 +0000" stop="20261203011000 +0000" channel="Lg 1">
-<title lang="es">The Outpost, Season: 4, Episode: 10</title>
-<desc lang="es">Talon and Luna return to a familiar tomb. Janzo and Wren are held captive beneath the Outpost.</desc>
-<category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/the_outpost_series_widescreen.jpg" />
+<programme start="20261203074019 +0000" stop="20261203081318 +0000" channel="buen viaje lg">
+<title lang="es">Descubrir</title>
+<desc lang="es">Descubrimos Kerala en el extremo sur de la India. Comenzamos en las tierras del té, en Munnar y seguimos hasta los célebres Backwaters, un espectacular entramado de canales en la zona más pintoresca del estado. Continuamos hacia la playa de Marari donde descubrimos los secretos del Ayurveda antes de terminar el viaje en la histórica Fort Kochi.</desc>
+<category lang="es">Estilo de vida y cultura</category>
+<icon src="https://image.xumo.com/v1/assets/asset/XM0ORWRC37IJ44/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
 </programme>
-<programme start="20261203011000 +0000" stop="20261203020000 +0000" channel="Lg 1">
-<title lang="es">Mutant X - ES, Season: 3, Episode: 6</title>
-<desc lang="es">El equipo de Mutante X es llamado para investigar sucesos extraños en un hospital local.</desc>
-<category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/mutantxcas_episodethumbnails03e06.jpg" />
-<rating>
-<value>Age 16</value>
-</rating>
-</programme>
-<programme start="20261203020000 +0000" stop="20261203025000 +0000" channel="Lg 1">
-<title lang="es">Mutant X - ES, Season: 3, Episode: 7</title>
-<desc lang="es">El equipo de Mutante X inicia una misión para encontrar y capturar a un super-mutante con poderes divinos.</desc>
-<category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/mutantxcas_episodethumbnails03e07.jpg" />
-<rating>
-<value>Age 16</value>
-</rating>
+<programme start="20261203081318 +0000" stop="20261203091316 +0000" channel="buen viaje lg">
+<title lang="es">Historias a Bocados</title>
+<desc lang="es">Maider unda, deportista olimpica es del barrio de olaeta de aramaio recibe la visita de ander ahora que esta al frente de la queseria familiar .</desc>
+<category lang="es">Estilo de vida y cultura</category>
+<icon src="https://image.xumo.com/v1/assets/asset/XM054XIPNAE6FF/1920x1080.jpg?fb=https%3A%2F%2Fimage.xumo.com%2Fv1%2Fchannels%2Fchannel%2F99992224%2F1920x1080.jpg%3Ftype%3DchannelTile" />
 </programme>
 <programme start="20261203025000 +0000" stop="20261203050000 +0000" channel="Lg 1">
 <title lang="es">Operación Repo, Season: 2, Episode: 95</title>
@@ -207676,32 +207651,50 @@
 <value>Age 16</value>
 </rating>
 </programme>
-<programme start="20261202230000 +0000" stop="20261203004000 +0000" channel="Lg 1+">
-<title lang="es">Rancho Esperanza</title>
-<desc lang="es">Una chica y su madre corren el peligro de perder su rancho tras la muerte de su padre militar. Con un poco de ayuda de su majestuoso caballo blanco, idean un plan para salvar el rancho y aprenden a nunca perder la esperanza.</desc>
-<category lang="es">Drama</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/hoperanch_las_1920x1080.jpg" />
+<programme start="20261203053000 +0000" stop="20261203060000 +0000" channel="Lg 1">
+<title lang="es">Forensic Files, Season: 14, Episode: 16</title>
+<desc lang="es">En 2008, el desarrollador inmobiliario de Colorado Alan Helmick fue encontrado muerto a tiros en su casa.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/forensicfilescas_episodethumbnail_s14e16.jpg" />
 <rating>
-<value>Age 13</value>
+<value>Age 16</value>
 </rating>
 </programme>
-<programme start="20261203004000 +0000" stop="20261203012000 +0000" channel="Lg 1+">
-<title lang="es">The Outpost, Season: 4, Episode: 9</title>
-<desc lang="es">Talon and Zed see ominous visions beneath the Outpost. Garret tests his relationship with Talon.</desc>
+<programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Lg 1">
+<title lang="es">Trajectory - Hitos de la Exploración Espacial, Season: 1, Episode: 5</title>
+<desc lang="es">El Proyecto Géminis avanza: la NASA perfecciona las técnicas necesarias para el encuentro.</desc>
 <category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/the_outpost_series_widescreen.jpg" />
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/trajectory_es_1920x1080.jpg" />
 </programme>
-<programme start="20261203012000 +0000" stop="20261203021000 +0000" channel="Lg 1+">
-<title lang="es">The Outpost, Season: 4, Episode: 10</title>
-<desc lang="es">Talon and Luna return to a familiar tomb. Janzo and Wren are held captive beneath the Outpost.</desc>
+<programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Lg 1">
+<title lang="es">Trajectory - Hitos de la Exploración Espacial, Season: 1, Episode: 6</title>
+<desc lang="es">Proyecto Gemini: Acoplamiento y EVA - En la fase final del programa Gemini, la NASA lucha con el acoplamiento y las caminatas espaciales.</desc>
 <category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/the_outpost_series_widescreen.jpg" />
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/trajectory_es_1920x1080.jpg" />
 </programme>
-<programme start="20261203021000 +0000" stop="20261203030000 +0000" channel="Lg 1+">
-<title lang="es">Mutant X - ES, Season: 3, Episode: 6</title>
-<desc lang="es">El equipo de Mutante X es llamado para investigar sucesos extraños en un hospital local.</desc>
+<programme start="20261203070000 +0000" stop="20261203080000 +0000" channel="Lg 1">
+<title lang="es">Andromeda - ES, Season: 1, Episode: 8</title>
+<desc lang="es">Un agujero negro permite a Dylan comunicarse con su ex prometida, 300 años en el pasado.</desc>
 <category lang="es">Entretenimiento</category>
-<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/mutantxcas_episodethumbnails03e06.jpg" />
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/andromedacas_episodethumbnails01e08.jpg" />
+<rating>
+<value>Age 16</value>
+</rating>
+</programme>
+<programme start="20261203080000 +0000" stop="20261203090000 +0000" channel="Lg 1">
+<title lang="es">Andromeda - ES, Season: 1, Episode: 9</title>
+<desc lang="es">Dylan es encarcelado en un planeta carcelario y debe organizar una fuga mientras su tripulación intenta organizar su propio rescate.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/andromedacas_episodethumbnails01e09.jpg" />
+<rating>
+<value>Age 16</value>
+</rating>
+</programme>
+<programme start="20261203090000 +0000" stop="20261203100000 +0000" channel="Lg 1">
+<title lang="es">Mutant X - ES, Season: 3, Episode: 8</title>
+<desc lang="es">Jesse se reconecta con su ex cuando Mutante X descubre que su empresa manipula cultivos.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/mutantxcas_episodethumbnails03e08.jpg" />
 <rating>
 <value>Age 16</value>
 </rating>
@@ -207722,6 +207715,54 @@
 <icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/operacionrepo_1920x1080.jpg" />
 <rating>
 <value>Age 12</value>
+</rating>
+</programme>
+<programme start="20261203060000 +0000" stop="20261203063000 +0000" channel="Lg 1+">
+<title lang="es">Forensic Files, Season: 14, Episode: 15</title>
+<desc lang="es">En 2003, Kathy Lorick fue asesinada en una pista para correr en Concord, California.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/forensicfilescas_episodethumbnail_s14e15.jpg" />
+<rating>
+<value>Age 16</value>
+</rating>
+</programme>
+<programme start="20261203063000 +0000" stop="20261203070000 +0000" channel="Lg 1+">
+<title lang="es">Forensic Files, Season: 14, Episode: 16</title>
+<desc lang="es">En 2008, el desarrollador inmobiliario de Colorado Alan Helmick fue encontrado muerto a tiros en su casa.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/forensicfilescas_episodethumbnail_s14e16.jpg" />
+<rating>
+<value>Age 16</value>
+</rating>
+</programme>
+<programme start="20261203070000 +0000" stop="20261203073000 +0000" channel="Lg 1+">
+<title lang="es">Trajectory - Hitos de la Exploración Espacial, Season: 1, Episode: 5</title>
+<desc lang="es">El Proyecto Géminis avanza: la NASA perfecciona las técnicas necesarias para el encuentro.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/trajectory_es_1920x1080.jpg" />
+</programme>
+<programme start="20261203073000 +0000" stop="20261203080000 +0000" channel="Lg 1+">
+<title lang="es">Trajectory - Hitos de la Exploración Espacial, Season: 1, Episode: 6</title>
+<desc lang="es">Proyecto Gemini: Acoplamiento y EVA - En la fase final del programa Gemini, la NASA lucha con el acoplamiento y las caminatas espaciales.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/trajectory_es_1920x1080.jpg" />
+</programme>
+<programme start="20261203080000 +0000" stop="20261203090000 +0000" channel="Lg 1+">
+<title lang="es">Andromeda - ES, Season: 1, Episode: 8</title>
+<desc lang="es">Un agujero negro permite a Dylan comunicarse con su ex prometida, 300 años en el pasado.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/andromedacas_episodethumbnails01e08.jpg" />
+<rating>
+<value>Age 16</value>
+</rating>
+</programme>
+<programme start="20261203090000 +0000" stop="20261203100000 +0000" channel="Lg 1+">
+<title lang="es">Andromeda - ES, Season: 1, Episode: 9</title>
+<desc lang="es">Dylan es encarcelado en un planeta carcelario y debe organizar una fuga mientras su tripulación intenta organizar su propio rescate.</desc>
+<category lang="es">Entretenimiento</category>
+<icon src="https://lge-static.ottera.tv/prod/lge/video/thumbnails/widescreen/1920x1080/andromedacas_episodethumbnails01e09.jpg" />
+<rating>
+<value>Age 16</value>
 </rating>
 </programme>
 	<programme start="20261202000400 +0100" stop="20261202005400 +0100" channel="Escapa TV">
@@ -240918,61 +240959,6 @@
     <desc>· Sin detalles...</desc>
     <icon src="https://cdn.sincroguia.tv/storage/series/204476/image.jpg" />
 	</programme>
-  <programme start="20261202182652 +0100" stop="20261202200728 +0100" channel="gipsy kings">
-    <title lang="es">Gipsy Kings</title>
-    <sub-title lang="es">S2:E7 Las nuevas dinastías</sub-title>
-    <desc lang="es">Fueron toda una revelación en su primera temporada. Ahora vuelven con más fuerza, con nuevos retos y mucho más humor. Dos nuevas dinastías, los Gonzalez y los Montoya; dos veteranas, los Fernandez Navarro y los Jimenez; y la irrupción con fuerza de Noemí y su familia, los Salazar.</desc>
-    <category lang="es">Estilo de vida</category>
-    <category lang="es">Reality Shows</category>
-    <icon src="https://images-3.rakuten.tv/storage/snapshot/shot/af0e7a41-7dfb-4a26-9161-8b030b2409ec.jpeg" />
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261202200728 +0100" stop="20261202214544 +0100" channel="gipsy kings">
-    <title lang="es">Gipsy Kings</title>
-    <sub-title lang="es">S2:E8 Misses y reconquistas</sub-title>
-    <desc lang="es">Los Fernández vivirán su propia y particular reconquista: la de Kiki y ‘la Gordita’. El joven enamorado necesita una prodigiosa idea para que la ‘Operación pancarta’ no pase desapercibida.</desc>
-    <category lang="es">Estilo de vida</category>
-    <category lang="es">Reality Shows</category>
-    <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/9e8461fa-637c-4262-98ba-512012c66909.jpeg" />
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261202214544 +0100" stop="20261202232649 +0100" channel="gipsy kings">
-    <title lang="es">Gipsy Kings</title>
-    <sub-title lang="es">S2:E9 ¿Volverá 'La Gordita' con Kiki?</sub-title>
-    <desc lang="es">Los Fernández siguen intentando convencer a 'La Gordita' para que vuelva a los brazos de Kiki, mientras que la Rebe, la pequeña de los Jiménez y una de las aspirantes para coronarse como miss gitana, inicia su particular camino a la perfección, asistiendo a unas clases preparatorias.</desc>
-    <category lang="es">Estilo de vida</category>
-    <category lang="es">Reality Shows</category>
-    <icon src="https://images-0.rakuten.tv/storage/snapshot/shot/df4cec40-cbb5-44e9-a31b-44441dbfdf34.jpeg" />
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261202232649 +0100" stop="20261203010248 +0100" channel="gipsy kings">
-    <title lang="es">Gipsy Kings</title>
-    <sub-title lang="es">S2:E10 A viajar se ha dicho</sub-title>
-    <desc lang="es">Después de la reconciliación de Kiki y ‘La Gordita’, los Fernández-Navarro cambiarán su habitual lugar de residencia, Mallorca, para trasladarse hasta Badajoz, donde les espera un evento familiar. El viaje, cómo no, va a convertirse en una total odisea.</desc>
-    <category lang="es">Estilo de vida</category>
-    <category lang="es">Reality Shows</category>
-    <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/ca492304-ae77-4658-8b74-bbccd26865dc.jpeg" />
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261203010248 +0100" stop="20261203024209 +0100" channel="gipsy kings">
-    <title lang="es">Gipsy Kings</title>
-    <sub-title lang="es">S2:E11 Miss Gitana España</sub-title>
-    <desc lang="es">Los Jiménez se preparan para disfrutar, al fin, de una de las citas más importantes de sus vidas: el certamen de Miss Gitana España. Con la Rebe ya en Madrid preparándose para el concurso, el resto de la familia llegará justo a tiempo para verla desfilar por la pasarela.</desc>
-    <category lang="es">Estilo de vida</category>
-    <category lang="es">Reality Shows</category>
-    <icon src="https://images-3.rakuten.tv/storage/snapshot/shot/fb008cbe-ca4b-46f6-b405-86fcfaebdfff.jpeg" />
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261203024209 +0100" stop="20261203041932 +0100" channel="gipsy kings">
     <title lang="es">Gipsy Kings</title>
     <sub-title lang="es">S2:E12 Llega la operación bikini</sub-title>
@@ -241257,13 +241243,68 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261204192933 +0100" stop="20261204211108 +0100" channel="gipsy kings">
+  <programme start="20261204192933 +0100" stop="20261204211109 +0100" channel="gipsy kings">
     <title lang="es">Gipsy Kings</title>
     <sub-title lang="es">S5:E37 Con la brilli furgo a punto hasta Marruecos</sub-title>
     <desc lang="es">Con la ‘brilli-furgo’ tuneada a su gusto, Las Salazar emprenden la búsqueda de maravillosas telas para su negocio de moda y se embarcan en una aventura que las lleva hasta Marruecos. Los Maya disfrutarán de un día de playa.</desc>
     <category lang="es">Estilo de vida</category>
     <category lang="es">Reality Shows</category>
     <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/ab66d568-eec4-4004-b6a1-f5bef4ec9c81.jpeg" />
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261204211109 +0100" stop="20261204224800 +0100" channel="gipsy kings">
+    <title lang="es">Gipsy Kings</title>
+    <sub-title lang="es">S5:E38 Las Salazar a Marruecos: De la brilli-furgo al camello</sub-title>
+    <desc lang="es">Las aventuras de las Salazar en Marruecos; el nacimiento de la hija de Fali y el regreso del Charro al clan Fernández Navarro; nuevos datos sobre la situación sentimental de La Rebe; y los avances de los Maya en el mundo del golf marbellí.</desc>
+    <category lang="es">Estilo de vida</category>
+    <category lang="es">Reality Shows</category>
+    <icon src="https://images-3.rakuten.tv/storage/snapshot/shot/475a1791-4cec-4474-86c8-bd6e45a9c0c7.jpeg" />
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261204224800 +0100" stop="20261205002426 +0100" channel="gipsy kings">
+    <title lang="es">Gipsy Kings</title>
+    <sub-title lang="es">S5:E39 From Vallecas to the World</sub-title>
+    <desc lang="es">Tras la emocionante jornada de modelaje de Noemí en Marruecos, las Salazar recibirán la visita del auténtico y genuino tío John, que les propondrá nada menos que asistir a una boda en Bali, una oportunidad única para buscar los tejidos más exclusivos para su brilli-negocio</desc>
+    <category lang="es">Estilo de vida</category>
+    <category lang="es">Reality Shows</category>
+    <icon src="https://images-0.rakuten.tv/storage/snapshot/shot/715f1b80-0e6d-476e-b534-6b4791ed25b7.jpeg" />
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205002426 +0100" stop="20261205015743 +0100" channel="gipsy kings">
+    <title lang="es">Gipsy Kings</title>
+    <sub-title lang="es">S5:E40 Las Salazar llegan a Bali en busca de brilli-telas</sub-title>
+    <desc lang="es">Las Salazar llegan a Bali y emprenden la búsqueda de 'brilli-telas' para su negocio. El lugar es un paraíso, se sienten como peces en el agua, pero el choque de culturas con los ‘peces’ de la zona complicará las cosas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <category lang="es">Reality Shows</category>
+    <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/95d602a3-0803-4e14-82b2-ad990e790c36.jpeg" />
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205015743 +0100" stop="20261205032745 +0100" channel="gipsy kings">
+    <title lang="es">Gipsy Kings</title>
+    <sub-title lang="es">S5:E41 Joaquín, tu también flotarás</sub-title>
+    <desc lang="es">Involucrados en el reto de Mariano, los Fernández Navarro acudirán a un túnel de viento en Madrid para, literalmente, volar. Los Fernández Navarro comprobarán la sensación que se siente estando por los aires</desc>
+    <category lang="es">Estilo de vida</category>
+    <category lang="es">Reality Shows</category>
+    <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/c90bddf5-11d4-44e2-815b-b9f74d651527.jpeg" />
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261205032745 +0100" stop="20261205045344 +0100" channel="gipsy kings">
+    <title lang="es">Gipsy Kings</title>
+    <sub-title lang="es">S5:E42 La Rebe confiesa toda la verdad sobre su relación</sub-title>
+    <desc lang="es">Los Jiménez viajan a Madrid para que Marisol se informe sobre su soñada operación de estómago. ‘La Rebe’ confiesa la nueva realidad de su vida matrimonial. En Bali, las Salazar descubren que las bodas balinesas no son como esperaban.</desc>
+    <category lang="es">Estilo de vida</category>
+    <category lang="es">Reality Shows</category>
+    <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/a4d55e0c-2a01-4104-a256-3dd9bcdc2f81.jpeg" />
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -350977,18 +351018,6 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-<programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="thats 80">
-<title lang="es">80s Chart Champions!</title>
-<desc lang="es">Nothing but back-to-back hits that stormed the charts across the globe!</desc>
-<category lang="es">Musical</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW80SES/resized_44abb7e46793f0eca2b277f5ace6753b3e48614b0896ec1811cd05c3773d2044_thats80sthumbnail1920x1080png_960_540.jpeg" />
-</programme>
-<programme start="20261203010000 +0000" stop="20261203030000 +0000" channel="thats 80">
-<title lang="es">Flashback 80s Floorfillers!</title>
-<desc lang="es">Get ready to party with these huge 80s dance anthems!</desc>
-<category lang="es">Musical</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW80SES/resized_44abb7e46793f0eca2b277f5ace6753b3e48614b0896ec1811cd05c3773d2044_thats80sthumbnail1920x1080png_1920_1080.jpeg" />
-</programme>
 <programme start="20261203030000 +0000" stop="20261203040000 +0000" channel="thats 80">
 <title lang="es">Don't Worry, Be Happy! 80s Hits!</title>
 <desc lang="es">All the feelgood 80s tunes that will make you feel happy all day long!</desc>
@@ -351001,17 +351030,17 @@
 <category lang="es">Musical</category>
 <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW80SES/resized_44abb7e46793f0eca2b277f5ace6753b3e48614b0896ec1811cd05c3773d2044_thats80sthumbnail1920x1080png_604_340.jpeg" />
 </programme>
-<programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="thats 90">
-<title lang="es">Hits Don't Lie: 00s Anthems!</title>
-<desc lang="es">The hits that defined the decade! These are the tracks that were on everyone's playlists in the 00s!</desc>
+<programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="thats 80">
+<title lang="es">80s A-List Hits!</title>
+<desc lang="es">A-List hits only! These are the big ones of the decade!</desc>
 <category lang="es">Musical</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW00s/resized_fa4eb3c41e9d3a89a7928e8d37c85a5ef47a0c0f0cab55086d37c78ebcf5ee03_thats90s00sthumbnail1920x1080png_1920_1080.jpeg" />
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW80SES/resized_44abb7e46793f0eca2b277f5ace6753b3e48614b0896ec1811cd05c3773d2044_thats80sthumbnail1920x1080png_1920_1080.jpeg" />
 </programme>
-<programme start="20261203010000 +0000" stop="20261203030000 +0000" channel="thats 90">
-<title lang="es">Supermassive Rock Party!</title>
-<desc lang="es">High energy rock anthems that will have your walls and speakers shaking!</desc>
+<programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="thats 80">
+<title lang="es">80s Workout Anthems!</title>
+<desc lang="es">Legwarmers and headbands at the ready! It's time for non stop 80s hits that will work up a sweat!</desc>
 <category lang="es">Musical</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW00s/resized_3c81cf4d549d6c4fb9fab7d2905ce4feb3ba0f78083e3d66a43014f6de4f82db_supermassiverockpartyjpg_960_540.jpeg" />
+<icon src="https://d1vdh8oh1djfv9.cloudfront.net/images/thats80s/80s_Workout_Anthems.jpg" />
 </programme>
 <programme start="20261203030000 +0000" stop="20261203040000 +0000" channel="thats 90">
 <title lang="es">00s Pop Queens!</title>
@@ -351025,17 +351054,17 @@
 <category lang="es">Musical</category>
 <icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW00s/resized_65d7b8673c95fee27cc22edf0e060aa01db359b5f638da22d35b8a70e51e94c5_itsthe90sbabyjpg_604_340.jpeg" />
 </programme>
-<programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="thats 70">
-<title lang="es">We Love Xmas Hits!</title>
-<desc lang="es">All the festive songs we love wrapped up in one perfect playlist!</desc>
+<programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="thats 90">
+<title lang="es">All That She Wants Is 90s Hits!</title>
+<desc lang="es">It's all about the 90s right now as we bring you the hottest hits from the decade.</desc>
 <category lang="es">Musical</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW70SES/resized_0ff300d6d1b65ef01cc8c87c0eb83dcf7d3e17b123eb353e824ce03f86c99251_thats70sthumbnail1920x1080png_1920_1080.jpeg" />
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW00s/resized_af8ce46bfc4da073d3527260c61edd126101421ecdb2e70860df9c51f75c400b_allthatshewantsis90shitsjpg_1920_1080.jpeg" />
 </programme>
-<programme start="20261203000000 +0000" stop="20261203020000 +0000" channel="thats 70">
-<title lang="es">Most Iconic Xmas Hits Ever!</title>
-<desc lang="es">Step into our iconic playlist of the greatest Christmas songs of all time!</desc>
+<programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="thats 90">
+<title lang="es">Songs That Ruled The 00s!</title>
+<desc lang="es">Pop gems to r&amp;b bangers, these are the songs that ruled the decade!</desc>
 <category lang="es">Música y ambiente</category>
-<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW70SES/resized_0ff300d6d1b65ef01cc8c87c0eb83dcf7d3e17b123eb353e824ce03f86c99251_thats70sthumbnail1920x1080png_1920_1080.jpeg" />
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW00s/resized_fa4eb3c41e9d3a89a7928e8d37c85a5ef47a0c0f0cab55086d37c78ebcf5ee03_thats90s00sthumbnail1920x1080png_960_540.jpeg" />
 </programme>
 <programme start="20261203020000 +0000" stop="20261203040000 +0000" channel="thats 70">
 <title lang="es">All Star Xmas Hits!</title>
@@ -351048,6 +351077,18 @@
 <desc lang="es">Festive feels are all around! Join us for pure Christmas magic as we bring you the biggest hits!</desc>
 <category lang="es">Musical</category>
 <icon src="https://d1vdh8oh1djfv9.cloudfront.net/images/thats70s/Big Fat Xmas Hits!.jpg" />
+</programme>
+<programme start="20261203060000 +0000" stop="20261203080000 +0000" channel="thats 70">
+<title lang="es">All Xmas Hits, No Turkeys!</title>
+<desc lang="es">100% Christmas anthems guaranteed, no turkeys allowed!</desc>
+<category lang="es">Musical</category>
+<icon src="https://d3bd0tgyk368z1.cloudfront.net/resized_images/NOW70SES/resized_0ff300d6d1b65ef01cc8c87c0eb83dcf7d3e17b123eb353e824ce03f86c99251_thats70sthumbnail1920x1080png_1920_1080.jpeg" />
+</programme>
+<programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="thats 70">
+<title lang="es">Xmas Karaoke Classics!</title>
+<desc lang="es">Sing your heart out to our playlist packed with the biggest festive hits!</desc>
+<category lang="es">Música y ambiente</category>
+<icon src="https://d1vdh8oh1djfv9.cloudfront.net/images/thats70s/Xmas Karaoke Classics!.jpg" />
 </programme>
 	<programme start="20261202014700 +0100" stop="20261202023300 +0100" channel="Odisea">
     <title>Así se hizo la Tierra T2 E2</title>
@@ -422102,42 +422143,6 @@
 			<value>5.6/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261202190001 +0100" stop="20261202200001 +0100" channel="thats 90 (rakuten)">
-    <title lang="es">90s Pop Pin Ups!</title>
-    <sub-title lang="es">S00 : E00 90s Pop Pin Ups!</sub-title>
-    <desc lang="es">The biggest stars that covered our bedroom walls in the 90s!</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261202200001 +0100" stop="20261202220001 +0100" channel="thats 90 (rakuten)">
-    <title lang="es">90s &amp; 00s Greatest Voices!</title>
-    <sub-title lang="es">S00 : E00 90s &amp; 00s Greatest Voices!</sub-title>
-    <desc lang="es">Huge hits only! These are the voices that defined the 90s &amp; 00s!</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261202220001 +0100" stop="20261203000001 +0100" channel="thats 90 (rakuten)">
-    <title lang="es">No Limit: 90s Dance Anthems!</title>
-    <sub-title lang="es">S00 : E00 No Limit: 90s Dance Anthems!</sub-title>
-    <desc lang="es">There is no limit to the epic dance hits in the playlist! So turn the speakers up &amp; get raving!</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261203000001 +0100" stop="20261203020001 +0100" channel="thats 90 (rakuten)">
-    <title lang="es">Hits Don't Lie: 00s Anthems!</title>
-    <sub-title lang="es">S00 : E00 Hits Don't Lie: 00s Anthems!</sub-title>
-    <desc lang="es">The hits that defined the decade! These are the tracks that were on everyone's playlists in the 00s!</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
   <programme start="20261203020001 +0100" stop="20261203040001 +0100" channel="thats 90 (rakuten)">
     <title lang="es">Supermassive Rock Party!</title>
     <sub-title lang="es">S00 : E00 Supermassive Rock Party!</sub-title>
@@ -422345,7 +422350,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="thats 90 (rakuten)">
+  <programme start="20261204180001 +0100" stop="20261204200001 +0100" channel="thats 90 (rakuten)">
     <title lang="es">Throwback Karaoke Party!</title>
     <sub-title lang="es">S00 : E00 Throwback Karaoke Party!</sub-title>
     <desc lang="es">Get ready to sing your heart out to the biggest Karaoke tunes from the 90s and 00s</desc>
@@ -422354,37 +422359,37 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202190001 +0100" stop="20261202210001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">Xmas Karaoke Classics!</title>
-    <sub-title lang="es">S01 : E00 Xmas Karaoke Classics!</sub-title>
-    <desc lang="es">Sing your heart out to our playlist packed with the biggest festive hits!</desc>
+  <programme start="20261204200001 +0100" stop="20261204220001 +0100" channel="thats 90 (rakuten)">
+    <title lang="es">Essential 00s Hits!</title>
+    <sub-title lang="es">S00 : E00 Essential 00s Hits!</sub-title>
+    <desc lang="es">R&amp;B bangers to pop gems, these are all the essential sounds of the 00s!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202210001 +0100" stop="20261202230001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">Ultimate Xmas Party Playlist!</title>
-    <sub-title lang="es">S01 : E00 Ultimate Xmas Party Playlist!</sub-title>
-    <desc lang="es">Grab your heels and sparkles! It's time to join us for an unforgettable Christmas party!</desc>
+  <programme start="20261204220001 +0100" stop="20261205000001 +0100" channel="thats 90 (rakuten)">
+    <title lang="es">I Like To Move It! 90s Party!</title>
+    <sub-title lang="es">S00 : E00 I Like To Move It! 90s Party!</sub-title>
+    <desc lang="es">Turn up the energy &amp; dance to the greatest sounds of the 90s!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202230001 +0100" stop="20261203010001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">We Love Xmas Hits!</title>
-    <sub-title lang="es">S01 : E00 We Love Xmas Hits!</sub-title>
-    <desc lang="es">All the festive songs we love wrapped up in one perfect playlist!</desc>
+  <programme start="20261205000001 +0100" stop="20261205020001 +0100" channel="thats 90 (rakuten)">
+    <title lang="es">90s A-List Hits!</title>
+    <sub-title lang="es">S00 : E00 90s A-List Hits!</sub-title>
+    <desc lang="es">The biggest stars &amp; chart-topping hits that defined the 90s!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261203010001 +0100" stop="20261203030001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">Most Iconic Xmas Hits Ever!</title>
-    <sub-title lang="es">S01 : E00 Most Iconic Xmas Hits Ever!</sub-title>
-    <desc lang="es">Step into our iconic playlist of the greatest Christmas songs of all time!</desc>
+  <programme start="20261205020001 +0100" stop="20261205040000 +0100" channel="thats 90 (rakuten)">
+    <title lang="es">Smells Like The 90s!</title>
+    <sub-title lang="es">S00 : E00 Smells Like The 90s!</sub-title>
+    <desc lang="es">The most iconic decade for rock 'n' roll, huge anthems back-to-back!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
@@ -422615,7 +422620,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261204190001 +0100" stop="20261204200000 +0100" channel="thats 70 (rakuten)">
+  <programme start="20261204190001 +0100" stop="20261204200001 +0100" channel="thats 70 (rakuten)">
     <title lang="es">Biggest Xmas Songs Ever!</title>
     <sub-title lang="es">S01 : E00 Biggest Xmas Songs Ever!</sub-title>
     <desc lang="es">The most iconic Christmas hits for your perfect festive playlist!</desc>
@@ -422624,37 +422629,46 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202180001 +0100" stop="20261202200001 +0100" channel="thats 80 (rakuten)">
-    <title lang="es">80s Pop Don't Stop!</title>
-    <sub-title lang="es">S00 : E00 80s Pop Don't Stop!</sub-title>
-    <desc lang="es">Non-stop 80s pop is coming your way right now!</desc>
+  <programme start="20261204200001 +0100" stop="20261204210001 +0100" channel="thats 70 (rakuten)">
+    <title lang="es">Throwback Xmas Party!</title>
+    <sub-title lang="es">S01 : E00 Throwback Xmas Party!</sub-title>
+    <desc lang="es">Rewind back in time for the ultimate throwback Christmas Party!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202200001 +0100" stop="20261202220001 +0100" channel="thats 80 (rakuten)">
-    <title lang="es">Electric Dreams: 80s Hits!</title>
-    <sub-title lang="es">S00 : E00 Electric Dreams: 80s Hits!</sub-title>
-    <desc lang="es">A huge mix of all your favourite 80s hits!</desc>
+  <programme start="20261204210001 +0100" stop="20261204230001 +0100" channel="thats 70 (rakuten)">
+    <title lang="es">Santa's Singalong Songs!</title>
+    <sub-title lang="es">S01 : E00 Santa's Singalong Songs!</sub-title>
+    <desc lang="es">Non-stop sing-along hits to get you in the Christmas spirit!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261202220001 +0100" stop="20261203000001 +0100" channel="thats 80 (rakuten)">
-    <title lang="es">Club Classics: 1980 - 1989!</title>
-    <sub-title lang="es">S00 : E00 Club Classics: 1980 - 1989!</sub-title>
-    <desc lang="es">Get into the groove as we play you the biggest club classis from 1980 - 1989!</desc>
+  <programme start="20261204230001 +0100" stop="20261205010001 +0100" channel="thats 70 (rakuten)">
+    <title lang="es">Non-Stop Xmas Classics!</title>
+    <sub-title lang="es">S01 : E00 Non-Stop Xmas Classics!</sub-title>
+    <desc lang="es">A celebration of hits that have made Christmas magical for generations!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261203000001 +0100" stop="20261203020001 +0100" channel="thats 80 (rakuten)">
-    <title lang="es">80s Chart Champions!</title>
-    <sub-title lang="es">S00 : E00 80s Chart Champions!</sub-title>
-    <desc lang="es">Nothing but back-to-back hits that stormed the charts across the globe!</desc>
+  <programme start="20261205010001 +0100" stop="20261205030001 +0100" channel="thats 70 (rakuten)">
+    <title lang="es">Big Fat Xmas Hits!</title>
+    <sub-title lang="es">S01 : E00 Big Fat Xmas Hits!</sub-title>
+    <desc lang="es">Festive feels are all around! Join us for pure Christmas magic as we bring you the biggest hits!</desc>
+    <category lang="es">Música</category>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261205030001 +0100" stop="20261205050000 +0100" channel="thats 70 (rakuten)">
+    <title lang="es">Biggest Xmas Songs Ever!</title>
+    <sub-title lang="es">S01 : E00 Biggest Xmas Songs Ever!</sub-title>
+    <desc lang="es">The most iconic Christmas hits for your perfect festive playlist!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
@@ -422858,10 +422872,46 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261204180001 +0100" stop="20261204200000 +0100" channel="thats 80 (rakuten)">
+  <programme start="20261204180001 +0100" stop="20261204200001 +0100" channel="thats 80 (rakuten)">
     <title lang="es">Let's Dance: 80s Party Anthems!</title>
     <sub-title lang="es">S00 : E00 Let's Dance: 80s Party Anthems!</sub-title>
     <desc lang="es">Put on your red shoes and dance to the songs that defined the golden age of dance music!</desc>
+    <category lang="es">Música</category>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261204200001 +0100" stop="20261204220001 +0100" channel="thats 80 (rakuten)">
+    <title lang="es">80s Hottest Bands!</title>
+    <sub-title lang="es">S00 : E00 80s Hottest Bands!</sub-title>
+    <desc lang="es">From rock to pop, these are the bands that were on everyone's stereos in the 80s!</desc>
+    <category lang="es">Música</category>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261204220001 +0100" stop="20261205000001 +0100" channel="thats 80 (rakuten)">
+    <title lang="es">Biggest 80s Party Ever!</title>
+    <sub-title lang="es">S00 : E00 Biggest 80s Party Ever!</sub-title>
+    <desc lang="es">Lets party like itâ€™s the 80s with all the biggest hits from your favourite throwback artists.</desc>
+    <category lang="es">Música</category>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261205000001 +0100" stop="20261205020001 +0100" channel="thats 80 (rakuten)">
+    <title lang="es">Supermassive 80s Pop Hits!</title>
+    <sub-title lang="es">S00 : E00 Supermassive 80s Pop Hits!</sub-title>
+    <desc lang="es">This is the ultimate collection of 80s pop hits!</desc>
+    <category lang="es">Música</category>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261205020001 +0100" stop="20261205040000 +0100" channel="thats 80 (rakuten)">
+    <title lang="es">You Spin Me Round: Throwback Party!</title>
+    <sub-title lang="es">S00 : E00 You Spin Me Round: Throwback Party!</sub-title>
+    <desc lang="es">Bust out the legwarmers and hit the 80s disco of dreams, as we bring you the perfect throwback party playlist</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
@@ -434705,150 +434755,6 @@
     <category>Programa, Musical, Entretenimiento</category>
     <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/COVER/COVER_4216681.jpg" />
 	</programme>
-  <programme start="20261202194457 +0100" stop="20261202201456 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Xplore Austria</title>
-    <sub-title lang="es">S01 : E03 Xplora Austria Innsbruck</sub-title>
-    <desc lang="es">En un viaje a Innsbruck, Eliseo descubre historias de un emperador del siglo XV, bajo cuyo reinado la ciudad alcanzó su apogeo.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202201456 +0100" stop="20261202204457 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Quest</title>
-    <sub-title lang="es">S01 : E18 La Búsqueda Naila 2, India</sub-title>
-    <desc lang="es">Khargosh es un plato olvidable ya que hay varios pasos para prepararlo y además lleva mucho tiempo.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202204457 +0100" stop="20261202211456 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Great World Hotels</title>
-    <sub-title lang="es">S01 : E02 Grandiosos Hoteles del Mundo Closenberg, Sri Lanka</sub-title>
-    <desc lang="es">Moeen, un entusiasta de los viajes, realiza una escapada corta al Hotel Closenberg en Galle, una ciudad amurallada holandesa del siglo XVIII en Sri Lanka con grandes casas coloniales y hermosas playas. En el resort, se topa con una boda tradicional de Sri Lanka, lo que le ofrece una idea de las tradiciones y la cocina del país.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202211456 +0100" stop="20261202214456 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Xplore Austria</title>
-    <sub-title lang="es">S01 : E02 Xplora Austria Salzburgo</sub-title>
-    <desc lang="es">Elisha está asombrado por la herencia musical de Salzburgo, que fue el escenario de las composiciones de Mozart y de la historia de la familia Von Trapp.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202214456 +0100" stop="20261202221457 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Off The Grid</title>
-    <sub-title lang="es">S01 : E03 Fuera del Mapa Minicoy, India</sub-title>
-    <desc lang="es">Alex se propone explorar los pueblos de la remota isla de Minicoy y termina en una fiesta local.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202221457 +0100" stop="20261202224457 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Quest</title>
-    <sub-title lang="es">S01 : E17 La Búsqueda Naila 1, India</sub-title>
-    <desc lang="es">Alex visita la ciudad rosa de Jaipur, India, para aprender otro par de platos olvidados. Recetas de Naila que hacen que el plato sea épico.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202224457 +0100" stop="20261202231457 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Xplore Austria</title>
-    <sub-title lang="es">S01 : E01 Xplora Austria Viena 2</sub-title>
-    <desc lang="es">Elisha descubre el lado contemporáneo de Viena en algunos de sus barrios más modernos y animados.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202231457 +0100" stop="20261202234457 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Off The Grid</title>
-    <sub-title lang="es">S01 : E02 Fuera del Mapa Kadmat, India</sub-title>
-    <desc lang="es">Desde nadar con tortugas centenarias hasta visitar una fábrica de cocos, Alex tiene muchas experiencias poco convencionales en las islas de Lakshadweep.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261202234457 +0100" stop="20261203000005 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Quest</title>
-    <sub-title lang="es">S01 : E16 La Búsqueda Calcuta 3, India</sub-title>
-    <desc lang="es">Alex conoce a algunos dueños de tiendas de dulces veteranos en Calcuta, quienes le enseñan a preparar dulces bengalíes olvidados.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203000005 +0100" stop="20261203003005 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Off The Grid</title>
-    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
-    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203003005 +0100" stop="20261203010006 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Xplore Oman</title>
-    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
-    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203010006 +0100" stop="20261203013007 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">10 Days Korea</title>
-    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
-    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203013007 +0100" stop="20261203020008 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Backpack</title>
-    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
-    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203020008 +0100" stop="20261203023009 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Great World Hotels</title>
-    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
-    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203023009 +0100" stop="20261203030009 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Off The Grid</title>
-    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
-    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261203030009 +0100" stop="20261203033010 +0100" channel="Travelxp (rakuten)">
-    <title lang="es">Xplore Oman</title>
-    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
-    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
-    <category lang="es">Estilo de vida</category>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-  </programme>
   <programme start="20261203033010 +0100" stop="20261203040011 +0100" channel="Travelxp (rakuten)">
     <title lang="es">10 Days Korea</title>
     <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
@@ -435569,10 +435475,154 @@
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261204193037 +0100" stop="20261204200032 +0100" channel="Travelxp (rakuten)">
+  <programme start="20261204193037 +0100" stop="20261204200037 +0100" channel="Travelxp (rakuten)">
     <title lang="es">Great World Hotels</title>
     <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
     <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204200037 +0100" stop="20261204203038 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204203038 +0100" stop="20261204210039 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204210039 +0100" stop="20261204213040 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204213040 +0100" stop="20261204220041 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204220041 +0100" stop="20261204223041 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204223041 +0100" stop="20261204230042 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204230042 +0100" stop="20261204233043 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261204233043 +0100" stop="20261205000005 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205000005 +0100" stop="20261205003005 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205003005 +0100" stop="20261205010006 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205010006 +0100" stop="20261205013007 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205013007 +0100" stop="20261205020008 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Backpack</title>
+    <sub-title lang="es">S01 : E04 Mochila Bali, Indonesia</sub-title>
+    <desc lang="es">Bali, un escondite tropical, logra ser un paraíso para los buscadores de aventuras, un santuario espiritual, un paraíso para los amantes de la comida y el retiro de un entusiasta de la naturaleza, todo al mismo tiempo. Esto es algo que Hannah Jackson descubre por sí misma mientras explora los templos de Bali, como el templo de Ulan Danu, prueba mariscos deliciosos y ultrafrescos, disfruta de algunas actividades de aventura como un paseo por el mar y visita un criadero de tortugas.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205020008 +0100" stop="20261205023009 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Great World Hotels</title>
+    <sub-title lang="es">S01 : E07 Grandiosos Hoteles Del Mundo Huvafen Fushi 1, Maldives</sub-title>
+    <desc lang="es">Un viaje a Maldivas es como un viaje a un gran paraíso de aguas azules. Una villa con piso, que ofrece vistas claras del océano turquesa y la exquisita vida marina bajo sus pies, realza esta experiencia para Kim durante su visita. Se mima aún más con un tratamiento de spa bajo el agua y una botella de vino de una bodega subterránea, que es como una cueva del tesoro para los conocedores del vino de todo el mundo.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205023009 +0100" stop="20261205030009 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Off The Grid</title>
+    <sub-title lang="es">S01 : E01 Fuera Del Mapa Wild Atlantic Way 1, Irlanda</sub-title>
+    <desc lang="es">Al comenzar su viaje por la Ruta Atlántica Salvaje desde Dublín, Alex planea conducir hasta el final y hace su primera parada en "Cliffs of Moher". Luego se detiene en el pueblo de Kildare y comprende la cultura irlandesa. Visita el Centro de Arte Claddagh. Además, su siguiente parada es el Castillo de Ashford, que ahora es una propiedad de lujo de 5 estrellas y luego la Escuela de Falcony de Irlanda. Más adelante en su viaje, visita a Croagh Patrick en Westport y luego, al finalizar el episodio, recorre 60 kilómetros en bicicleta hasta Mulranny.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205030009 +0100" stop="20261205033010 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">Xplore Oman</title>
+    <sub-title lang="es">S01 : E01 Xplora Omán Muscat</sub-title>
+    <desc lang="es">En una visita a Mascate, la capital de Omán, Elisha Kriis se encuentra boquiabierta ante la magnificencia de la Gran Mezquita del Sultán Qaboos, que domina el horizonte de la ciudad. Mientras se pierde en los tesoros de Oriente Medio en el famoso Muttrah Souq, comienza a experimentar los clásicos encantos árabes de Omán.</desc>
+    <category lang="es">Estilo de vida</category>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261205033010 +0100" stop="20261205040005 +0100" channel="Travelxp (rakuten)">
+    <title lang="es">10 Days Korea</title>
+    <sub-title lang="es">S01 : E01 10 Días En Corea Seoul</sub-title>
+    <desc lang="es">Seúl, la capital de Corea del Sur, es una ciudad dinámica que forja sin miedo un camino hacia el futuro preservando fielmente sus raíces. Andrew Maciver, adicto a los viajes, prueba las delicias locales en los Pojangmachas, carritos de comida callejera típicos coreanos, de los animados mercados de Myeongdong. También ve las atracciones icónicas de la ciudad, como el templo Jogyesa, Daedongmun, que es la puerta este de la ciudad, y el palacio Gyeongbokgung, que alguna vez sirvió como sede de uno de los imperios más grandes del Asia medieval.</desc>
     <category lang="es">Estilo de vida</category>
     <rating system="ES">
       <value>7</value>
