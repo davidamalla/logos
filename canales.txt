@@ -222,6 +222,7 @@ La Sexta HD,La Sexta HD
 LaLiga TV Hypermotion HD,LaLiga TV Hypermotion HD
 Levante TV,Levante TV
 Lleida TV,Lleida TV
+Love Wine,Love Wine
 M+ Acción HD,M+ Acción HD
 M+ Cero,M+ Cero
 M+ Cine Español,M+ Cine Español
