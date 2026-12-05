@@ -41,7 +41,7 @@
 643054b1fc3be59477853717-695d5d279caacd2e64b7a00c,Movie esphere (plex)
 643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0,crimenes reales (plex)
 643054b1fc3be59477853717-666e2178d91d13cb4c8cbb75,naturaleza (plex)
-643054b1fc3be59477853717-621672e42c2627c068e73ad8,Extrematv (plex)
+643054b1fc3be59477853717-621672e42c2627c068e73ad8,Extrema(plex)
 645a309c5a0cd5000873f609,Pluto Catástrofes
 64ddcbb14c5ed80008fad416,Crimen and historia (Pluto)
 655b5d865812e80008843bd1,Pluto Comedias Románticas 
