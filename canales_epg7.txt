@@ -1,5 +1,5 @@
 # Fuente: https://www.open-epg.com/generate/duMu5WNPC9.xml.gz
-CanalParlamento.es,Canal Parlamento.es,https://images.open-epg.com/17504.png
+CanalParlamento.es,Canal Parlamento,https://images.open-epg.com/17504.png
 Djazz.es,Djazz.es,https://images.open-epg.com/nologo.png
 MovieMusic.es,Movie Music.es,https://images.open-epg.com/nologo.png
 SinFiltros.es,Sin Filtros.es,https://images.open-epg.com/5111.png
