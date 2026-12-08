@@ -320,7 +320,6 @@ Thrillers (Rakuten TV),Thrillers (Rakuten TV)
 TPA7 Asturias,TPA7 Asturias
 TRACE Latina,TRACE Latina
 TRACE Urban,TRACE Urban
-travelxp_travelxp_5,travel xp
 travelxp-es,Travelxp (rakuten)
 TRECE,TRECE
 TV Canaria,TV Canaria
