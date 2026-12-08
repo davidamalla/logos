@@ -206,6 +206,7 @@ Eurosport 1 HD,Eurosport 1 HD
 Eurosport 2,Eurosport 2
 EWTN,EWTN
 Factoría de Ficción,Factoría de Ficción
+filmrise-forensic-files-spa,archivos forenses (rakuten)
 Global Tendencias,Global Tendencias
 gipsy-kings-rakuten-tv,gipsy kings
 HBO Max Avances,HBO Max Avances
