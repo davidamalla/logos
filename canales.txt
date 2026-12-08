@@ -260,9 +260,6 @@ Neox,Neox
 Nick JR,Nick JR
 Nickelodeon HD,Nickelodeon HD
 Nova,Nova
-now80ses_now80ses_ES,thats 80
-now90s00s_now00s_ES,thats 90
-now70ses_now70ses_ES,thats 70
 Odisea,Odisea
 Paramount Network,Paramount Network
 Pelis Top (Rakuten TV),Pelis top tv
