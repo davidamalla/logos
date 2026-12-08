@@ -100,7 +100,6 @@ Canal Terres de l'Ebre,Canal Terres Ebre
 Canal21 Ebre,Canal21 Ebre
 Cine Español (Rakuten TV),Cine Español (Rakuten TV)
 Cine Feel Good,Cine Feel Good
-Cine Friki (Rakuten TV),Cine friki tv
 Cine Friki,Cine Friki
 Cines Verdi TV,Cines Verdi TV
 Clan,Clan
