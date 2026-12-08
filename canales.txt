@@ -318,7 +318,7 @@ Todo Crimen (Rakuten TV),TODO CRIMEN TV
 Todo Drama (Rakuten TV),TODO DRAMA TV
 Todo Novelas (Rakuten TV),TODO NOVELAS TV
 Thrillers (Rakuten TV),Thrillers (Rakuten TV)
-TPA Asturias,TPA Asturias
+TPA7 Asturias,TPA7 Asturias
 TRACE Latina,TRACE Latina
 TRACE Urban,TRACE Urban
 travelxp_travelxp_5,travel xp
