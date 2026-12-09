@@ -62,6 +62,7 @@ el-mueble-es,El Mueble,https://images-1.rakuten.tv/storage/global-live-channel/t
 med-tv,Med.TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/e1f68daa-467c-4512-b0f2-f4e6cdafa638.png
 travelxp-es,Travelxp,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/f1a10be1-4a3b-4fc8-af24-07bbcb1f9090.png
 1-1-travel,1+1 Travel,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/2bf4afaa-84ba-4516-b834-797836251900.png
+china-en-vivo,China en Vivo,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/61b6bfb7-4349-4b93-8a01-b4e72d6c7806.png
 the-design-network-new,The Design Network,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/fc527509-8dba-4ef9-81e1-c143204ed49e.png
 fashion-tv,Fashion TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/838ea64b-a331-4322-971a-3c8c52ac1124-fashion-tv-1643624523.png
 gipsy-kings-rakuten-tv,Los Gipsy Kings - Rakuten TV,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/d304bc4c-4bd8-43d9-b75c-4499c1ed2d72.png
