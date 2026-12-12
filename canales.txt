@@ -91,7 +91,7 @@ Bon Dia TV,Bon Dia TV
 Calle 13 HD,Calle 13 HD
 Canal Cocina,Canal Cocina
 Canal Extremadura,Canal Extremadura
-Canal FlixOlé 1,Canal FlixOlé 
+Canal FlixOlé 1,Canal FlixOlé 1
 Canal FlixOlé 2,Canal FlixOlé 2
 Canal Hollywood HD,Canal Hollywood HD
 CanalParlamento.es,Canal Parlamento (Tivify)
