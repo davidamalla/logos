@@ -309,7 +309,7 @@ that-s-70s,thats 70 (rakuten)
 that-s-80s,thats 80 (rakuten)
 now90s00s_now00s_ES,thas 90 lg
 now70ses_now70ses_ES,thats 70 lg
-now80ses_now80ses_ES,thats 70 lg
+now80ses_now80ses_ES,thats 80 lg
 thats60s_amg01076c61_es,thats 60 lg
 Telecinco HD,Telecinco HD
 Teledeporte,Teledeporte
