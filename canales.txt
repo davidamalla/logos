@@ -307,6 +307,7 @@ TCM HD,TCM HD
 that-s-90s00s,thats 90 (rakuten)
 that-s-70s,thats 70 (rakuten)
 that-s-80s,thats 80 (rakuten)
+now90s00s_now00s_ES,thas 90 lg
 Telecinco HD,Telecinco HD
 Teledeporte,Teledeporte
 Telemadrid,Telemadrid
