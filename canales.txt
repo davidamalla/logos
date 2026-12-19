@@ -323,6 +323,7 @@ TPA7 Asturias,TPA7 Asturias
 TRACE Latina,TRACE Latina
 TRACE Urban,TRACE Urban
 travelxp-es,Travelxp (rakuten)
+es-travelxp_travelxp_5,travelxp lg
 TRECE,TRECE
 TV Canaria,TV Canaria
 TV Girona,TV Girona
