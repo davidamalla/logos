@@ -44,6 +44,7 @@
 621672e42c2627c068e73ad8,Extrema(plex)
 65a1d3996475bf522f9256e3,vr+ (plex)
 63c75ae68da49c3e117b7fb5,Day Star (plex)
+60b0f65c0c8ffb002c821a75,qwest (plex)
 645a309c5a0cd5000873f609,Pluto Catástrofes
 64ddcbb14c5ed80008fad416,Crimen and historia (Pluto)
 655b5d865812e80008843bd1,Pluto Comedias Románticas 
