@@ -271,6 +271,7 @@ Pocoyó,Pocoyó
 Punt 3,Punt 3
 Qello concerts,Qello concerts
 Qwest TV,Qwest TV
+qwestjazzes_qwjazes_ES,qwest lg
 Real Madrid TV,Real Madrid TV
 Runtime Acción,Runtime Acción
 Runtime Cine y Series,Runtime Cine y Series
