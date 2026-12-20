@@ -310,6 +310,7 @@ Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
 Sundance TV,Sundance Tv
 Sundance.TV.es,sundance
+SundanceTV.es,sundancetv
 SX3 Catalunya,SX3 Catalunya
 SX3,SX3
 TAC12,TAC12
