@@ -301,6 +301,8 @@ Sony One Shark Tank,Sony One Shark Tank
 Sony One The Blacklist,Sony One The Blacklist
 Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
+Squirrel.es,squirrel
+Squirrel.2.es,squirrel2
 STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
