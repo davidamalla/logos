@@ -89,6 +89,7 @@ Be.Mad.es,bemad
 Betevé,Betevé
 Boing,Boing
 BOM Cine,BOM Cine
+BOM.Cine.es,Bom
 Bon Dia TV,Bon Dia TV
 Calle 13 HD,Calle 13 HD
 Canal Cocina,Canal Cocina
