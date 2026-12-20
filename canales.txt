@@ -307,6 +307,7 @@ STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
 Sundance TV,Sundance Tv
+Sundance.TV.es,sundance
 SX3 Catalunya,SX3 Catalunya
 SX3,SX3
 TAC12,TAC12
