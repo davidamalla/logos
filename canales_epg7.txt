@@ -1,4 +1,5 @@
 # Fuente: https://www.open-epg.com/generate/duMu5WNPC9.xml.gz
+StingrayiConcerts.at,Stingray iConcerts.at,https://images.open-epg.com/12857278.png
 Enlace.ar,Enlace.ar,https://images.open-epg.com/x957.png
 BeMad.es,Be Mad.es,https://images.open-epg.com/4943.png
 CanalParlamento.es,Canal Parlamento,https://images.open-epg.com/17504.png
@@ -11,4 +12,3 @@ SinFiltros.es,Sin Filtros.es,https://images.open-epg.com/5111.png
 Squirrel.es,Squirrel.es,https://images.open-epg.com/13113903.png
 SundanceTV.es,Sundance TV.es,https://images.open-epg.com/5129.png
 ZenLIFE.es,ZenLIFE.es,https://images.open-epg.com/5183.png
-StingrayiConcerts.at,Stingray iConcerts.at,https://images.open-epg.com/12857278.png
