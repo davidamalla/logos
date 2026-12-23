@@ -104,6 +104,7 @@ CanalParlamento.es,Canal Parlamento (Tivify)
 Canal Sur Andalucía,Canal Sur Andalucía
 Canal Sur HD,Canal Sur HD
 Canal Terres de l'Ebre,Canal Terres de l'Ebre
+Xarxa_Canal_Terres_Ebre.TV,Xarxa_Canal_Terres_Ebre.TV
 Canal21 Ebre,Canal21 Ebre
 Cine Español (Rakuten TV),Cine Español (Rakuten TV)
 Cine Feel Good,Cine Feel Good
