@@ -37,7 +37,6 @@ las-tres-mellizas,Las tres mellizas,https://images-0.rakuten.tv/storage/global-l
 baby-shark-tv,BABY SHARK TV,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/dc09b67f-ecd9-4ef0-81b5-abf2f63ed26e-baby-shark-tv-1643365877.png
 stingray-exitos-latinos,Stingray Exitos Latinos,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/5e27dee4-ed1c-4025-a8e6-59be4ea510a5.png
 stingray-total-hits-spain,Stingray Total Hits Spain,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/3e7ecca9-1b96-4c61-9801-9c472d09a892.png
-qello-concerts-by-stingray,Qello Concerts by Stingray,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork_negative/fb6d99f4-35ec-46e0-9870-2cfe97cab88a-qello-concerts-by-stingray-1651649672.png
 that-s-90s00s,That's 90s00s,https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/37f099f3-5247-4ed5-ba94-22058d027acf.png
 vevo-pop-es,Vevo Pop,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7da41c68-9ad0-427a-925d-1edf4767743c.png
 vevo-latino-es,Vevo Latino,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/4385a4c8-0647-4e11-8676-d96f25f91390.png
@@ -55,7 +54,6 @@ daystar-eng,Daystar TV,https://images-1.rakuten.tv/storage/global-live-channel/t
 daystar-spa,Daystar Español,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/106a80cb-fed4-4ef0-be5b-dbe590a88ea4.png
 hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1,¡HOLA! Play,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/0249cc70-5ee1-4d9c-8c2a-292fa9fc2cd6.png
 5-minutes-craft-es,Ideas en 5 minutos,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/ff8dc26a-d037-46f1-827b-2dc2bd3f90d6.png
-stingray-naturescape,Stingray Naturescape,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/33122010-bbb3-4449-89d6-80de568178cc.png
 vivir-con-perros,Vivir con perros,https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/1f801d8a-4629-470a-a79f-bef0c960033e.png
 vivir-con-gatos,Vivir con gatos,https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork-negative/fded11b5-5333-4785-8e91-761bd81a9a4b.png
 el-mueble-es,El Mueble,https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/f06b3e53-1e46-4462-825f-9a0fca502b30.png
