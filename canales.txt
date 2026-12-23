@@ -87,6 +87,7 @@ BBC Top Gear,BBC Top Gear
 Be Mad,Be Mad
 BeMad.es,bemad
 Be.Mad.es,bemadtv
+Bemad.TV,Bemad.TV (tdt)
 Betevé,Betevé
 Boing,Boing
 BOM Cine,BOM Cine
