@@ -316,6 +316,7 @@ Squirrel.TV,Squirrel.TV (tdt)
 Squirrel.es,squirrel
 Squirrel.2.es,squirrel2
 SquirrelDos.es,SquirrelDos.es
+Squirrel2.TV,Squirrel2.TV (tdt)
 STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
