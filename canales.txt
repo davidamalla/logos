@@ -310,6 +310,7 @@ Sony One Shark Tank,Sony One Shark Tank
 Sony One The Blacklist,Sony One The Blacklist
 Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
+Squirrel.TV,Squirrel.TV (tdt)
 Squirrel.es,squirrel
 Squirrel.2.es,squirrel2
 SquirrelDos.es,SquirrelDos.es
