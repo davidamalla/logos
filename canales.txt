@@ -93,6 +93,7 @@ Boing,Boing
 BOM Cine,BOM Cine
 BOM.Cine.es,Bom
 BOMCine.es,BOMCine.es
+BOM.TV,BOM.TV (tdt)
 Bon Dia TV,Bon Dia TV
 Calle 13 HD,Calle 13 HD
 Canal Cocina,Canal Cocina
