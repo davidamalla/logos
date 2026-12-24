@@ -287,7 +287,6 @@ qwestjazzes_qwjazes_ES,qwest lg
 Real Madrid TV,Real Madrid TV
 RealMadridTV.es,RealMadridTV.es
 Real.Madrid.TV.es,Real.Madrid.TV.es
-Real.Madrid.TV.es (src05),Real.Madrid.TV.es (src05)
 Runtime Acción,Runtime Acción
 Runtime Cine y Series,Runtime Cine y Series
 RunTime Clásicos,RunTime Clásicos
