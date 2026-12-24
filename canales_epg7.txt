@@ -13,7 +13,6 @@ QwestTV.es,Qwest TV.es,https://images.open-epg.com/nologo.png
 RealMadridTV.es,Real Madrid TV.es,https://images.open-epg.com/12901150.png
 SinFiltros.es,Sin Filtros.es,https://images.open-epg.com/5111.png
 Squirrel.es,Squirrel.es,https://images.open-epg.com/x2615.png
-SquirrelDos.es,Squirrel Dos.es,https://images.open-epg.com/x2614.png
 SundanceTV.es,Sundance TV.es,https://images.open-epg.com/5129.png
 Teledeporte.es,Teledeporte.es,https://images.open-epg.com/12901158.png
 ZenLIFE.es,ZenLIFE.es,https://images.open-epg.com/5183.png
