@@ -1499,31 +1499,6 @@
     <desc>Experience cinema's most iconic scores, from timeless classics to modern masterpieces.</desc>
     <icon src="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/promographic/moviemusic_promographic.jpg"/>
   </programme>
-<programme start="20261228134651 +0000" stop="20261228140815 +0000" channel="ideas 5 minutos (rakuten)">
-<title lang="es">Ideas En 5 minutos</title>
-<desc lang="es">Acompáñanos en este apasionante viaje para adentrarnos en el mundo del bricolaje creativo.</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
-</programme>
-<programme start="20261228140816 +0000" stop="20261228143437 +0000" channel="ideas 5 minutos (rakuten)">
-<title lang="es">Ideas En 5 minutos</title>
-<desc lang="es">En este vídeo, compartiremos algunos trucos escolares inteligentes e ideas de manualidades creativas.</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
-</programme>
-<programme start="20261228143438 +0000" stop="20261228145534 +0000" channel="ideas 5 minutos (rakuten)">
-<title lang="es">Ideas En 5 minutos</title>
-<desc lang="es">Trucos útiles para ahorrar tiempo y dinero</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
-</programme>
-<programme start="20261228145535 +0000" stop="20261228151606 +0000" channel="ideas 5 minutos (rakuten)">
-<title lang="es">Ideas En 5 minutos</title>
-<desc lang="es">¡Mejora tus habilidades culinarias con estos increíbles trucos!</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
-</programme>
-<programme start="20261228151607 +0000" stop="20261228153829 +0000" channel="ideas 5 minutos (rakuten)">
-<title lang="es">Ideas En 5 minutos</title>
-<desc lang="es">Descubra algunas ideas sorprendentes de manualidades escolares y trucos ingeniosos que harán que su tiempo.</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
-</programme>
 <programme start="20261228153830 +0000" stop="20261228160154 +0000" channel="ideas 5 minutos (rakuten)">
 <title lang="es">Ideas En 5 minutos</title>
 <desc lang="es">En este completo tutorial en vídeo, aprenderá el proceso paso a paso para crear asombrosas manualidades.</desc>
@@ -1582,6 +1557,31 @@
 <programme start="20261228194436 +0000" stop="20261228200734 +0000" channel="ideas 5 minutos (rakuten)">
 <title lang="es">Ideas En 5 minutos</title>
 <desc lang="es">En este vídeo, aprenderás paso a paso técnicas y consejos para diseñar tu propia ropa y calzado únicos.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228200735 +0000" stop="20261228203323 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Consejos prácticos para hacer todo tipo de reparaciones en casa</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228203324 +0000" stop="20261228205949 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">En este vídeo informativo, te desvelamos los mejores trucos para reparar que te ayudarán a tomar las riendas.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228205950 +0000" stop="20261228212132 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Este cautivador vídeo te lleva en un emocionante viaje por el mundo de la ciencia mientras te descubre trucos.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228212133 +0000" stop="20261228214535 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Únase a nosotros y transforme objetos ordinarios en extraordinarios solucionadores de problemas.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228214536 +0000" stop="20261228220823 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Prepárate para convertir objetos cotidianos en geniales y prácticos inventos funcionales, divertidos.</desc>
 <icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
 </programme>
 	<programme start="20261228063000 +0100" stop="20261228070000 +0100" channel="TVE 24">
@@ -88791,11 +88791,6 @@
 			<value>5.2/10</value>
 		</star-rating>
 	</programme>
-<programme start="20261228135522 +0000" stop="20261228153955 +0000" channel="dark matter">
-<title lang="es">Cub</title>
-<desc lang="es">A camping trip turns into a carnage for a troop of cub scouts as a killer stalks them with deadly traps.</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/05c30ecb-b8b2-486b-a3cb-997c4cc74ce4.jpeg" />
-</programme>
 <programme start="20261228153956 +0000" stop="20261228172211 +0000" channel="dark matter">
 <title lang="es">Las Escrituras de la Muerte</title>
 <desc lang="es">Shannon es la encargada de restaurar una mansion victoriana. Las renovaciones van perfectamente hasta que el jefe del banco local es encontrado muerto.</desc>
@@ -88811,25 +88806,15 @@
 <desc lang="es">Un adolescente delle superiori si imbatte nelle conseguenze di una rapina in banca andata storta e si ritrova rinchiuso nella sua scuola cercando di mantenere in vita se stesso e il suo insegnante mentre uno dei rapinatori psicotici li dà la caccia.</desc>
 <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/05c30ecb-b8b2-486b-a3cb-997c4cc74ce4.jpeg" />
 </programme>
-<programme start="20261228133001 +0000" stop="20261228140000 +0000" channel="Daystar Español">
-<title lang="es">Dr. David Jeremiah</title>
-<desc lang="es">El Dr. David Jeremiah, pastor principal de Shadow Mountain Community Church en El Cajon, California, entrega la Palabra de Dios a un mundo en constante cambio.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+<programme start="20261228200447 +0000" stop="20261228215328 +0000" channel="dark matter">
+<title lang="es">Asylum Seekers</title>
+<desc lang="es">A freewheeling demented comedy about the modern world, in which six people, fed up with the abuse they suffer in their normal lives, seek asylum ... as inmates of a mental institution. The only problem is, there's just one bed available.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/05c30ecb-b8b2-486b-a3cb-997c4cc74ce4.jpeg" />
 </programme>
-<programme start="20261228140001 +0000" stop="20261228143000 +0000" channel="Daystar Español">
-<title lang="es">Dr. Robert Jeffries - Camino a la Victoria</title>
-<desc lang="es">Dr. Robert Jeffress ofrece a los feligreses una colección de aplicaciones prácticas derivadas de las Sagradas Escrituras para la sociedad actual.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
-</programme>
-<programme start="20261228143001 +0000" stop="20261228150000 +0000" channel="Daystar Español">
-<title lang="es">The Potter's Touch with Bishop T.D. Jakes</title>
-<desc lang="es">Programa de entrevistas diario que aborda temas de actualidad relacionados con la sanidad. Presentado por el obispo TD Jakes.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
-</programme>
-<programme start="20261228150001 +0000" stop="20261228153000 +0000" channel="Daystar Español">
-<title lang="es">Jentezen Franklin</title>
-<desc lang="es">Encuentre respuestas en la Palabra de Dios y aprenda a vivir cada día con un propósito mientras Jentezen Franklin presenta la verdad clara que lo inspirará.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+<programme start="20261228215329 +0000" stop="20261228234149 +0000" channel="dark matter">
+<title lang="es">End of the World</title>
+<desc lang="es">After witnessing a man's death in a bizarre accident, Father Pergado goes on a spiritual retreat, where he encounters his alien double bent on world conquest.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/05c30ecb-b8b2-486b-a3cb-997c4cc74ce4.jpeg" />
 </programme>
 <programme start="20261228153001 +0000" stop="20261228160000 +0000" channel="Daystar Español">
 <title lang="es">Andrew Wommack La Verdad Del Evangelio</title>
@@ -88869,6 +88854,21 @@
 <programme start="20261228193001 +0000" stop="20261228200000 +0000" channel="Daystar Español">
 <title lang="es">Joni Table Talk</title>
 <desc lang="es">Un programa de entrevistas de media hora animado y, a veces, impredecible, aborda una amplia gama de temas  y temas de actualidad con franqueza e ingenio.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228200001 +0000" stop="20261228210000 +0000" channel="Daystar Español">
+<title lang="es">Ministry Now</title>
+<desc lang="es">La familia Lamb lleva a los espectadores de todo el mundo a Ministry Now. Lleno de fe radical, declaraciones alentadoras y consejos positivos.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228210001 +0000" stop="20261228213000 +0000" channel="Daystar Español">
+<title lang="es">Aqua viva con Sergio Hornung</title>
+<desc lang="es">Aqua Viva presenta al Pastor Sergio Hornung cada semana compartiendo un mensaje cargado de fe, vision y herramientas practicas.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228213001 +0000" stop="20261228220000 +0000" channel="Daystar Español">
+<title lang="es">Impactando las Naciones</title>
+<desc lang="es">En Impactando Naciones, la Pastora Wanda Rolón comparte mensajes de fe, esperanza y poder espiritual para transformar vidas, familias y comunidades.</desc>
 <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
 </programme>
 	<programme start="20261228092800 +0100" stop="20261228130000 +0100" channel="DAZN 1 HD">
@@ -134604,26 +134604,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-<programme start="20261228135610 +0000" stop="20261228142421 +0000" channel="archivos forenses (rakuten)">
-<title lang="es">Forensic Files</title>
-<desc lang="es">Un cuerpo es descubierto envuelto en una sabana, con varias fibras de alfombra naranja y rojas, que llevan a la policía al asesino.</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
-</programme>
-<programme start="20261228142422 +0000" stop="20261228145234 +0000" channel="archivos forenses (rakuten)">
-<title lang="es">Forensic Files</title>
-<desc lang="es">La noticia del asesinato de una azafata hizo que el hijo de una víctima que había sido asesinada.</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
-</programme>
-<programme start="20261228145235 +0000" stop="20261228152047 +0000" channel="archivos forenses (rakuten)">
-<title lang="es">Forensic Files</title>
-<desc lang="es">Un barco camaronero con dos tripulantes se hunde cuando una rápida y violenta tormenta azota la costa de Luisiana. Un marinero de cubierta es considerado un héroe por intentar salvar al capitán ahogado, hasta que se encuentra su cuerpo.</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
-</programme>
-<programme start="20261228152048 +0000" stop="20261228154859 +0000" channel="archivos forenses (rakuten)">
-<title lang="es">Forensic Files</title>
-<desc lang="es">Cuando un rico magnate inmobiliario desapareció, pareció ser un juego sucio.</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
-</programme>
 <programme start="20261228154900 +0000" stop="20261228161712 +0000" channel="archivos forenses (rakuten)">
 <title lang="es">Forensic Files</title>
 <desc lang="es">El asesinato de un turista en un centro turístico mexicano centró los recursos policiales en ambos lados.</desc>
@@ -134667,6 +134647,31 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <programme start="20261228193442 +0000" stop="20261228200254 +0000" channel="archivos forenses (rakuten)">
 <title lang="es">Forensic Files</title>
 <desc lang="es">Una pareja casada decidió escapar del frío del invierno con unas minivacaciones en Key West.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228200255 +0000" stop="20261228203108 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Una madre de dos niños pequeños fue encontrada muerta en su habitación.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228203109 +0000" stop="20261228205920 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Cuando la esposa de un militar fue asesinada, los investigadores tuvieron que volver a ensamblar un disco.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228205921 +0000" stop="20261228212731 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Los atentados con bombas son difíciles de resolver, porque el perpetrador no suele estar en la escena.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228212732 +0000" stop="20261228215542 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">La esposa de un oficial fue encontrada muerta en su cama con una bolsa de lavandería cerca de su rostro.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228215543 +0000" stop="20261228222354 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Cuando un incendio destruyó la mayor parte de una casa y un niño desapareció, la policía organizó la búsqueda.</desc>
 <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
 </programme>
 	<programme start="20261228013200 +0100" stop="20261228022600 +0100" channel="Global Tendencias">
@@ -135412,11 +135417,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
     <desc>· Sin detalles...</desc>
     <icon src="https://cdn.sincroguia.tv/storage/series/80723/image-c5cf86bb.jpg" />
 	</programme>
-<programme start="20261228133735 +0000" stop="20261228145803 +0000" channel="gipsy kings">
-<title lang="es">Gipsy Kings</title>
-<desc lang="es">En la tercera entrega de los Gipsy Kings los Fernández Navarro comenzarán de fiesta y con Fali cayendo en una trampa de su cuñado el Gordo. Algo que tendrá unas terribles consecuencias para su matrimonio.</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/e98cb625-d8a4-49a8-9c3f-a18e6cd85753.jpeg" />
-</programme>
 <programme start="20261228145804 +0000" stop="20261228162123 +0000" channel="gipsy kings">
 <title lang="es">Gipsy Kings</title>
 <desc lang="es">En Mallorca Fali comienza su trabajo como churrero, aunque sin mucho éxito, cosa que desespera al Gordo que con la ayuda de Kiki quiere buscar la manera de despedirlo. Joaquín por su parte, recibe las pruebas de ADN que revelan un resultado de lo más inesperado.</desc>
@@ -135436,6 +135436,16 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <title lang="es">Gipsy Kings</title>
 <desc lang="es">En el penúltimo capítulo de esta temporada, los Jiménez empiezan a vivir su propia aventura mexicana, con grandes momentos y sorpresas para toda la familia. En Granada, Reyes recibe emocionada los modelos para la presentación de su hija.</desc>
 <icon src="https://images-3.rakuten.tv/storage/snapshot/shot/bf6482bb-ec2f-4230-b496-0821ec94b007.jpeg" />
+</programme>
+<programme start="20261228202012 +0000" stop="20261228213959 +0000" channel="gipsy kings">
+<title lang="es">Gipsy Kings</title>
+<desc lang="es">En el último capítulo de la temporada, los Jiménez, que continúan sus aventuras en México cierran su viaje a lo grande. Rebe, Susi y Graciela se despiden del país con una gran sorpresa para el resto de la familia.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/1722e4c5-ea8f-414e-a9ee-76baea9359e1.jpeg" />
+</programme>
+<programme start="20261228214000 +0000" stop="20261228230638 +0000" channel="gipsy kings">
+<title lang="es">Gipsy Kings</title>
+<desc lang="es">Dejamos a los Jiménez en México, donde Dani tenía una misión clara: unir a la familia. De vuelta a casa, toca comprobar si lo ha conseguido porque las novedades no tardan en aparecer.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/57103aaa-3c7b-4e8f-bfe7-cc9593aed382.jpeg" />
 </programme>
 	<programme start="20261228065000 +0100" stop="20261228074000 +0100" channel="HBO Max Avances">
     <title>Muerte en el pantano: Una para la carretera</title>
@@ -171276,11 +171286,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
     <title>La Huida</title>
     <desc>· Maggie y Lizzie son dos hermanas que se mudan a vivir con el nuevo marido de su madre. Pero, Maggie que es una joven problemática, huye de casa por culpa de su abusivo padrastro. Sin embargo, su madre hará todo lo posible por recuperarla.</desc>
 	</programme>
-<programme start="20261228125032 +0000" stop="20261228143522 +0000" channel="mytime-movie-network-spanish">
-<title lang="es">Gemelas enfrentadas</title>
-<desc lang="es">Cuando Jessica es víctima de un chantaje le pide ayuda a su hermana gemela obteniendo más de lo que esperaba.</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/47b4a509-3869-4e8e-9bdb-e7799fdd0c0f.jpeg" />
-</programme>
 <programme start="20261228143523 +0000" stop="20261228161541 +0000" channel="mytime-movie-network-spanish">
 <title lang="es">Killing for Extra Credit</title>
 <desc lang="es">Info not available</desc>
@@ -171299,6 +171304,11 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <programme start="20261228194552 +0000" stop="20261228213058 +0000" channel="mytime-movie-network-spanish">
 <title lang="es">Madre Acosada</title>
 <desc lang="es">Un grupo de amigos se encuentran en una reunión de antiguos alumnos del instituto, pero un crimen será el desencadenante de una serie de trágicos eventos.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/47b4a509-3869-4e8e-9bdb-e7799fdd0c0f.jpeg" />
+</programme>
+<programme start="20261228213059 +0000" stop="20261228231352 +0000" channel="mytime-movie-network-spanish">
+<title lang="es">LivingInFear-feature-eng-spa</title>
+<desc lang="es">Info not available</desc>
 <icon src="https://images-0.rakuten.tv/storage/snapshot/shot/47b4a509-3869-4e8e-9bdb-e7799fdd0c0f.jpeg" />
 </programme>
 	<programme start="20261228064000 +0100" stop="20261228072500 +0100" channel="Nat Geo Wild HD">
@@ -227065,11 +227075,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-<programme start="20261228120001 +0000" stop="20261228140000 +0000" channel="thats 90 (rakuten)">
-<title lang="es">90s &amp; 00s Bangers!</title>
-<desc lang="es">No fillers, just huge bangers from the acts who owned the 90s &amp; 00s!</desc>
-<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/ef522e1b-7e5a-4d6e-afd7-4bb8f78432ec.jpeg" />
-</programme>
 <programme start="20261228140001 +0000" stop="20261228160000 +0000" channel="thats 90 (rakuten)">
 <title lang="es">Girl Power Anthems!</title>
 <desc lang="es">Big attitude, big hooks and big enery. These are the most empowering anthems from your fave females</desc>
@@ -227090,10 +227095,10 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <desc lang="es">It's time to turn up the love with these timeless hits &amp; anthems from the 90s &amp; 00s!</desc>
 <icon src="https://images-0.rakuten.tv/storage/snapshot/shot/ef522e1b-7e5a-4d6e-afd7-4bb8f78432ec.jpeg" />
 </programme>
-<programme start="20261228120001 +0000" stop="20261228140000 +0000" channel="thats 70 (rakuten)">
-<title lang="es">Essential 70s Hits!</title>
-<desc lang="es">Turn it up &amp; take a trip back to the decade that gave us glam, disco, punk &amp; pure pop perfection!</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/51848f77-77e2-48f0-89c5-91d7fb9d591c.jpeg" />
+<programme start="20261228210001 +0000" stop="20261228230000 +0000" channel="thats 90 (rakuten)">
+<title lang="es">Club Classics: 1990 - 2009!</title>
+<desc lang="es">We are taking you on a journey back to the 90s and 00s for pure club bangers</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/ef522e1b-7e5a-4d6e-afd7-4bb8f78432ec.jpeg" />
 </programme>
 <programme start="20261228140001 +0000" stop="20261228160000 +0000" channel="thats 70 (rakuten)">
 <title lang="es">More Than A 70s Feeling!</title>
@@ -227115,10 +227120,15 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <desc lang="es">Timeless melodies &amp; laid-back classics, this is the perfect playlist to relax &amp; chill.</desc>
 <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/51848f77-77e2-48f0-89c5-91d7fb9d591c.jpeg" />
 </programme>
-<programme start="20261228130001 +0000" stop="20261228140000 +0000" channel="thats 80 (rakuten)">
-<title lang="es">Kings &amp; Queens Of The 80s!</title>
-<desc lang="es">This is your pure pop royalty playlist right now, as we bring you the Kings and Queens of the 80s!</desc>
-<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/56654466-ade4-4081-940e-bae48082f57d.jpeg" />
+<programme start="20261228200001 +0000" stop="20261228210000 +0000" channel="thats 70 (rakuten)">
+<title lang="es">70s Fashion Icons!</title>
+<desc lang="es">Rock rebels, disco queens &amp; everything in between. Check out these iconic looks of the 70s!</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/51848f77-77e2-48f0-89c5-91d7fb9d591c.jpeg" />
+</programme>
+<programme start="20261228210001 +0000" stop="20261228230000 +0000" channel="thats 70 (rakuten)">
+<title lang="es">Club Classics: 1970 - 1979!</title>
+<desc lang="es">Funky basslines, disco lights and power vocals! The biggest club classics from 1970 - 1979</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/51848f77-77e2-48f0-89c5-91d7fb9d591c.jpeg" />
 </programme>
 <programme start="20261228140001 +0000" stop="20261228160000 +0000" channel="thats 80 (rakuten)">
 <title lang="es">Addicted To 80s Love Songs!</title>
@@ -227138,6 +227148,11 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <programme start="20261228190001 +0000" stop="20261228210000 +0000" channel="thats 80 (rakuten)">
 <title lang="es">All Night Long: 80s Party!</title>
 <desc lang="es">Bring your party to life with these hot dance hits &amp; feelgood favourites!</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/56654466-ade4-4081-940e-bae48082f57d.jpeg" />
+</programme>
+<programme start="20261228210001 +0000" stop="20261228230000 +0000" channel="thats 80 (rakuten)">
+<title lang="es">Non-Stop 80s Party!</title>
+<desc lang="es">You are invited to the biggest 80s party ever! Join us for high energy nostalgia bangers</desc>
 <icon src="https://images-1.rakuten.tv/storage/snapshot/shot/56654466-ade4-4081-940e-bae48082f57d.jpeg" />
 </programme>
 <programme start="20261228140000 +0000" stop="20261228160000 +0000" channel="thats 60 lg">
@@ -233871,26 +233886,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
     <category>Programa, Musical, Entretenimiento</category>
     <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/COVER/COVER_4216681.jpg" />
 	</programme>
-<programme start="20261228133005 +0000" stop="20261228140000 +0000" channel="Travelxp (rakuten)">
-<title lang="es">Backpack</title>
-<desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
-</programme>
-<programme start="20261228140005 +0000" stop="20261228143000 +0000" channel="Travelxp (rakuten)">
-<title lang="es">Viajar Mexico</title>
-<desc lang="es">Desde lagunas llenas de delfines hasta el encanto colonial, Charlie presenta los tesoros del estado menos visitado de la península de Yucatán, Campeche</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
-</programme>
-<programme start="20261228143005 +0000" stop="20261228150000 +0000" channel="Travelxp (rakuten)">
-<title lang="es">Xplore Spain</title>
-<desc lang="es">Mientras recorre la escena artística de Madrid y disfruta de la animación de un mercado local, Alex se siente envuelto por la energía de esta joven ciudad europea.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
-</programme>
-<programme start="20261228150005 +0000" stop="20261228153000 +0000" channel="Travelxp (rakuten)">
-<title lang="es">Backpack</title>
-<desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
-<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
-</programme>
 <programme start="20261228153005 +0000" stop="20261228160000 +0000" channel="Travelxp (rakuten)">
 <title lang="es">Xplore Spain</title>
 <desc lang="es">Alex encuentra un pedazo de África llamado Bioparc en la tercera ciudad más grande de España, Valencia.</desc>
@@ -233932,6 +233927,26 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
 </programme>
 <programme start="20261228193007 +0000" stop="20261228200002 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Xplore Spain</title>
+<desc lang="es">Barcelona fue el lienzo del arquitecto de renombre mundial Antoni Gaudí, quien marcó la ciudad con sus fantásticas creaciones.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228200007 +0000" stop="20261228203002 +0000" channel="Travelxp (rakuten)">
+<title lang="es">City Breaks</title>
+<desc lang="es">La necesidad de un breve y refrescante descanso lleva a Asmita a una pintoresca aldea en Rajasthan, donde la vida no parece haber cambiado mucho desde el siglo XV. Por un lado, prueba el lujo en lo que una vez fue la mansión de caza de la realeza de Jodhpur y, por otro lado, se entrega al estilo de vida sencillo de los residentes de las aldeas cercanas. Sin embargo, lo más destacado de su viaje es una sorpresa que le espera en un antiguo pozo escalonado.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228203007 +0000" stop="20261228210002 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Backpack</title>
+<desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228210007 +0000" stop="20261228213002 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Viajar Mexico</title>
+<desc lang="es">La gente acude en masa a Cabo para disfrutar de unas vacaciones perfectas en la playa. Sin embargo, Charlie conoce otro lado del objetivo: el lado lleno de acción.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228213007 +0000" stop="20261228220002 +0000" channel="Travelxp (rakuten)">
 <title lang="es">Xplore Spain</title>
 <desc lang="es">Barcelona fue el lienzo del arquitecto de renombre mundial Antoni Gaudí, quien marcó la ciudad con sus fantásticas creaciones.</desc>
 <icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
@@ -250903,6 +250918,121 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
 <desc>Desconecta suavemente del día en tu segundo hogar más acogedor.</desc>
 <episode-num system="xmltv_ns">
 </episode-num>
+</programme>
+<programme start="20261228134651 +0000" stop="20261228140815 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Acompáñanos en este apasionante viaje para adentrarnos en el mundo del bricolaje creativo.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228140816 +0000" stop="20261228143437 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">En este vídeo, compartiremos algunos trucos escolares inteligentes e ideas de manualidades creativas.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228143438 +0000" stop="20261228145534 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Trucos útiles para ahorrar tiempo y dinero</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228145535 +0000" stop="20261228151606 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">¡Mejora tus habilidades culinarias con estos increíbles trucos!</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228151607 +0000" stop="20261228153829 +0000" channel="ideas 5 minutos (rakuten)">
+<title lang="es">Ideas En 5 minutos</title>
+<desc lang="es">Descubra algunas ideas sorprendentes de manualidades escolares y trucos ingeniosos que harán que su tiempo.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/861af9d7-2289-4fba-a048-b7b43b104dd5.jpeg" />
+</programme>
+<programme start="20261228135522 +0000" stop="20261228153955 +0000" channel="dark matter">
+<title lang="es">Cub</title>
+<desc lang="es">A camping trip turns into a carnage for a troop of cub scouts as a killer stalks them with deadly traps.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/05c30ecb-b8b2-486b-a3cb-997c4cc74ce4.jpeg" />
+</programme>
+<programme start="20261228133001 +0000" stop="20261228140000 +0000" channel="Daystar Español">
+<title lang="es">Dr. David Jeremiah</title>
+<desc lang="es">El Dr. David Jeremiah, pastor principal de Shadow Mountain Community Church en El Cajon, California, entrega la Palabra de Dios a un mundo en constante cambio.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228140001 +0000" stop="20261228143000 +0000" channel="Daystar Español">
+<title lang="es">Dr. Robert Jeffries - Camino a la Victoria</title>
+<desc lang="es">Dr. Robert Jeffress ofrece a los feligreses una colección de aplicaciones prácticas derivadas de las Sagradas Escrituras para la sociedad actual.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228143001 +0000" stop="20261228150000 +0000" channel="Daystar Español">
+<title lang="es">The Potter's Touch with Bishop T.D. Jakes</title>
+<desc lang="es">Programa de entrevistas diario que aborda temas de actualidad relacionados con la sanidad. Presentado por el obispo TD Jakes.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228150001 +0000" stop="20261228153000 +0000" channel="Daystar Español">
+<title lang="es">Jentezen Franklin</title>
+<desc lang="es">Encuentre respuestas en la Palabra de Dios y aprenda a vivir cada día con un propósito mientras Jentezen Franklin presenta la verdad clara que lo inspirará.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/d52daee7-c2a0-41f7-874c-94a14aab7b5e.jpeg" />
+</programme>
+<programme start="20261228135610 +0000" stop="20261228142421 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Un cuerpo es descubierto envuelto en una sabana, con varias fibras de alfombra naranja y rojas, que llevan a la policía al asesino.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228142422 +0000" stop="20261228145234 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">La noticia del asesinato de una azafata hizo que el hijo de una víctima que había sido asesinada.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228145235 +0000" stop="20261228152047 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Un barco camaronero con dos tripulantes se hunde cuando una rápida y violenta tormenta azota la costa de Luisiana. Un marinero de cubierta es considerado un héroe por intentar salvar al capitán ahogado, hasta que se encuentra su cuerpo.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228152048 +0000" stop="20261228154859 +0000" channel="archivos forenses (rakuten)">
+<title lang="es">Forensic Files</title>
+<desc lang="es">Cuando un rico magnate inmobiliario desapareció, pareció ser un juego sucio.</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/f73edb30-6781-477f-95c4-3867b28a7cd5.jpeg" />
+</programme>
+<programme start="20261228133735 +0000" stop="20261228145803 +0000" channel="gipsy kings">
+<title lang="es">Gipsy Kings</title>
+<desc lang="es">En la tercera entrega de los Gipsy Kings los Fernández Navarro comenzarán de fiesta y con Fali cayendo en una trampa de su cuñado el Gordo. Algo que tendrá unas terribles consecuencias para su matrimonio.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/e98cb625-d8a4-49a8-9c3f-a18e6cd85753.jpeg" />
+</programme>
+<programme start="20261228125032 +0000" stop="20261228143522 +0000" channel="mytime-movie-network-spanish">
+<title lang="es">Gemelas enfrentadas</title>
+<desc lang="es">Cuando Jessica es víctima de un chantaje le pide ayuda a su hermana gemela obteniendo más de lo que esperaba.</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/47b4a509-3869-4e8e-9bdb-e7799fdd0c0f.jpeg" />
+</programme>
+<programme start="20261228120001 +0000" stop="20261228140000 +0000" channel="thats 90 (rakuten)">
+<title lang="es">90s &amp; 00s Bangers!</title>
+<desc lang="es">No fillers, just huge bangers from the acts who owned the 90s &amp; 00s!</desc>
+<icon src="https://images-0.rakuten.tv/storage/snapshot/shot/ef522e1b-7e5a-4d6e-afd7-4bb8f78432ec.jpeg" />
+</programme>
+<programme start="20261228120001 +0000" stop="20261228140000 +0000" channel="thats 70 (rakuten)">
+<title lang="es">Essential 70s Hits!</title>
+<desc lang="es">Turn it up &amp; take a trip back to the decade that gave us glam, disco, punk &amp; pure pop perfection!</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/51848f77-77e2-48f0-89c5-91d7fb9d591c.jpeg" />
+</programme>
+<programme start="20261228130001 +0000" stop="20261228140000 +0000" channel="thats 80 (rakuten)">
+<title lang="es">Kings &amp; Queens Of The 80s!</title>
+<desc lang="es">This is your pure pop royalty playlist right now, as we bring you the Kings and Queens of the 80s!</desc>
+<icon src="https://images-1.rakuten.tv/storage/snapshot/shot/56654466-ade4-4081-940e-bae48082f57d.jpeg" />
+</programme>
+<programme start="20261228133005 +0000" stop="20261228140000 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Backpack</title>
+<desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228140005 +0000" stop="20261228143000 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Viajar Mexico</title>
+<desc lang="es">Desde lagunas llenas de delfines hasta el encanto colonial, Charlie presenta los tesoros del estado menos visitado de la península de Yucatán, Campeche</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228143005 +0000" stop="20261228150000 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Xplore Spain</title>
+<desc lang="es">Mientras recorre la escena artística de Madrid y disfruta de la animación de un mercado local, Alex se siente envuelto por la energía de esta joven ciudad europea.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
+</programme>
+<programme start="20261228150005 +0000" stop="20261228153000 +0000" channel="Travelxp (rakuten)">
+<title lang="es">Backpack</title>
+<desc lang="es">La Mochila es la historia de un viajero solitario que emprende en una misión para descubrir la belleza, complejidad y carácter de diferentes lugares del mundo.</desc>
+<icon src="https://images-2.rakuten.tv/storage/snapshot/shot/0e15d097-160b-43ae-8e10-7cf738b61cb9.jpeg" />
 </programme>
   <programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="zenlife whale">
     <title>Medium Rain on Window</title>
@@ -361684,25 +361814,9 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261228200001 +0100" stop="20261228203001 +0100" channel="Daystar Español">
-    <title lang="es">Sid Roth - ¡Es Sobrenatural!</title>
-    <desc lang="es">Sid Roth, un judío creyente en Jesús, ha pasado más de 35 años investigando la cualidad sobrenatural de Dios. Buscando guiarte al caminar en lo sobrenatural.</desc>
-    <category lang="es">Religion</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
   <programme start="20261228203001 +0100" stop="20261228210001 +0100" channel="Daystar Español">
     <title lang="es">Joni Table Talk</title>
     <desc lang="es">Un programa de entrevistas de media hora animado y, a veces, impredecible, aborda una amplia gama de temas  y temas de actualidad con franqueza e ingenio. </desc>
-    <category lang="es">Religion</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261228210001 +0100" stop="20261228220001 +0100" channel="Daystar Español">
-    <title lang="es">Ministry Now</title>
-    <desc lang="es">La familia Lamb lleva a los espectadores de todo el mundo a Ministry Now. Lleno de fe radical, declaraciones alentadoras y consejos positivos.</desc>
     <category lang="es">Religion</category>
     <rating system="ES">
       <value>TP</value>
@@ -364378,24 +364492,6 @@ Now, almost 20 years later, the news of Aunt Linda's passing forces Amy and Jack
     <title lang="es">Funky Soul 70s Classics!</title>
     <sub-title lang="es">S01 : E00 Funky Soul 70s Classics!</sub-title>
     <desc lang="es">Dance to the rhythm of these funky soul classics from the 70s!</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261228200001 +0100" stop="20261228210001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">Mellow 70s Moments!</title>
-    <sub-title lang="es">S01 : E00 Mellow 70s Moments!</sub-title>
-    <desc lang="es">Timeless melodies &amp; laid-back classics, this is the perfect playlist to relax &amp; chill.</desc>
-    <category lang="es">Música</category>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261228210001 +0100" stop="20261228220001 +0100" channel="thats 70 (rakuten)">
-    <title lang="es">70s Fashion Icons!</title>
-    <sub-title lang="es">S01 : E00 70s Fashion Icons!</sub-title>
-    <desc lang="es">Rock rebels, disco queens &amp; everything in between. Check out these iconic looks of the 70s!</desc>
     <category lang="es">Música</category>
     <rating system="ES">
       <value>TP</value>
