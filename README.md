@@ -31,3 +31,9 @@ https://raw.githubusercontent.com/davidamalla/logos/master/miEPG.xml
 ```
 ***
 
+### xml comprimido, compatible con la mayoria de aplicaciones
+- Sin caracteres especiales | [captura](https://raw.githubusercontent.com/davidmuma/Canales_dobleM/master/Varios/EPG/iptvsin.jpg)
+```
+https://raw.githubusercontent.com/davidamalla/logos/master/miEPG.xml.gz
+```
+***
