@@ -87,15 +87,9 @@ BBC Lifestyle,BBC Lifestyle
 BBC Series,BBC Series
 BBC Top Gear,BBC Top Gear
 Be Mad,Be Mad
-BeMad.es,bemad
-Be.Mad.es,bemadtv
-Bemad.TV,Bemad.TV (tdt)
 Betevé,Betevé
 Boing,Boing
 BOM Cine,BOM Cine
-BOM.Cine.es,Bom
-BOMCine.es,BOMCine.es
-BOM.TV,BOM.TV (tdt)
 Bon Dia TV,Bon Dia TV
 Calle 13 HD,Calle 13 HD
 Canal Cocina,Canal Cocina
@@ -107,7 +101,6 @@ CanalParlamento.es,Canal Parlamento (Tivify)
 Canal Sur Andalucía,Canal Sur Andalucía
 Canal Sur HD,Canal Sur HD
 Canal Terres de l'Ebre,Canal Terres de l'Ebre
-Xarxa_Canal_Terres_Ebre.TV,Xarxa_Canal_Terres_Ebre.TV
 Canal21 Ebre,Canal21 Ebre
 Cine Español (Rakuten TV),Cine Español (Rakuten TV)
 Cine Feel Good,Cine Feel Good
@@ -139,9 +132,6 @@ Divinity,Divinity
 Djazz.es,Djazz (Tivify)
 DKISS,DKISS
 DMAX,DMAX
-DMAX.es,DMAXes
-DMAX.es,DMAX España
-DMax.TV,DMax.TV (tdt)
 Dramas (Rakuten TV),Dramas (Rakuten TV)
 Dreamworks HD,Dreamworks HD
 El 33 Catalunya,El 33 Catalunya
@@ -288,8 +278,6 @@ Qello concerts,Qello concerts
 Qwest TV,Qwest TV
 qwestjazzes_qwjazes_ES,qwest lg
 Real Madrid TV,Real Madrid TV
-RealMadridTV.es,RealMadridTV.es
-Real.Madrid.TV.es,Real.Madrid.TV.es
 Runtime Acción,Runtime Acción
 Runtime Cine y Series,Runtime Cine y Series
 RunTime Clásicos,RunTime Clásicos
@@ -315,17 +303,10 @@ Sony One Shark Tank,Sony One Shark Tank
 Sony One The Blacklist,Sony One The Blacklist
 Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
-Squirrel.TV,Squirrel.TV (tdt)
-Squirrel.es,squirrel
-Squirrel.2.es,squirrel2
-SquirrelDos.es,SquirrelDos.es
-Squirrel2.TV,Squirrel2.TV (tdt)
 STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
 Sundance TV,Sundance Tv
-Sundance.TV.es,sundance
-SundanceTV.es,sundancetv
 SX3 Catalunya,SX3 Catalunya
 SX3,SX3
 TAC12,TAC12
@@ -340,8 +321,6 @@ now80ses_now80ses_ES,thats 80 lg
 thats60s_amg01076c61_es,thats 60 lg
 Telecinco HD,Telecinco HD
 Teledeporte,Teledeporte
-Teledeporte.es,Teledeporte.es
-TDP.TV,TDP.TV (tdt)
 Telemadrid,Telemadrid
 Ten,Ten
 Todo Crimen (Rakuten TV),TODO CRIMEN TV
