@@ -1,209 +1,188 @@
-# Fuente: https://raw.githubusercontent.com/davidamalla/WhaletvEpg/refs/heads/main/whaletv.xml.gz
-968808735454013032,Red Bull TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/redbulltv_white.png
-999420644834214633,FIFA+,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/fifaplus_white.png
-999420644834214636,Crimen &amp; Historia,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/crimenhistoria_white.png
-756063841859148746,euronews español,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/euronewsespanol_white.png
-756082902361969311,Yu-Gi-Oh!,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/yugioh_white.png
-886575206863735142,Ideas En 5 Minutos,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/5minutecraftses_white.png
-886573793437944348,123GO!,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/123goes_white.png
-879542015640474462,NEGOCIOS TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/negocios_white.png
-886577503421407836,Billboard Español TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/billboardespanoltv_white.png
-931186243466302959,Comercio TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/comerciotv_white.png
-1088385876566278493,wedotv Cars,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvcars_white.png
-361587808315900572,France 24,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/france24_espanol_white.png
-1088385876566278481,Nascar,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nascar_white.png
-1057801252425569159,FreeTV Clásico,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/freetvclasico_white.png
-877391518380856035,Azteca Internacional,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/aztecainternacional_white.png
-1057801252425569156,Barça 24H,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/topbarca_white.png
-879285553634743452,World Poker Tour,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wpt_white.png
-989293714931712089,America Television,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tvgo_white.png
-411587302688038218,Revry LatinX,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/revrylatinx_white.png
-595045511150051647,Film&amp;Co,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/filmco_white.png
-626514247492833595,Trace Latina,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tracelatina_white.png
-942280082834594522,wedotv Amor: Piel Salvaje,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedoamorpeleselvagem_white.png
-878875545159867257,wedotv Amor,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvamor_white.png
-1034986045911343820,The Explorers,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/theexplorers_white.png
-1057801252425569160,FreeTV Banda,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/freetvbanda_white.png
-1098521474803237799,China en Vivo,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cgtnes_white.png
-1065522377628650139,Nitro,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/aztecadeportesnetwork_white.png
-999420644834214652,Love Wine,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/lovewine_white.png
-956148002287389586,Todo Novelas,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/todonovelas_white.png
-999420644834214643,Historia Y Vida,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/historiayvida_white.png
-999420644834214650,Viajes &amp; Sabores,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/viajessabores_white.png
-584532704499467702,Pelimex,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/pelimex_white.png
-877395929391956163,Conecta,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/clic_white.png
-999420644834214637,Trailers,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/trailers_white.png
-1047691487359932795,Latino Classic TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/latinoclassictv_white.png
-999420644834214649,Love The Planet,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/lovetheplanet_white.png
-999420644834214642,Actualidad 360,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/actualidad360_white.png
-840435549931571265,Royalworld - Nobleza y Dinastias,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/royalworld_white.png
-894098919100252397,Cine Western,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cinewesternes_white.png
-1034986045911343826,Armonia Teve Sana,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/armoniatevesana_white.png
-894094224533233593,Cine Friki,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cinefriki_white.png
-1088385876566278491,H2O &amp; Friends,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/h2oandfriends_white.png
-877405963136014963,Nesting TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nestingtv_white.png
-931186243466302955,Todo Pasíon,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/todopasion_white.png
-967946649035481278,AYM Sports,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/aymhdtv_white.png
-968837716807123417,Box Cinema,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/boxcinema_white.png
-968837716807123413,Box Playlist,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/boxplaylist_white.png
-1047691487359932796,Latin Zone TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/latinzonetv_white.png
-979187723418476862,Play Ibiza,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/playibiza_white.png
-979187723418476861,Viajar TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/viajartv_white.png
-942280082834594500,Journy Español,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/journytv_white.png
-999420644834214628,Daystar Español,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/daystarespanol_white.png
-1034986045911343821,Trufa TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/trufatv_white.png
-1065522377628650141,TV5 Monde+ Chefs,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tv5mondepluschefs_white.png
-878462519126525241,FUEL TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/fueltv_white.png
-999420644834214624,INTER 24/7,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/inter247_white.png
-523509741847643710,WatchMojo,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/watchmojo_white.png
-530039548714487333,Bloomberg TV+,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/bloombergtv_white.png
-1065522377628650140,DW,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/deutschewelleen_white.png
-1088385876566278479,Free Live Sports,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/freelivesports_white.png
-925715003465143077,France 24,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/france24_english_white.png
-931186243466302958,RACER International,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/racerinternational_white.png
-1047691487359932800,GoProTV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/goprotv_white.png
-956148002287389578,LatiNation,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/latination_white.png
-1057801252425569155,World Surf League,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/worldsurfleague_white.png
-956148002287389585,crema.tv,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/crematv_white.png
-1004498718126777085,ZenLife,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/zenlife_white.png
-1047691487359932797,Tennis TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tennistv_white.png
-1124170646201895270,Strongman Champions League,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/strongmanchampionsleague_white.png
-1004498718126777089,Stingray Naturescape,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/natureescape_white.png
-522806775813578244,Gusto TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/gustotv_white.png
-1004498718126777096,Movie Music,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/moviemusic_white.png
-530040610393425513,Bloomberg Originals,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/bloombergoriginals_white.png
-1004498718126777094,Loupe Art,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/loupeart_white.png
-1004498718126777099,Earth Day 365,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/earthday365_white.png
-1004498718126777092,Stingray Cozy Café,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cozycafe_white.png
-643123131363958663,Movie Mania,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/moviemania_white.png
-404672260155644405,Qwest TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/qwesttv_white.png
-989293714931712085,Unleashed by DOGTV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/unleashed_white.png
-1047721653058412082,Legacy,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/legacy_white.png
-609411515976060398,Filmzie,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/filmzie_white.png
-1004498718126777098,Stingray Remember the 80s,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/rememberthe80s_white.png
-1088385876566278489,REVOLT Mixtape,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/revoltmixtape_white.png
-878883053316345437,wedotv Big Stories,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvbigstories_white.png
-626555045429117070,Trace Sport Stars,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tracesportstars_white.png
-886562974989884515,Trace UK,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/traceuk_white.png
-1004498718126777097,Stingray Smooth Jazz,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/smoothjazz_white.png
-626513244395669364,Trace Urban,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/traceurban_white.png
-1098521474803237796,SportsGrid Network,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/sportsgridnetwork_white.png
-1088385876566278478,Horse &amp; Country,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/horseandcountry_white.png
-1004498718126777088,Stingray SPA,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/spa_white.png
-411588003363298938,Pet Collective +,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/thepetcollective_white.png
-411588625798144805,People are Awesome,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/peopleareawesome_white.png
-1065522377628650142,TV5 Monde Info,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tv5mondeinfo_white.png
-411588392116624389,FailArmy,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/failarmy_white.png
-1065522377628650143,TV5 Monde+ Voyage,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tv5mondeplusvoyage_white.png
-1088385876566278476,Metal Rocks,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/metalrocks_white.png
-1022680398146637012,CNA Originals,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cnaoriginals_white.png
-1124170646201895272,Forgotten History,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/forgottenhistory_white.png
-1004498718126777087,Stingray Stargaze,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/stargaze_white.png
-956148002287389583,Tasty,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tasty_white.png
-281495509876154458,MotoRRacing,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/motorracing_white.png
-1004498718126777091,Stingray Easy Listening,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/easylistening_white.png
-1004498718126777093,Stingray Cityscapes,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cityscapes_white.png
-1022125030546936780,Xtrem Sports,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/xtremsports_white.png
-1088385876566278483,AVAZ,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/avaz_white.png
-968837716807123414,Travel &amp; Food TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/travelandfoodtv_white.png
-910027172377794537,INTRAVEL,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/intravel_white.png
-1124170646201895271,Amazing Places,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/amazingplaces_white.png
-989293714931712088,China Travel,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/chinatravel_white.png
-1022125030546936773,WeShort,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/weshort_white.png
-989293714931712087,Discovering China,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/discoveringchina_white.png
-989293714931712086,Global Biz,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/globalbiz_white.png
-979187723418476860,a-z Classic Flix,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/azclassicflix_white.png
-1022125030546936759,Playing For Change,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/playingforchange_white.png
-925710235225102102,Drone TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/dronetv_white.png
-972720861289775954,TidPix,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tidpix_white.png
-1022125030546936770,Chrono TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/chronotv_white.png
-979187723418476859,a-z Western Grit,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/azwesterngrit_white.png
-1022125030546936774,DIY Art,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/diyart_white.png
-1022125030546936767,Docu Vision,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/docuvision_white.png
-1022125030546936769,Drive+Speed,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/driveplusspeed_white.png
-1022125030546936765,Escape TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/escapetv_white.png
-1022125030546936768,Goal TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/goaltv_white.png
-1022125030546936764,Homerun TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/homeruntv_white.png
-1022125030546936778,Scifi World,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/scifiworld_white.png
-1022125030546936762,Hunt Fish TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/huntfishtv_white.png
-1022125030546936760,Peekflick,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/peekflickmovies_white.png
-1022125030546936777,Space Series,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/spaceseries_white.png
-1022125030546936772,Cigar TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cigartv_white.png
-1022125030546936776,Sport Fishing TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/sportfishingtv_white.png
-1022125030546936779,UnchainedTV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/unchainedtv_white.png
-1022125030546936763,Hoop TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/hooptv_white.png
-403930522944276154,NHRA TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nhratv_white.png
-903570737758545093,NEW KFOOD,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/newkfood_white.png
-858573967945506058,SHIFT,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/shift_white.png
-879572040829901641,WaterBear,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/waterbear_white.png
-931186243466302961,Craftsy TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/craftsytv_white.png
-945087649944309085,TRT World,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/trtworld_white.png
-942280082834594526,ACL Cornhole TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/aclcornholetv_white.png
-942280082834594506,Bark TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/barktv_white.png
-903572804887713458,World Billiards TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/worldbilliardstv_white.png
-942280082834594504,PowerSports World,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/powersportsworld_white.png
-877763995690868957,BEONDTV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/beondtv_white.png
-968813239419275714,Brat TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/brattv_white.png
-894117919729520248,Judge Nosey,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/judgenosey_white.png
-925707611914371540,AllHipHop,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/allhiphop_white.png
-879563029959157019,NTD,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/ntdnews_white.png
-942280082834594509,AfroLandTV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandtv_white.png
-942280082834594512,Afroland Nollywood,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandnollywood_white.png
-672540845069111078,Just For Laughs Comedy,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/justforlaughscomedy_white.png
-911148153934782542,Just For Laughs Gags,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/justforlaughsgags_white.png
-942280082834594520,Afroland African,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandafrican_white.png
-942280082834594517,Afroland Crime,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandcrime_white.png
-942280082834594514,Afroland Faith,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandfaith_white.png
-942280082834594513,Afroland Family,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandfamily_white.png
-942280082834594511,Afroland Romance,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandromance_white.png
-942280082834594510,Afroland Thriller,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandthriller_white.png
-281449017215878464,Deluxe Lounge HD,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/deluxeloungehd_white.png
-1034986045911343818,Sooner: Next Gen,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/soonernextgen_white.png
-1034986045911343817,Sooner: Coming of Age,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/soonercomingofage_white.png
-1034986045911343825,Bollywood TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/bollywoodtv_white.png
-903571625302628817,NEW KPOP,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/newkpop_white.png
-1022033001796209271,El Mueble,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/elmueble_white.png
-905558162617737047,Journy TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/journytv_white.png
-931186243466302969,Adventure Earth,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png
-879287701189693311,World Poker Tour,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wpt_white.png
-643123720684571896,Movie Mania,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/moviemania_white.png
-942280082834594499,Whoa! That was Wild!,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/whoathatwaswild_white.png
-886574565227497107,5-Minute Crafts,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/5minutecraftsen_white.png
-894118415936589488,Nosey,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nosey_white.png
-1057801252425569157,Barça 24H,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/topbarca_white.png
-411588870569207033,Weather Spy,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/weatherspy_white.png
-999420644834214639,Love The Planet,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/lovetheplanet_white.png
-999420644834214638,Love Wine,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/lovewine_white.png
-942280082834594503,time2Rlx,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvtime2rlx_white.png
-1088385876566278484,wedotv Cars,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvcars_white.png
-925725895506330246,The Red Green Channel,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/theredgreenchannel_white.png
-999420644834214622,Daystar,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/daystar_white.png
-989293714931712083,DeFiance News,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/defiancemedia_white.png
-403923561330776795,SKWAD,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/skwad_white.png
-1098521474803237797,SportsGrid Canada,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/sportsgridcanada_white.png
-1022125030546936766,Encore+,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/encoreplus_white.png
-1022125030546936775,Arab Heritage TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/arabheritage_white.png
-1022125030546936761,Mercury+,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/mercuryplus_white.png
-956148002287389582,AWE Plus,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/aweplus_white.png
-956148002287389581,OAN Plus,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/oanplus_white.png
-411586786151105512,Revry Global,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/revryglobal_white.png
-894117456778889583,Confess by Nosey,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/confessbynosey_white.png
-967946649035481273,Movieitaly Channel,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/movieitaly_white.png
-422056370578787609,Cooking Panda,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cookingpanda_white.png
-942280082834594524,In Touch +,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/intouchplus_white.png
-956148002287389580,Smart Healthy Green Living,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/smarthealthygreenliving_white.png
-979187723418476864,NOMADLife.tv,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nomadlifetv_white.png
-942280082834594518,Afroland Comedy,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolandcomedy_white.png
-942280082834594515,Afroland Docus,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/afrolanddocus_white.png
-942280082834594507,Billiard TV,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/billiardtv_white.png
-931186243466302967,Autentic Travel,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png
-931186243466302960,Terra Mater Wild,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png
-931186243466302968,Autentic History,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png
-879576692313038808,Nolly Africa HD,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/nollyafrica_white.png
-972712064533996134,123GO!,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/123goen_white.png
-1057801252425569161,FreeTV Asia,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/freetvasia_white.png
-989293714931712080,Docs &amp; Historias,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/docsandhistorias_white.png
-989293714931712081,Delito,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/delito_white.png
-931186243466302957,Naturaleza Salvaje,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/naturalezasalvaje_white.png
-942280082834594516,Cine en Español,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/cineenespanol_white.png
-1022125030546936771,Bollywood 4U,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/bollywood4u_white.png
+# Fuente: https://www.tdtchannels.com/epg/TV.xml.gz
+La1.TV,La1.TV,
+La2.TV,La2.TV,
+Cuatro.TV,Cuatro.TV,
+Telecinco.TV,Telecinco.TV,
+LaSeptima.TV,LaSeptima.TV,
+FDF.TV,FDF.TV,
+Energy.TV,Energy.TV,
+Divinity.TV,Divinity.TV,
+Bemad.TV,Bemad.TV,
+DMax.TV,DMax.TV,
+13.TV,13.TV,
+ElToroTV.TV,ElToroTV.TV,
+TEN.TV,TEN.TV,
+DKISS.TV,DKISS.TV,
+24Horas.TV,24Horas.TV,
+Negocios.TV,Negocios.TV,
+TDP.TV,TDP.TV,
+GOL.TV,GOL.TV,
+E3.TV,E3.TV,
+RMTV.TV,RMTV.TV,
+Boing.TV,Boing.TV,
+Clan.TV,Clan.TV,
+CanalSurA.TV,CanalSurA.TV,
+AragonTV.TV,AragonTV.TV,
+Canarias.TV,Canarias.TV,
+CMM.TV,CMM.TV,
+La7.TV,La7.TV,
+TV3.TV,TV3.TV,
+324.TV,324.TV,
+C33.TV,C33.TV,
+SX3.TV,SX3.TV,
+BTV.TV,BTV.TV,
+Telemadrid.TV,Telemadrid.TV,
+LaOtra.TV,LaOtra.TV,
+NaTV.TV,NaTV.TV,
+APUNT.TV,APUNT.TV,
+8M.TV,8M.TV,
+Extremadura.TV,Extremadura.TV,
+TVGAL.TV,TVGAL.TV,
+TVG2.TV,TVG2.TV,
+IB3.TV,IB3.TV,
+TPA.TV,TPA.TV,
+7RM.TV,7RM.TV,
+ETB1.TV,ETB1.TV,
+ETB2.TV,ETB2.TV,
+TVC.TV,TVC.TV,
+TeleMadridInt.TV,TeleMadridInt.TV,
+ETBSAT.TV,ETBSAT.TV,
+CNNInt.TV,CNNInt.TV,
+AlJQ.TV,AlJQ.TV,
+France24.TV,France24.TV,
+TV5Monde.TV,TV5Monde.TV,
+CGTN.TV,CGTN.TV,
+Cubavision.TV,Cubavision.TV,
+TeleSUR.TV,TeleSUR.TV,
+Euronews.TV,Euronews.TV,
+Veo7.TV,Veo7.TV,
+Squirrel.TV,Squirrel.TV,
+AtlánticoTV.TV,AtlánticoTV.TV,
+CanalRed.TV,CanalRed.TV,
+RTVE_Conciertos_R3.TV,RTVE_Conciertos_R3.TV,
+RTVE_Promesa.TV,RTVE_Promesa.TV,
+RTVE_Epoca.TV,RTVE_Epoca.TV,
+RTVE_SomosCine.TV,RTVE_SomosCine.TV,
+RTVE_Cuentame.TV,RTVE_Cuentame.TV,
+RTVE_Cocina.TV,RTVE_Cocina.TV,
+RTVE_PopUp.TV,RTVE_PopUp.TV,
+RTVE_PopUp2.TV,RTVE_PopUp2.TV,
+RTVE_PopUp3.TV,RTVE_PopUp3.TV,
+Mitele_Calle.TV,Mitele_Calle.TV,
+Mitele_Viajes.TV,Mitele_Viajes.TV,
+Mitele_Comedia.TV,Mitele_Comedia.TV,
+Mitele_Series.TV,Mitele_Series.TV,
+mtmad_24h.TV,mtmad_24h.TV,
+Xarxa_Televisio_BDN.TV,Xarxa_Televisio_BDN.TV,
+Xarxa_Canal_Terres_Ebre.TV,Xarxa_Canal_Terres_Ebre.TV,
+Xarxa_Canal_Taronja_Anoia.TV,Xarxa_Canal_Taronja_Anoia.TV,
+Xarxa_El_9_TV.TV,Xarxa_El_9_TV.TV,
+Xarxa_Canal21_Ebre.TV,Xarxa_Canal21_Ebre.TV,
+Xarxa_Canal_Taronja_Central.TV,Xarxa_Canal_Taronja_Central.TV,
+Xarxa_TAC12.TV,Xarxa_TAC12.TV,
+Xarxa_Canal_Blau.TV,Xarxa_Canal_Blau.TV,
+Xarxa_Televisio_Ripolles.TV,Xarxa_Televisio_Ripolles.TV,
+Xarxa_Cugat_Media.TV,Xarxa_Cugat_Media.TV,
+Xarxa_ETV.TV,Xarxa_ETV.TV,
+Xarxa_TV_Sabadell_Valles.TV,Xarxa_TV_Sabadell_Valles.TV,
+Xarxa_Canal_Reus_TV.TV,Xarxa_Canal_Reus_TV.TV,
+Xarxa_TV_Girona.TV,Xarxa_TV_Girona.TV,
+Xarxa_VOTV.TV,Xarxa_VOTV.TV,
+Xarxa_TV_Bergueda.TV,Xarxa_TV_Bergueda.TV,
+Xarxa_Televisio_Hospitalet.TV,Xarxa_Televisio_Hospitalet.TV,
+Xarxa_LleidaTV.TV,Xarxa_LleidaTV.TV,
+Xarxa_EmpordaTV.TV,Xarxa_EmpordaTV.TV,
+Xarxa_Canal_10_Emporda.TV,Xarxa_Canal_10_Emporda.TV,
+Xarxa_Olot_TV.TV,Xarxa_Olot_TV.TV,
+Xarxa_Penedes_TV.TV,Xarxa_Penedes_TV.TV,
+Xarxa_Banyoles_TV.TV,Xarxa_Banyoles_TV.TV,
+Xarxa_TVMataro.TV,Xarxa_TVMataro.TV,
+Xarxa_TV_Costa_Brava.TV,Xarxa_TV_Costa_Brava.TV,
+Xarxa_Valles_Visio.TV,Xarxa_Valles_Visio.TV,
+Xarxa_Canal_Terrassa.TV,Xarxa_Canal_Terrassa.TV,
+ElConfidencial.TV,ElConfidencial.TV,
+ElPais.TV,ElPais.TV,
+La1_CAT.TV,La1_CAT.TV,
+La2_CAT.TV,La2_CAT.TV,
+La1_CAN.TV,La1_CAN.TV,
+La2_CAN.TV,La2_CAN.TV,
+24H_CAT.TV,24H_CAT.TV,
+7Televalencia.TV,7Televalencia.TV,
+OndaAlgeciras.TV,OndaAlgeciras.TV,
+TeleElx.TV,TeleElx.TV,
+Informacion.TV,Informacion.TV,
+Levante.TV,Levante.TV,
+7Rioja.TV,7Rioja.TV,
+PopularMU.TV,PopularMU.TV,
+Pirineus.TV,Pirineus.TV,
+OndaCadiz.TV,OndaCadiz.TV,
+La8CYL_Valla.TV,La8CYL_Valla.TV,
+La8CYL_Burgos.TV,La8CYL_Burgos.TV,
+Betis.TV,Betis.TV,
+SolMusica.TV,SolMusica.TV,
+BOM.TV,BOM.TV,
+24H_CAN.TV,24H_CAN.TV,
+Squirrel2.TV,Squirrel2.TV,
+Horse.TV,Horse.TV,
+Nautical_Channel.TV,Nautical_Channel.TV,
+TVE_INTER.TV,TVE_INTER.TV,
+TVE_STAR.TV,TVE_STAR.TV,
+RNE.TV,RNE.TV,
+RNE_Radio3.TV,RNE_Radio3.TV,
+RNE_Radio4.TV,RNE_Radio4.TV,
+RNE_Radio5.TV,RNE_Radio5.TV,
+Alacanti.TV,Alacanti.TV,
+Imas.TV,Imas.TV,
+Punt3.TV,Punt3.TV,
+Vinx.TV,Vinx.TV,
+Medi1.TV,Medi1.TV,
+TeleVigo.TV,TeleVigo.TV,
+ATVHD.TV,ATVHD.TV,
+MelillaTV.TV,MelillaTV.TV,
+Distrito.TV,Distrito.TV,
+EsTuTele.TV,EsTuTele.TV,
+Canal4_Tenerife.TV,Canal4_Tenerife.TV,
+7TV_Andalucía.TV,7TV_Andalucía.TV,
+Elche7.TV,Elche7.TV,
+MirameTV.TV,MirameTV.TV,
+ETB1ON.TV,ETB1ON.TV,
+ETB2ON.TV,ETB2ON.TV,
+ETBON_Vascos_mundo.TV,ETBON_Vascos_mundo.TV,
+ETBON_Conquistador.TV,ETBON_Conquistador.TV,
+ETBON_HerriTxiki.TV,ETBON_HerriTxiki.TV,
+ETBON_VayaSemanita.TV,ETBON_VayaSemanita.TV,
+ETBON_Oca1.TV,ETBON_Oca1.TV,
+ETBON_Oca2.TV,ETBON_Oca2.TV,
+Top_Barça.TV,Top_Barça.TV,
+El_Campo_Nuestro.TV,El_Campo_Nuestro.TV,
+Aragón_Noticias.TV,Aragón_Noticias.TV,
+Aragón_Deporte1.TV,Aragón_Deporte1.TV,
+Aragón_Deporte2.TV,Aragón_Deporte2.TV,
+HOLA_Play.TV,HOLA_Play.TV,
+Solidaria.TV,Solidaria.TV,
+La8CYL.TV,La8CYL.TV,
+PTV_Granada.TV,PTV_Granada.TV,
+PTV_Sevilla.TV,PTV_Sevilla.TV,
+PTV_Cordoba.TV,PTV_Cordoba.TV,
+PTV_Linares.TV,PTV_Linares.TV,
+PTV_Malaga.TV,PTV_Malaga.TV,
+HuelvaTV.TV,HuelvaTV.TV,
+Vision6.TV,Vision6.TV,
+Almería_24h.TV,Almería_24h.TV,
+TuyaLaJanda.TV,TuyaLaJanda.TV,
+DiezTV_Ubeda.TV,DiezTV_Ubeda.TV,
+DiezTV_LasVillas.TV,DiezTV_LasVillas.TV,
+DiezTV_Andujar.TV,DiezTV_Andujar.TV,
+SalTV.TV,SalTV.TV,
+EnergeekRetro.TV,EnergeekRetro.TV,
+EnergeekFan.TV,EnergeekFan.TV,
+PopularTV_S.TV,PopularTV_S.TV,
+BonDiaTV_CAT.TV,BonDiaTV_CAT.TV,
+OndaCero.TV,OndaCero.TV,
+Teleonuba.TV,Teleonuba.TV,
+CanalCosta.TV,CanalCosta.TV,
+Condavision.TV,Condavision.TV,
+9LaLoma.TV,9LaLoma.TV,
+Mitele_Eventos.TV,Mitele_Eventos.TV,
+Mitele_Eventos_2.TV,Mitele_Eventos_2.TV,
+InterAlmeria.TV,InterAlmeria.TV,
