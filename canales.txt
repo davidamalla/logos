@@ -87,6 +87,7 @@ BBC Lifestyle,BBC Lifestyle
 BBC Series,BBC Series
 BBC Top Gear,BBC Top Gear
 Be Mad,Be Mad
+Be Mad,Be Mad guide
 Betevé,Betevé
 Boing,Boing
 BOM Cine,BOM Cine
@@ -97,10 +98,12 @@ Canal Extremadura,Canal Extremadura
 Canal FlixOlé 1,Canal FlixOlé 1
 Canal FlixOlé 2,Canal FlixOlé 2
 Canal Hollywood HD,Canal Hollywood HD
+Canal Parlamento,Canal Parlamento guide
 CanalParlamento.es,Canal Parlamento (Tivify)
 Canal Sur Andalucía,Canal Sur Andalucía
 Canal Sur HD,Canal Sur HD
 Canal Terres de l'Ebre,Canal Terres de l'Ebre
+Xarxa_Canal_Terres_Ebre.TV,Xarxa_Canal_Terres_Ebre.TV
 Canal21 Ebre,Canal21 Ebre
 Cine Español (Rakuten TV),Cine Español (Rakuten TV)
 Cine Feel Good,Cine Feel Good
@@ -278,6 +281,7 @@ Qello concerts,Qello concerts
 Qwest TV,Qwest TV
 qwestjazzes_qwjazes_ES,qwest lg
 Real Madrid TV,Real Madrid TV
+Real Madrid TV,Real Madrid TV guide
 Runtime Acción,Runtime Acción
 Runtime Cine y Series,Runtime Cine y Series
 RunTime Clásicos,RunTime Clásicos
@@ -303,6 +307,8 @@ Sony One Shark Tank,Sony One Shark Tank
 Sony One The Blacklist,Sony One The Blacklist
 Squirrel 2,Squirrel 2
 Squirrel TV,Squirrel TV
+Squirrel 2,Squirrel 2 guide
+Squirrel TV,Squirrel TV guide
 STAR Channel HD,STAR Channel HD
 Star TVE,Star TVE
 StingrayiConcerts.at,iconcerts
