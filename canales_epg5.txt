@@ -1,7 +1,7 @@
 # Fuente: https://raw.githubusercontent.com/davidamalla/RakutenEPGES/refs/heads/main/rakuten.xml.gz
 france-24-en,France 24 FAST English,https://images-1.rakuten.tv/storage/snapshot/shot/aac891fc-4e17-45f6-8a26-77aee38e2784.jpeg
 the-design-network-new,The Design Network,https://images-3.rakuten.tv/storage/snapshot/shot/587d2ce9-a994-4cbc-ab57-d3b9dc80ed9a.jpeg
-#Vamos.es,#Vamos,https://cdn.sincroguia.tv/storage/channels/1039-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1039-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/1039-square.jpg&quot; alt=&quot;#Vamos
+the-design-network-new,The Design Network,https://cdn.sincroguia.tv/storage/channels/1039-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1039-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/1039-square.jpg&quot; alt=&quot;#Vamos
 33.es,33,
 3CatInfo.es,3CatInfo,https://cdn.sincroguia.tv/storage/channels/449-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/449-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/449-square.jpg&quot; alt=&quot;3CatInfo
 7.Región.de.Murcia.es,7 Región de Murcia,https://cdn.sincroguia.tv/storage/channels/551-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/551-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/551-square.jpg&quot; alt=&quot;7 Región de Murcia
