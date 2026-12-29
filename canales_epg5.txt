@@ -1,6 +1,5 @@
 # Fuente: https://raw.githubusercontent.com/davidamalla/RakutenEPGES/main/rakuten.xml.gz
 france-24-en,France 24 FAST English,https://images-1.rakuten.tv/storage/snapshot/shot/aac891fc-4e17-45f6-8a26-77aee38e2784.jpeg
-5-minutes-craft-es,Ideas en 5 minutos,https://images-3.rakuten.tv/storage/snapshot/shot/4462f703-62fc-4743-9dce-9a4ec4162aab-episodio-8-paula-cendejas-episodio-9-alex-mandon-1643883995.jpeg
 the-design-network-new,The Design Network,https://images-3.rakuten.tv/storage/snapshot/shot/587d2ce9-a994-4cbc-ab57-d3b9dc80ed9a.jpeg
 the-design-network-new,The Design Network,https://cdn.sincroguia.tv/storage/channels/1039-square.jpg.webp 1x, /img/webp/q75/w120/storage/channels/1039-square.jpg.webp 2x&quot;&gt;&amp;#xA;        &lt;img src=&quot;/storage/channels/1039-square.jpg&quot; alt=&quot;#Vamos
 33.es,33,
