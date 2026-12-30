@@ -1,4 +1,4 @@
-# Fuente: https://raw.githubusercontent.com/davidamalla/tvguia.info//main/epg.xml.gz
+# Fuente: https://raw.githubusercontent.com/davidamalla/tvguia.info/main/epg.xml.gz
 24 Horas,24h,
 3CatInfo,3CatInfo,
 7teleValencia,7teleValencia,
