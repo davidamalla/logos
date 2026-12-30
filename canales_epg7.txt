@@ -18,7 +18,6 @@
 879285553634743452,World Poker Tour,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wpt_white.png
 989293714931712089,America Television,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tvgo_white.png
 411587302688038218,Revry LatinX,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/revrylatinx_white.png
-595045511150051647,Film&amp;Co,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/filmco_white.png
 626514247492833595,Trace Latina,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/tracelatina_white.png
 942280082834594522,wedotv Amor: Piel Salvaje,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedoamorpeleselvagem_white.png
 878875545159867257,wedotv Amor,https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/wedotvamor_white.png
