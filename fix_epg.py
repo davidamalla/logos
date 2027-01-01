@@ -21,7 +21,6 @@ GENERIC_TITLES = {
     "",
 }
 
-
 def download_xml(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as resp:
@@ -30,14 +29,12 @@ def download_xml(url: str) -> bytes:
         return gzip.decompress(data)
     return data
 
-
 def clean_first_line(text: str) -> str:
     text = text.strip()
     if not text:
         return ""
     first = re.split(r"[\n\r]|(?:\.\s+)", text, maxsplit=1)[0].strip()
     return first[:90]
-
 
 def normalize_programme(prog: ET.Element) -> None:
     titles = prog.findall("title")
@@ -71,7 +68,6 @@ def normalize_programme(prog: ET.Element) -> None:
     for extra in titles[1:]:
         prog.remove(extra)
 
-
 def main() -> None:
     merged = ET.Element("tv")
     seen_channels = set()
@@ -104,15 +100,29 @@ def main() -> None:
 
             merged.append(prog)
 
+    declared = {ch.attrib.get("id", "") for ch in merged.findall("channel")}
+    print(
+        "Canales declarados con squirrel:",
+        [c for c in sorted(declared) if "squirrel" in c.lower()],
+    )
+
     for prog in merged.findall("programme"):
-        if "squirrel" in (prog.attrib.get("channel") or "").lower():
-            print(ET.tostring(prog, encoding="unicode"))
-            break
+        cid = prog.attrib.get("channel", "")
+        start = prog.attrib.get("start", "")
+        if "squirrel" in cid.lower() and start.startswith("202701011"):
+            print(
+                cid,
+                "|",
+                start,
+                "->",
+                prog.attrib.get("stop", ""),
+                "|",
+                repr(prog.findtext("title")),
+            )
 
     tree = ET.ElementTree(merged)
     ET.indent(tree, space="  ")
     tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
-
 
 if __name__ == "__main__":
     main()
