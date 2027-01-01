@@ -5,7 +5,11 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
-EPG_URLS = [u.strip() for u in os.environ["EPG_URLS"].split(",") if u.strip()]
+EPG_URLS = [
+    u.strip()
+    for u in re.split(r"[\s,]+", os.environ["EPG_URLS"])
+    if u.strip().startswith(("http://", "https://"))
+]
 CHANNELS_FILE = "canales.txt"
 SELF_OUTPUT_RE = re.compile(
     r"davidamalla/logos/.+/(epg|miEPG)\.xml(\.gz)?$",
@@ -109,7 +113,7 @@ def normalize_programme(prog: ET.Element) -> None:
     if "lang" not in title_el.attrib:
         title_el.set("lang", "es")
 
-    allowed = {"title", "sub-title", "desc", "category"}
+    allowed = {"title", "sub-title", "desc", "category", "icon"}
     for child in list(prog):
         if child.tag not in allowed:
             prog.remove(child)
