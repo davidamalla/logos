@@ -99,7 +99,7 @@ Canal Extremadura,Canal Extremadura
 Canal FlixOlé 1,Canal FlixOlé 1
 Canal FlixOlé 2,Canal FlixOlé 2
 Canal Hollywood HD,Canal Hollywood HD
-Canal Parlamento,Canal Parlamento guide
+Canal Parlamento.es,Canal Parlamento guide
 CanalParlamento.es,Canal Parlamento (Tivify)
 Canal Sur Andalucía,Canal Sur Andalucía
 Canal Sur HD,Canal Sur HD
