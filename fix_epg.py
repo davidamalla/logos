@@ -241,7 +241,6 @@ def main() -> None:
 
     tree = ET.ElementTree(merged)
     ET.indent(tree, space="  ")
-    tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
     tree.write("miEPG.xml", encoding="utf-8", xml_declaration=True)
     with gzip.open("miEPG.xml.gz", "wb") as gz:
         tree.write(gz, encoding="utf-8", xml_declaration=True)
