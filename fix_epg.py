@@ -3,7 +3,7 @@ import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 EPG_URLS = [u.strip() for u in os.environ["EPG_URLS"].split(",") if u.strip()]
 GENERIC_TITLES = {
@@ -31,7 +31,7 @@ def parse_xmltv_ts(ts: str) -> int:
     m = re.match(r"^(\d{14})\s*([+-]\d{4})?$", ts.strip())
     if not m:
         return 0
-    dt = datetime.strptime(m.group(1), "%Y%m%d%H%M%S")
+    dt = datetime.strptime(m.group(1), "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
     offset = 0
     if m.group(2):
         sign = 1 if m.group(2)[0] == "+" else -1
@@ -39,6 +39,19 @@ def parse_xmltv_ts(ts: str) -> int:
         mm = int(m.group(2)[3:5])
         offset = sign * (hh * 3600 + mm * 60)
     return int(dt.timestamp()) - offset
+
+
+def format_xmltv_ts(ts: int, tz_str: str = "+0100") -> str:
+    sign = 1 if tz_str[0] == "+" else -1
+    hh = int(tz_str[1:3])
+    mm = int(tz_str[3:5])
+    tz = timezone(timedelta(seconds=sign * (hh * 3600 + mm * 60)))
+    return datetime.fromtimestamp(ts, tz=tz).strftime("%Y%m%d%H%M%S ") + tz_str
+
+
+def extract_tz(ts_str: str) -> str:
+    m = re.search(r"([+-]\d{4})$", ts_str.strip())
+    return m.group(1) if m else "+0100"
 
 
 def norm_key(text: str) -> str:
@@ -110,27 +123,54 @@ def quality_score(prog: ET.Element, cid: str, duration_sec: int) -> tuple:
     )
 
 
-def deduplicate_overlaps(cid: str, items: list[tuple[int, int, ET.Element]]) -> list[ET.Element]:
+def build_continuous_timeline(cid: str, items: list[tuple[int, int, str, ET.Element]]) -> list[ET.Element]:
     ranked = sorted(
         items,
-        key=lambda x: quality_score(x[2], cid, max(0, x[1] - x[0])),
+        key=lambda x: quality_score(x[3], cid, max(0, x[1] - x[0])),
         reverse=True,
     )
-    accepted: list[tuple[int, int, ET.Element]] = []
-    for start_ts, stop_ts, prog in ranked:
-        if is_channel_placeholder(cid, (prog.findtext("title") or "").strip(), max(0, stop_ts - start_ts)):
+    chosen: list[list] = []
+    for start_ts, stop_ts, tz_str, prog in ranked:
+        dur = stop_ts - start_ts
+        if dur <= 0:
             continue
-        overlaps = any(start_ts < a_stop and stop_ts > a_start for a_start, a_stop, _ in accepted)
-        if not overlaps:
-            accepted.append((start_ts, stop_ts, prog))
-    accepted.sort(key=lambda x: x[0])
-    return [x[2] for x in accepted]
+        if is_channel_placeholder(cid, (prog.findtext("title") or "").strip(), dur):
+            continue
+
+        overlap_total = 0
+        for a_start, a_stop, _, _ in chosen:
+            ov = min(stop_ts, a_stop) - max(start_ts, a_start)
+            if ov > 0:
+                overlap_total += ov
+
+        if overlap_total > dur * 0.5:
+            continue
+        chosen.append([start_ts, stop_ts, tz_str, prog])
+
+    chosen.sort(key=lambda x: x[0])
+
+    # Recorta pequeños solapamientos y cierra huecos cortos (<= 15 min)
+    for i in range(1, len(chosen)):
+        prev = chosen[i - 1]
+        curr = chosen[i]
+        diff = curr[0] - prev[1]
+        if diff < 0 or (0 < diff <= 900):
+            curr[0] = prev[1]
+
+    result: list[ET.Element] = []
+    for start_ts, stop_ts, tz_str, prog in chosen:
+        if stop_ts <= start_ts:
+            continue
+        prog.set("start", format_xmltv_ts(start_ts, tz_str))
+        prog.set("stop", format_xmltv_ts(stop_ts, tz_str))
+        result.append(prog)
+    return result
 
 
 def main() -> None:
     merged = ET.Element("tv")
     seen_channels = set()
-    by_channel: dict[str, list[tuple[int, int, ET.Element]]] = {}
+    by_channel: dict[str, list[tuple[int, int, str, ET.Element]]] = {}
 
     for url in EPG_URLS:
         root = ET.fromstring(download_xml(url))
@@ -152,15 +192,16 @@ def main() -> None:
             stop_ts = parse_xmltv_ts(stop)
             if not start_ts or stop_ts <= start_ts:
                 continue
+            tz_str = extract_tz(start)
             prog.set("channel", cid)
             normalize_programme(prog)
-            by_channel.setdefault(cid, []).append((start_ts, stop_ts, prog))
+            by_channel.setdefault(cid, []).append((start_ts, stop_ts, tz_str, prog))
 
     for cid, items in by_channel.items():
-        clean_progs = deduplicate_overlaps(cid, items)
+        clean_progs = build_continuous_timeline(cid, items)
         for prog in clean_progs:
             merged.append(prog)
-            if cid in {"Squirrel TV", "Squirrel 2"} and prog.attrib.get("start", "").startswith("202701011"):
+            if cid in {"Squirrel TV", "Squirrel 2"} and prog.attrib.get("start", "").startswith("2027010"):
                 print(cid, "|", prog.attrib.get("start"), "->", prog.attrib.get("stop"), "|", repr(prog.findtext("title")))
 
     tree = ET.ElementTree(merged)
