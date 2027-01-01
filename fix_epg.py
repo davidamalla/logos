@@ -3,13 +3,9 @@ import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime
 
 EPG_URLS = [u.strip() for u in os.environ["EPG_URLS"].split(",") if u.strip()]
-TARGET_CHANNELS = {
-    c.strip().lower()
-    for c in os.environ.get("TARGET_CHANNELS", "").split(",")
-    if c.strip()
-}
 GENERIC_TITLES = {
     "cine",
     "película",
@@ -21,6 +17,7 @@ GENERIC_TITLES = {
     "",
 }
 
+
 def download_xml(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as resp:
@@ -29,12 +26,32 @@ def download_xml(url: str) -> bytes:
         return gzip.decompress(data)
     return data
 
+
+def parse_xmltv_ts(ts: str) -> int:
+    m = re.match(r"^(\d{14})\s*([+-]\d{4})?$", ts.strip())
+    if not m:
+        return 0
+    dt = datetime.strptime(m.group(1), "%Y%m%d%H%M%S")
+    offset = 0
+    if m.group(2):
+        sign = 1 if m.group(2)[0] == "+" else -1
+        hh = int(m.group(2)[1:3])
+        mm = int(m.group(2)[3:5])
+        offset = sign * (hh * 3600 + mm * 60)
+    return int(dt.timestamp()) - offset
+
+
+def norm_key(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", text.lower())
+
+
 def clean_first_line(text: str) -> str:
     text = text.strip()
     if not text:
         return ""
     first = re.split(r"[\n\r]|(?:\.\s+)", text, maxsplit=1)[0].strip()
     return first[:90]
+
 
 def normalize_programme(prog: ET.Element) -> None:
     titles = prog.findall("title")
@@ -68,10 +85,52 @@ def normalize_programme(prog: ET.Element) -> None:
     for extra in titles[1:]:
         prog.remove(extra)
 
+
+def is_channel_placeholder(cid: str, title: str, duration_sec: int) -> bool:
+    tk = norm_key(title)
+    ck = norm_key(re.sub(r"\b(guide|tv|hd|fhd|sd|es)\b", "", cid, flags=re.I))
+    if not tk:
+        return True
+    if tk in {norm_key(cid), ck, ck + "tv"} and duration_sec >= 7200:
+        return True
+    return False
+
+
+def quality_score(prog: ET.Element, cid: str, duration_sec: int) -> tuple:
+    title = (prog.findtext("title") or "").strip()
+    desc = (prog.findtext("desc") or "").strip()
+    placeholder = is_channel_placeholder(cid, title, duration_sec)
+    has_episode_detail = ("·" in title) or bool(re.search(r"\bT\d+\s*E\d+\b", title))
+    return (
+        0 if placeholder else 1,
+        1 if has_episode_detail else 0,
+        1 if len(desc) >= 25 else 0,
+        min(len(title), 80),
+        -duration_sec,
+    )
+
+
+def deduplicate_overlaps(cid: str, items: list[tuple[int, int, ET.Element]]) -> list[ET.Element]:
+    ranked = sorted(
+        items,
+        key=lambda x: quality_score(x[2], cid, max(0, x[1] - x[0])),
+        reverse=True,
+    )
+    accepted: list[tuple[int, int, ET.Element]] = []
+    for start_ts, stop_ts, prog in ranked:
+        if is_channel_placeholder(cid, (prog.findtext("title") or "").strip(), max(0, stop_ts - start_ts)):
+            continue
+        overlaps = any(start_ts < a_stop and stop_ts > a_start for a_start, a_stop, _ in accepted)
+        if not overlaps:
+            accepted.append((start_ts, stop_ts, prog))
+    accepted.sort(key=lambda x: x[0])
+    return [x[2] for x in accepted]
+
+
 def main() -> None:
     merged = ET.Element("tv")
     seen_channels = set()
-    seen_programmes = set()
+    by_channel: dict[str, list[tuple[int, int, ET.Element]]] = {}
 
     for url in EPG_URLS:
         root = ET.fromstring(download_xml(url))
@@ -87,42 +146,27 @@ def main() -> None:
             cid = (prog.attrib.get("channel") or "").strip()
             start = (prog.attrib.get("start") or "").strip()
             stop = (prog.attrib.get("stop") or "").strip()
-            if not cid or not start:
+            if not cid or not start or not stop:
                 continue
-            key = (cid, start, stop)
-            if key in seen_programmes:
+            start_ts = parse_xmltv_ts(start)
+            stop_ts = parse_xmltv_ts(stop)
+            if not start_ts or stop_ts <= start_ts:
                 continue
-            seen_programmes.add(key)
             prog.set("channel", cid)
+            normalize_programme(prog)
+            by_channel.setdefault(cid, []).append((start_ts, stop_ts, prog))
 
-            if not TARGET_CHANNELS or cid.lower() in TARGET_CHANNELS:
-                normalize_programme(prog)
-
+    for cid, items in by_channel.items():
+        clean_progs = deduplicate_overlaps(cid, items)
+        for prog in clean_progs:
             merged.append(prog)
-
-    declared = {ch.attrib.get("id", "") for ch in merged.findall("channel")}
-    print(
-        "Canales declarados con squirrel:",
-        [c for c in sorted(declared) if "squirrel" in c.lower()],
-    )
-
-    for prog in merged.findall("programme"):
-        cid = prog.attrib.get("channel", "")
-        start = prog.attrib.get("start", "")
-        if "squirrel" in cid.lower() and start.startswith("202701011"):
-            print(
-                cid,
-                "|",
-                start,
-                "->",
-                prog.attrib.get("stop", ""),
-                "|",
-                repr(prog.findtext("title")),
-            )
+            if cid in {"Squirrel TV", "Squirrel 2"} and prog.attrib.get("start", "").startswith("202701011"):
+                print(cid, "|", prog.attrib.get("start"), "->", prog.attrib.get("stop"), "|", repr(prog.findtext("title")))
 
     tree = ET.ElementTree(merged)
     ET.indent(tree, space="  ")
     tree.write("epg.xml", encoding="utf-8", xml_declaration=True)
+
 
 if __name__ == "__main__":
     main()
