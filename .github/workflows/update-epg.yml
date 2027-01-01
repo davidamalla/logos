@@ -20,20 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar epg.xml limpio
+      - name: Generar epg.xml, miEPG.xml y miEPG.xml.gz
         env:
           EPG_URLS: ${{ secrets.EPG_URLS }}
-          TARGET_CHANNELS: ""
         run: python fix_epg.py
 
-      - name: Guardar epg.xml en el repositorio
+      - name: Guardar archivos EPG en el repositorio
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add epg.xml
+          git add epg.xml miEPG.xml miEPG.xml.gz
           if git diff --cached --quiet; then
-            echo "Sin cambios en epg.xml"
+            echo "Sin cambios en los archivos EPG"
             exit 0
           fi
-          git commit -m "Actualiza epg.xml"
+          git commit -m "Actualiza epg.xml, miEPG.xml y miEPG.xml.gz"
           git push
