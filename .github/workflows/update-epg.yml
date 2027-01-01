@@ -1,0 +1,39 @@
+name: Actualizar EPG para Sparkle TV
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar epg.xml limpio
+        env:
+          EPG_URLS: ${{ secrets.EPG_URLS }}
+          TARGET_CHANNELS: ${{ secrets.TARGET_CHANNELS }}
+        run: python fix_epg.py
+
+      - name: Guardar epg.xml en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add epg.xml
+          if git diff --cached --quiet; then
+            echo "Sin cambios en epg.xml"
+            exit 0
+          fi
+          git commit -m "Actualiza epg.xml"
+          git push
