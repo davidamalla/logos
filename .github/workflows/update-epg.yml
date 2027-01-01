@@ -23,7 +23,7 @@ jobs:
       - name: Generar epg.xml limpio
         env:
           EPG_URLS: ${{ secrets.EPG_URLS }}
-          TARGET_CHANNELS: ${{ secrets.TARGET_CHANNELS }}
+          TARGET_CHANNELS: "Squirrel TV,Squirrel 2,BOM Cine,Be Mad,Antena 3 HD"
         run: python fix_epg.py
 
       - name: Guardar epg.xml en el repositorio
