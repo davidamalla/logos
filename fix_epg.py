@@ -43,8 +43,18 @@ def normalize_programme(prog: ET.Element) -> None:
     titles = prog.findall("title")
     title_el = titles[0] if titles else ET.SubElement(prog, "title")
     current_title = (title_el.text or "").strip()
+    low = current_title.lower()
 
-    if current_title.lower() in GENERIC_TITLES:
+    is_generic = (
+        low in GENERIC_TITLES
+        or low.startswith("cine ")
+        or low.startswith("cine:")
+        or low.startswith("película:")
+        or low.startswith("pelicula:")
+        or "pendiente" in low
+    )
+
+    if is_generic:
         sub_el = prog.find("sub-title")
         desc_el = prog.find("desc")
         replacement = ""
@@ -93,6 +103,11 @@ def main() -> None:
                 normalize_programme(prog)
 
             merged.append(prog)
+
+    for prog in merged.findall("programme"):
+        if "squirrel" in (prog.attrib.get("channel") or "").lower():
+            print(ET.tostring(prog, encoding="unicode"))
+            break
 
     tree = ET.ElementTree(merged)
     ET.indent(tree, space="  ")
