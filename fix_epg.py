@@ -95,8 +95,14 @@ def normalize_programme(prog: ET.Element) -> None:
     if "lang" not in title_el.attrib:
         title_el.set("lang", "es")
 
+    allowed = {"title", "sub-title", "desc", "category"}
+    for child in list(prog):
+        if child.tag not in allowed:
+            prog.remove(child)
+
     for extra in titles[1:]:
-        prog.remove(extra)
+        if extra in prog:
+            prog.remove(extra)
 
 
 def is_channel_placeholder(cid: str, title: str, duration_sec: int) -> bool:
@@ -149,7 +155,6 @@ def build_continuous_timeline(cid: str, items: list[tuple[int, int, str, ET.Elem
 
     chosen.sort(key=lambda x: x[0])
 
-    # Recorta pequeños solapamientos y cierra huecos cortos (<= 15 min)
     for i in range(1, len(chosen)):
         prev = chosen[i - 1]
         curr = chosen[i]
