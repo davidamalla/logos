@@ -283,7 +283,7 @@ Qwest TV,Qwest TV
 qwestjazzes_qwjazes_ES,qwest lg
 Real Madrid TV,Real Madrid TV
 Real Madrid TV,Real Madrid TV guide
-RMTV.TV,RMTV.TV
+RMTV.TV,Real Madrid TV guide
 Runtime Acción,Runtime Acción
 Runtime Cine y Series,Runtime Cine y Series
 RunTime Clásicos,RunTime Clásicos
