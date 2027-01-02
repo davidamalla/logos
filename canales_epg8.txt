@@ -1,6 +1,6 @@
 # Fuente: https://raw.githubusercontent.com/davidamalla/tvguia.info/main/epg.xml.gz
-La Ocho Mediterráneo,La 8 Mediterráneo,
 Bon Dia TV,Bon Dia TV,
+La Ocho Mediterráneo,La 8 Mediterráneo,
 24 Horas,24h,
 3CatInfo,3CatInfo,
 7teleValencia,7teleValencia,
